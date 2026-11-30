@@ -1,7 +1,7 @@
 ---
 schema_version: 1
 created_at: "2026-09-02"
-updated_at: "2026-11-29"
+updated_at: "2026-12-01"
 timezone: Asia/Kuala_Lumpur
 exam: gre_general
 exam_date: "2026-12-17"
@@ -31,6 +31,8 @@ application_direction: null
 ---
 
 # 用户档案
+
+2026-12-01 写作接续：收到“教师工资应以学生学业表现为依据”题目/正文及评语截图，四段可见转写308词，全文尾部未确认；7%为计算进度，没有可见数值分。实际用时、辅助及未显示正文已询问待补，不继承上稿条件。优先修There is/It has been suggested句框拼接与I'm not agree，区分based on和用户新增fully depends on，按本题任务回应奖励学生进步等最强反方。保留正式三句引言偏好；下一步最多3分钟中文一至两句检验修改政策后仍存在的问题，再逐句译成英文。仅节选定性反馈，current不变，不计完整独立稿。记录见 analytical-writing/submissions/20261201_0001_issue.md。
 
 2026-11-29 17:08 写作接续：用户提交“国家伟大与民众福祉”五段全文，308词，自报含构思28.5分钟，其他辅助未知。截图有评语，数值分未显示。本篇完全赞同立场清楚，练习重点为比较两项指标的可靠性、修复引言句框、把医疗成果与患者实际受益的关系写具体。下一步为两句医疗例子。见[原稿与反馈](analytical-writing/submissions/20261129_1708_issue.md)。
 
