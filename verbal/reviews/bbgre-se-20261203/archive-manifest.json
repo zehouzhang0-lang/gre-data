@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "kind": "bbgre_se_review_archive",
+  "created_at": "2026-12-03T19:42:47+08:00",
+  "source_directory": ".gre-platform/bbgre-se-review",
+  "frozen_questions": 261,
+  "source_file_count": 42,
+  "source_bytes": 4211157,
+  "files": [
+    {
+      "path": "audit-document.md",
+      "bytes": 6485,
+      "sha256": "781723477909b608d2204352855a56bdb934357cb050d261c174d020396cd3da"
+    },
+    {
+      "path": "audit-final-samples.md",
+      "bytes": 3047,
+      "sha256": "6b6429e8f45f4bb4523b2cf031d13453714a2e05e4e8cf6edc55640b1a1d07e0"
+    },
+    {
+      "path": "audit-late-samples.md",
+      "bytes": 4129,
+      "sha256": "a2e13561d3365ca854eedf2e96a0eb7c3f87a4f5ede623c8ef293095b228f7dc"
+    },
+    {
+      "path": "audit-root-samples.md",
+      "bytes": 1493,
+      "sha256": "064fd5f1f7c924a4a1336a21cb2978afb7b5810653f7eda5e014d96755df9bbe"
+    },
+    {
+      "path": "audit-uncertainty.md",
+      "bytes": 2349,
+      "sha256": "71cf2468b43a7f9ed51d149d28d53c465f782ddbc58c37988d8c9f3719a58f1f"
+    },
+    {
+      "path": "BBGRE-六选二错题复盘-20261203.html",
+      "bytes": 1001663,
+      "sha256": "79d73f82ecfb44182d6111adcee1e621d9a2eafe24f80251b9e2a2426170af53"
+    },
+    {
+      "path": "BBGRE-六选二错题复盘-20261203.md",
+      "bytes": 863233,
+      "sha256": "d19714f5f2e7c950d62f19f3e6a9c6e589d1ae2771838dcf2f457ac4ededcac7"
+    },
+    {
+      "path": "build-document.py",
+      "bytes": 12575,
+      "sha256": "fe423769975f8b3c16c9aef66e394c716633af4207c8ef474f792384b33c2cbb"
+    },
+    {
+      "path": "build-review-001-032.py",
+      "bytes": 61540,
+      "sha256": "0a076dd2b44def8f797eae56c03c70b9471c88be400918023a2de8eb05e8ef3c"
+    },
+    {
+      "path": "build-review-033-062.py",
+      "bytes": 60698,
+      "sha256": "eeb57886a96fe3439dcda68eb14ab241a271108bacb0f993eefa0ce874ffc5c0"
+    },
+    {
+      "path": "build-review-063-092.py",
+      "bytes": 63699,
+      "sha256": "885b998fd8f2b6d83bbf6a0f6622a3ae3cdf5e17dc974d5ed6c4a553eaa9ae17"
+    },
+    {
+      "path": "build-review-093-152.py",
+      "bytes": 73365,
+      "sha256": "b7087ee033aae51eab5a713315f48fa4c6dbad2d8ca85addbb2320dbd48e2a51"
+    },
+    {
+      "path": "build-review-138-152.py",
+      "bytes": 36777,
+      "sha256": "2a4922e7f9d1aaa88cd6fadc7c2b026f7b95a29f1f76af205a0cd2816906924e"
+    },
+    {
+      "path": "build-review-153-172.py",
+      "bytes": 42283,
+      "sha256": "34ae8b21649ef40bb1504b8b83334a1fcc4976ce93588968b32ade1a1ac8c59f"
+    },
+    {
+      "path": "build-review-173-202.py",
+      "bytes": 57748,
+      "sha256": "23be1f5c1082c544f759afc439af351fb129a916e22599014125e009545ff799"
+    },
+    {
+      "path": "build-review-203-232.py",
+      "bytes": 70075,
+      "sha256": "0b93a8321005bcce4501eb222b908a6b647c95d3333c8d4d31566d00cea257ef"
+    },
+    {
+      "path": "build-review-233-261.py",
+      "bytes": 59638,
+      "sha256": "b71fa6b982dbb75ac3740c63cdecf4568a3467266e0769b0f919536b651c4187"
+    },
+    {
+      "path": "delivery-check.json",
+      "bytes": 1251,
+      "sha256": "0a40f232beb41b2f36e2e157b18d871fff49fdc4c4fb3a7c889a57367e5ce557"
+    },
+    {
+      "path": "local-save.py",
+      "bytes": 1618,
+      "sha256": "2cb7bd6206651986fc2b478f55872c9af578fbffe201b814d5bd18ffb70a5e5c"
+    },
+    {
+      "path": "page1-raw.json",
+      "bytes": 182052,
+      "sha256": "22249b17088cb1b550c341e88d0ddc4f21e0bb130879d84b22cf72a7760a4f76"
+    },
+    {
+      "path": "page2-raw.json",
+      "bytes": 161040,
+      "sha256": "0705ebb9d65b659c75e3640763f578911fdf9cc63c6c5e4692e436019b63c1ce"
+    },
+    {
+      "path": "page2b-raw.json",
+      "bytes": 21477,
+      "sha256": "50696b5a979f113c35a32aa643ae4527475841923c18e7b9937525c3bfbd2e6c"
+    },
+    {
+      "path": "page3-raw.json",
+      "bytes": 149491,
+      "sha256": "4b42f08d3d4c765fb79856c03a29f3ef75e0c0e0e783a182e385b6ba81176be9"
+    },
+    {
+      "path": "render-readable.py",
+      "bytes": 5208,
+      "sha256": "c020dd1250e83a0833d97c5ae76cebf31f7fd5b26b33cee1e2d4a3c0f695de32"
+    },
+    {
+      "path": "RESUME.md",
+      "bytes": 3591,
+      "sha256": "96899caedd8ddbe194ddd50abe98408f59757371c3e396b928bb999fbf4c03d4"
+    },
+    {
+      "path": "review-001-016.json",
+      "bytes": 52907,
+      "sha256": "d5a163ffc45a0f4f1f9ceef8d2edea0abfcb6afed13a3202a89a3c3a3c664820"
+    },
+    {
+      "path": "review-001-032.json",
+      "bytes": 108513,
+      "sha256": "a731c64dd9fd253303cfd8555878c5f9c9a01eba7b22827b289f729f38e85c87"
+    },
+    {
+      "path": "review-033-062.json",
+      "bytes": 116312,
+      "sha256": "adfb2a3a151c6d3369988a877c56e61d4c6fcba0eb49ebc0418fed97dc007503"
+    },
+    {
+      "path": "review-063-092.json",
+      "bytes": 115152,
+      "sha256": "2290b741d7c61c1b19576ade841ebfe94769009362a2f96f62de01c6711642c6"
+    },
+    {
+      "path": "review-093-137.json",
+      "bytes": 138662,
+      "sha256": "4c3451f03dccc037f5b5d031781c141fc465fecc5ae28155c2e50e3a18ed5114"
+    },
+    {
+      "path": "review-093-152-progress.json",
+      "bytes": 138494,
+      "sha256": "9a0da6bccf13a7f3c197f25e3324afd3c82a1cf7072d65f31dace04569c77684"
+    },
+    {
+      "path": "review-138-152.json",
+      "bytes": 62908,
+      "sha256": "527b966d9e7c466850468f2d5eb24ae388a47883a22eaad22b8186315b87aa47"
+    },
+    {
+      "path": "review-153-172.json",
+      "bytes": 78734,
+      "sha256": "85cb42bc07b4357bd626d6b60f10caa325b166cc2933ccc590cdb352a7350e6e"
+    },
+    {
+      "path": "review-173-202-progress.json",
+      "bytes": 100446,
+      "sha256": "3ed4514415f2db9cbd71617efe2a21599291a72f30172ff62be542a54d99a399"
+    },
+    {
+      "path": "review-173-202.json",
+      "bytes": 100446,
+      "sha256": "3ed4514415f2db9cbd71617efe2a21599291a72f30172ff62be542a54d99a399"
+    },
+    {
+      "path": "review-203-232.json",
+      "bytes": 123532,
+      "sha256": "7e74bde52468ec44d171f9e2aa9e9326868f45a08c5ffb218a431e0e152f926f"
+    },
+    {
+      "path": "review-233-261.json",
+      "bytes": 111975,
+      "sha256": "a4802aa3e311f40450e895ba87c8dd71e7b18bbfae3c39f51d03c2a9a5502bfd"
+    },
+    {
+      "path": "snapshot-20261203.txt",
+      "bytes": 2348,
+      "sha256": "51d2aaf5b982a5bbf47e23a6411a26cad4c2ec0ea70572fb817f8482e5cac6be"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 444,
+      "sha256": "d9fc9cfad2d56f315126957503bdb85907348c5e292a04cddec523170e8a3d04"
+    },
+    {
+      "path": "validation-spec.md",
+      "bytes": 9539,
+      "sha256": "61d4a351e39ed51e82ab18ec959ee6de17b0969d8b01eda1239f480cdd8242f2"
+    },
+    {
+      "path": "verify-delivery.py",
+      "bytes": 3332,
+      "sha256": "72d0652fdfe7faddc38bb03b111755f9c399ba3f264dd5faf3b630b382b2bed4"
+    },
+    {
+      "path": "visual-check.json",
+      "bytes": 888,
+      "sha256": "16e1311efbb81e39e45658cc7c3e5075f7f987bde9ba93985b9a24c4a75dadb2"
+    }
+  ]
+}

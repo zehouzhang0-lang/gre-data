@@ -1,0 +1,23 @@
+{
+  "frozen": 261,
+  "raw": 261,
+  "reviewed": 261,
+  "optionAnalyses": 1566,
+  "completeScope": true,
+  "difficulty": {
+    "4": 54,
+    "2": 47,
+    "3": 131,
+    "5": 29
+  },
+  "notes": 169,
+  "reasons": 145,
+  "needsReview": [
+    "SE-021",
+    "SE-153"
+  ],
+  "missingKeys": [],
+  "notWrittenKeys": [],
+  "noteExactMatch": true,
+  "documentSHA256": "d19714f5f2e7c950d62f19f3e6a9c6e589d1ae2771838dcf2f457ac4ededcac7"
+}

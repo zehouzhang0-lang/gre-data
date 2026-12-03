@@ -1,0 +1,2634 @@
+[
+  {
+    "key": "f69579d5",
+    "title": "蛛网在风中摆动",
+    "translation": "悬挂在柔性支撑物上的蜘蛛网，即使气流很弱，也会以不规则的方式____，从而提高在一定空间范围内捕获昆虫的概率。",
+    "signals": [
+      "flexible supports",
+      "even in low airflow",
+      "patterns that are erratic",
+      "enhancing"
+    ],
+    "logic": "柔性支撑和微弱气流说明动作容易发生；不规则的运动扫过一片空间，从而增加捕虫机会。空格应是位置来回变化。",
+    "pairReason": "B waver 与 E oscillate 都让整句表示蛛网在风中来回摆动、扩大捕虫的空间覆盖；具体是否严格周期性由 erratic 限定，不能把 oscillate 只理解为规则振动。",
+    "trap": "原选 A stretch 表示拉长或伸展，与 E 的来回运动不同；C/D 虽都是收缩，却不能表达这里扫过空间的摆动。",
+    "errorAssessment": "个人记录写下 oscillate、erratic 的词义，并选择线索词和语气错因；原选可见把伸展与摆动混配，是否因何种具体联想尚无证据。",
+    "nextAction": "遮住选项，先用“来回移动”预测；分别代入 B/E，并说明 stretch 与 oscillate 的运动差别。",
+    "tags": [
+      "语境词义",
+      "同义陷阱",
+      "因果解释"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "stretch",
+        "pos": "v.",
+        "core": "伸展、拉长",
+        "context": "蛛网伸展开或被拉长",
+        "reason": "排除：形状或长度变化不等于来回摆动，且与 E 不构成等价句。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "waver",
+        "pos": "v.",
+        "core": "摇摆；犹豫",
+        "context": "蛛网在风中摇摆",
+        "reason": "选择：不规则摆动与柔性支撑、扩大空间捕虫范围相合。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "contract",
+        "pos": "v.",
+        "core": "收缩；订约",
+        "context": "蛛网收缩",
+        "reason": "排除：与 D 接近，但两者说体积或面积变小，未体现来回移动。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "shrink",
+        "pos": "v.",
+        "core": "缩小、收缩",
+        "context": "蛛网缩小",
+        "reason": "排除：缩小不是 erratic patterns 所描写的空间运动方向。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "oscillate",
+        "pos": "v.",
+        "core": "来回摆动、振荡",
+        "context": "蛛网来回振动",
+        "reason": "选择：与 B 在本句都指摆动；erratic 允许其运动不规则。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "attenuate",
+        "pos": "v.",
+        "core": "使减弱、使变薄",
+        "context": "蛛网减弱或变薄",
+        "reason": "排除：强度或厚度变化没有句内支持，也不等于摆动。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "9d3ee4e9",
+    "title": "单个旋风不可预测",
+    "translation": "虽然火星上单个尘旋风（小旋风）是____的，但从整体来看，可以指望它们把大气中的尘埃维持在某一水平。",
+    "signals": [
+      "Although",
+      "individual / collectively",
+      "can be counted on"
+    ],
+    "logic": "真正的对照是单个事件的不可依赖与整体作用的可依赖；maintain 说明整体结果稳定，而非直接要求其反义词。",
+    "pairReason": "C unpredictable 与 F erratic 分别表示难以预测和变化无常；两种完成句都说单个旋风不稳定，但总体效果可靠。",
+    "trap": "原选 B minuscule 只说明小；括号 small whirlwinds 已交代大小，小并非 can be counted on 所建立的可靠性对照。",
+    "errorAssessment": "未填写个人错因或回顾，实际思路尚无证据；原选 B/C 混合了体积与可预测性两个维度。",
+    "nextAction": "先圈出 individual / collectively 和 counted on，再将空格预测成“不可靠或不可预测”；比较 B 与 F。",
+    "tags": [
+      "转折让步",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "dangerous",
+        "pos": "adj.",
+        "core": "危险的",
+        "context": "有危险的旋风",
+        "reason": "排除：题干讨论能否依赖其作用，不是对人或设备的危害。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "minuscule",
+        "pos": "adj.",
+        "core": "极小的",
+        "context": "体积极小的旋风",
+        "reason": "排除：体积小不能与总体作用可依赖形成同维度对照，也不等价于 C。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "unpredictable",
+        "pos": "adj.",
+        "core": "无法预测的",
+        "context": "出现或行为难以预测",
+        "reason": "选择：与 counted on 的可依赖性构成让步对照。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "impenetrable",
+        "pos": "adj.",
+        "core": "无法穿透的；难理解的",
+        "context": "无法穿入的旋风",
+        "reason": "排除：不是“坚不可摧”的通用替换；题干没有穿透问题。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "treacherous",
+        "pos": "adj.",
+        "core": "阴险的；暗藏危险的",
+        "context": "危险而难以应对的旋风",
+        "reason": "排除：此处自然现象可取危险义，但题干未谈危险性，不能由此等同不可预测。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "erratic",
+        "pos": "adj.",
+        "core": "不规则的、变化无常的",
+        "context": "个体旋风的表现不稳定",
+        "reason": "选择：与 C 同样使句子表达个体不可预测而整体可靠。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": [
+      {
+        "title": "Merriam-Webster：impenetrable",
+        "url": "https://www.merriam-webster.com/dictionary/impenetrable",
+        "checked_at": "2026-12-03",
+        "note": "核对不可穿透和难理解义；不可泛译为坚不可摧。"
+      }
+    ]
+  },
+  {
+    "key": "07176cdf",
+    "title": "天平检测微小质量差",
+    "translation": "由于含有非预期同位素的分子——例如二氧化碳中的碳-12 被碳-13 替代——比更常见的对应分子略重或略轻，而且能提供有关化学过程的宝贵信息，研究人员正用越来越____的天平称量分子。",
+    "signals": [
+      "Because",
+      "slightly more or less",
+      "valuable information",
+      "ever"
+    ],
+    "logic": "研究目的在于捕捉极小质量差，因此仪器必须具有更高的精细度与灵敏度；价格、复杂程度并非该用途的直接约束。",
+    "pairReason": "B finer 与 E more sensitive 都把天平描述为能分辨更细微质量变化的仪器，因而得到相同的称量目的。",
+    "trap": "原选 C/D 的“全面、复杂精巧”不等于精密灵敏；系统更复杂也不必然能检测更小的差异。",
+    "errorAssessment": "个人已选线索词与词义辨析错因；原选 C/D 显示仪器性能维度选错，未提供具体推理。",
+    "nextAction": "把 slightly more or less 圈出，说明“细小差异→高分辨能力”；逐一排除价格和复杂度。",
+    "tags": [
+      "因果解释",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "costlier",
+        "pos": "adj.比较级",
+        "core": "更昂贵的",
+        "context": "价格越来越高的天平",
+        "reason": "排除：成本可能随性能变化，但句子没有提供价格证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "finer",
+        "pos": "adj.比较级",
+        "core": "更细的、更精细的",
+        "context": "分辨质量差更精细的天平",
+        "reason": "选择：对应 slightly，强调精密程度。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "more comprehensive",
+        "pos": "adj.短语",
+        "core": "更全面的",
+        "context": "覆盖范围更全面的天平",
+        "reason": "排除：全面性不是检测细小重量差的能力。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "more elaborate",
+        "pos": "adj.短语",
+        "core": "更精巧复杂的、更详尽的",
+        "context": "构造或设计更复杂的天平",
+        "reason": "排除：elaborate 不直接表示称量更灵敏，也不与 comprehensive 严格等价。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "more sensitive",
+        "pos": "adj.短语",
+        "core": "更敏感的、反应更灵敏的",
+        "context": "能感知更小质量变化的天平",
+        "reason": "选择：仪器的 sensitive 表示灵敏，与 B 在此等价。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "more unwieldy",
+        "pos": "adj.短语",
+        "core": "更笨重难操作的",
+        "context": "更难使用的天平",
+        "reason": "排除：操作困难不能解释为何有利于取得精细信息。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "d0389261",
+    "title": "文化学习与轻信",
+    "translation": "博伊德和里彻森指出，人类的____——这是任何通过学习进行文化传递的体系所必需的组成部分——必然会导致不利于适应的观念不断积累。",
+    "signals": [
+      "necessary component",
+      "through learning",
+      "necessarily leads",
+      "maladaptive ideas"
+    ],
+    "logic": "空格必须同时解释两面：愿意接受他人传来的知识使学习成为可能，缺少质疑也会让不适应的观念积累。",
+    "pairReason": "A credulity 与 D naiveté 在这里都指容易接受未经审查的观念；两句都把学习的接受性与坏观念积累联系起来。",
+    "trap": "原选 E/F 的脆弱和个性分别是不同特征，既不等价，也不能共同解释文化传递和错误观念积累。",
+    "errorAssessment": "个人字段为空，尚无证据还原当时推理；原选 E/F 的含义无法通过双重等价检验。",
+    "nextAction": "先列出空格需解释的正反两种后果；用“容易相信并接受”同时回指两者，再验证 A/D。",
+    "tags": [
+      "因果解释",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "credulity",
+        "pos": "n.",
+        "core": "轻信、易信",
+        "context": "未经充分质疑便接受传来的观念",
+        "reason": "选择：既利于接受文化知识，又可能接受不适应的观念。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "insensitivity",
+        "pos": "n.",
+        "core": "不敏感、迟钝",
+        "context": "对外界或他人不敏感",
+        "reason": "排除：不敏感不是通过学习传递文化的必要接受机制。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "obtuseness",
+        "pos": "n.",
+        "core": "愚钝、理解迟缓",
+        "context": "难以理解观念",
+        "reason": "排除：理解困难不等于轻易接受，不能解释作为文化学习必要条件的一面。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "naiveté",
+        "pos": "n.",
+        "core": "天真、不谙世故",
+        "context": "缺少怀疑而容易相信",
+        "reason": "选择：在此取易信义，与 A 共同表达未经审查的接受性。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "frailty",
+        "pos": "n.",
+        "core": "脆弱、虚弱；人性弱点",
+        "context": "人性的脆弱",
+        "reason": "排除：范围太泛，未具体说明为何能让学习和坏观念传播同时发生。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "individuality",
+        "pos": "n.",
+        "core": "个性、独特性",
+        "context": "个人独特的性格或思想",
+        "reason": "排除：强调个人差异，既非轻信义，也与 E 不等价。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "8c3895f9",
+    "title": "科学方法纠正偏见",
+    "translation": "科学方法的可贵之处在于：即使个别研究人员确实____偏见或偏袒，其他人仍能利用大家普遍认同的一套证据框架来纠正他们。",
+    "signals": [
+      "even when",
+      "do",
+      "bias or partiality",
+      "others can correct them"
+    ],
+    "logic": "纠正的对象是已经受到偏见影响的研究人员；让步结构承认个人会犯错，而共同的证据标准仍能发挥作用。",
+    "pairReason": "C succumb to 与 E yield to 都使句子表示研究人员屈从于偏见、受到其支配；后半句因而是对该错误的纠正。",
+    "trap": "原选 B/D 都倾向远离或排斥偏见，却让后文“纠正他们”失去针对性；不能把所有带 from 的词当同义词。",
+    "errorAssessment": "用户写下“改变第一直觉”的回顾，但没有记录最初完整推理；能核实的是最后选项方向与纠偏语境相反。不能据此制定永不改答案的规则。",
+    "nextAction": "把句子改述成“即使个人受偏见影响，别人仍能纠正”；在每个短语后接 bias 朗读，核对趋向还是远离。",
+    "tags": [
+      "转折让步",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "overreact to",
+        "pos": "v.短语",
+        "core": "对……反应过激",
+        "context": "对偏见反应过度",
+        "reason": "排除：问题不是对偏见的反应强度，且没有等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "deviate from",
+        "pos": "v.短语",
+        "core": "偏离、离开",
+        "context": "偏离偏见的立场",
+        "reason": "排除：这意味着不再按偏见行事，不能解释需要纠正的错误。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "succumb to",
+        "pos": "v.短语",
+        "core": "屈服于、受……支配",
+        "context": "受偏见左右",
+        "reason": "选择：承认研究者可能犯错，才与后文纠正相接。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "recoil from",
+        "pos": "v.短语",
+        "core": "因厌恶或恐惧而退缩",
+        "context": "排斥、避开偏见",
+        "reason": "排除：远离偏见与受偏见左右相反；不能仅取“畏缩”而忽略 from 的对象。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "yield to",
+        "pos": "v.短语",
+        "core": "向……屈服、让步",
+        "context": "向偏见让步",
+        "reason": "选择：与 C 同样表示偏见胜过了客观判断。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "shrink from",
+        "pos": "v.短语",
+        "core": "退缩、回避",
+        "context": "回避偏见",
+        "reason": "排除：回避偏见不等于产生偏见，与可被纠正的情形不符。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "611a359b",
+    "title": "巧妙却不正当的停车法",
+    "translation": "伦敦的摩托车骑手发现了一种巧妙、尽管____的办法，可以违法停车却不收到罚单。",
+    "signals": [
+      "ingenious",
+      "albeit",
+      "illegally",
+      "without getting a ticket"
+    ],
+    "logic": "albeit 引出对该巧妙方法的保留评价；违法而逃避处罚提供道德上的负面证据，不是说办法无效。",
+    "pairReason": "B unscrupulous 与 D dishonest 都使整句承认方法聪明，却缺乏正当或诚实的原则。",
+    "trap": "原选 C/F 都重述聪明，与 ingenious 一路同向，遗漏 albeit 的保留；E 虽负面，却与成功躲过罚单的实际效果不合。",
+    "errorAssessment": "未写个人推理；原选 C/F 可见抓到了聪明词对，却没有落实让步及违法证据。",
+    "nextAction": "先分别写出“效果巧妙”和“手段不正当”两条评价；用 illegally 支持第二条，选 B/D。",
+    "tags": [
+      "转折让步",
+      "同义陷阱"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "inventive",
+        "pos": "adj.",
+        "core": "有创造力的",
+        "context": "富于创意的办法",
+        "reason": "排除：重述 ingenious，没有表达 albeit 引出的不足。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "unscrupulous",
+        "pos": "adj.",
+        "core": "无道德原则的、不择手段的",
+        "context": "不顾规则与道德的办法",
+        "reason": "选择：违法逃罚使道德上的保留有依据。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "astute",
+        "pos": "adj.",
+        "core": "机敏的、精明的",
+        "context": "聪明机灵的办法",
+        "reason": "排除：与巧妙同向，不能承担此处的负面让步。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "dishonest",
+        "pos": "adj.",
+        "core": "不诚实的、不正直的",
+        "context": "不正当、带欺骗性的办法",
+        "reason": "选择：与 B 在此同指手段不正当，而非效果不佳。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "impractical",
+        "pos": "adj.",
+        "core": "不切实际的、不可行的",
+        "context": "不实用的停车办法",
+        "reason": "排除：题干说办法能避免罚单；负面词也必须匹配具体不足。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "shrewd",
+        "pos": "adj.",
+        "core": "精明的、判断敏锐的",
+        "context": "精明巧妙的办法",
+        "reason": "排除：虽可与 C 接近，整句却缺少 albeit 所需的保留评价。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "dfcff776",
+    "title": "小行星的核与壳",
+    "translation": "直径不足 100 公里的小行星从未熔化，但直径更大的小行星曾经熔化，并变得____：较重的铁镍物质形成内核，硅酸盐形成外壳。",
+    "signals": [
+      "less than 100km / larger diameters",
+      "did so",
+      "with",
+      "core / crust"
+    ],
+    "logic": "did so 指曾熔化；空格描述随后出现的内部结构，with 具体说明材料按成分分成核与壳。",
+    "pairReason": "A stratified 与 E differentiated 都表示原本的材料分化成不同层次；在核和壳的语境中，两种完成句同指内部成分分层。",
+    "trap": "原选 F distinguished 常指卓越或可辨认，与 E 的物质分异不同；D liquefied 只重复熔化，未概括核壳分层。",
+    "errorAssessment": "个人记录为空，原选 E/F 暗示词形或宽泛“区别”义混配，但当时具体原因尚无证据。",
+    "nextAction": "用 with 后的 core/crust 画两层小图；把 differentiated 释成“成分分异”，并与 distinguished 对比。",
+    "tags": [
+      "重述例证",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "stratified",
+        "pos": "adj./过去分词",
+        "core": "分层的",
+        "context": "材料分成核、壳等层次",
+        "reason": "选择：直接概括较重物质在内、硅酸盐在外的结构。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "destabilized",
+        "pos": "adj./过去分词",
+        "core": "变得不稳定的",
+        "context": "小行星失去稳定状态",
+        "reason": "排除：核壳分层没有说明稳定性降低。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "weakened",
+        "pos": "adj./过去分词",
+        "core": "减弱的",
+        "context": "结构或强度被削弱",
+        "reason": "排除：题干没有强度变化证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "liquefied",
+        "pos": "adj./过去分词",
+        "core": "液化的",
+        "context": "变成液体状态",
+        "reason": "排除：前文已经说熔化；后文重点是不同物质形成不同部分。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "differentiated",
+        "pos": "adj./过去分词",
+        "core": "分化的、出现差异的",
+        "context": "内部物质按成分发生分异",
+        "reason": "选择：在此具体指核壳分化，与 A 等价。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "distinguished",
+        "pos": "adj./过去分词",
+        "core": "卓越的；可辨别的",
+        "context": "与众不同或被区分的小行星",
+        "reason": "排除：distinguished 不表示内部物质分层，不能用一般“区别”义替换 E。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "000223ae",
+    "title": "智性戏剧并不沉重",
+    "translation": "这部戏无疑偏重理智思考——情节围绕如何解释量子力学展开——但评论家认为这种____令人振奋，而且戏剧并没有让它的思想显得过分沉重。",
+    "signals": [
+      "cerebral",
+      "quantum mechanics",
+      "but",
+      "this",
+      "does not ... too heavily"
+    ],
+    "logic": "this 回指前面思想和知识含量高的特征；but 改变的是人们对该特征沉重乏味的预期，并未把特征本身改成相反意思。",
+    "pairReason": "D intellectualism 与 F erudition 分别侧重智性和博学；在本句均指戏剧的知识思想含量，且都被评论家认为令人振奋。",
+    "trap": "原选 B/C 把知识性偷换成复杂与晦涩；尤其 opacity 强调难懂，与“思想不显沉重”缺少支持。",
+    "errorAssessment": "个人字段为空，尚无证据还原推理；可见 B/C 没有准确回指 cerebral。",
+    "nextAction": "先把 this 的指代写成“这种智性与学识”，再解释 but 连接的是预期评价与实际评价。",
+    "tags": [
+      "指代回指",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "ebullience",
+        "pos": "n.",
+        "core": "兴高采烈、热情洋溢",
+        "context": "戏剧的活泼热情",
+        "reason": "排除：cerebral 指思考和智性，不是情绪兴奋。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "complexity",
+        "pos": "n.",
+        "core": "复杂性",
+        "context": "剧情或思想的复杂",
+        "reason": "排除：量子力学可能复杂，但该词不直接重述智性，也不等价于 C 的难以理解。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "opacity",
+        "pos": "n.",
+        "core": "不透明；晦涩难懂",
+        "context": "戏剧的晦涩",
+        "reason": "排除：题干没有断言难懂，且后文否认思想显得过分沉重。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "intellectualism",
+        "pos": "n.",
+        "core": "智性、理智活动的重视",
+        "context": "戏剧鲜明的思想性",
+        "reason": "选择：this 直接承接 cerebral 的特征。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "jauntiness",
+        "pos": "n.",
+        "core": "轻快、洋洋自得的神态",
+        "context": "戏剧的轻快风格",
+        "reason": "排除：与 A 可有情绪上的接近，却非前文回指对象。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "erudition",
+        "pos": "n.",
+        "core": "博学、渊博学识",
+        "context": "戏剧展现的深厚知识",
+        "reason": "选择：量子力学的知识性使其与 D 在本题同指智性内容。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "e6c62cbf",
+    "title": "指控尚未坐实的君主",
+    "translation": "其他君主也曾被后人指控谋杀和叛国，却并未因此被如此____地看待；这或许是因为针对他们的指控从未得到令人满意的证实。",
+    "signals": [
+      "accused",
+      "without having come to be regarded",
+      "such",
+      "perhaps because",
+      "never satisfactorily proved"
+    ],
+    "logic": "严重指控通常带来谴责与恶名；由于指控未获充分证实，这些君主没有蒙受相应程度的恶评。without 否定的是蒙受恶评，不要求把空格变成正面。",
+    "pairReason": "B opprobrium 与 D infamy 都使句子表示其他君主没有落得同样受耻辱和鄙视的名声；前者偏公众谴责，后者偏恶名，评价结果在此一致。",
+    "trap": "原选 A/F 的含糊其辞和矛盾心态并非严重罪名通常引发的恶评，两者也不是同一态度。",
+    "errorAssessment": "用户回顾已注意 without 与 because 的解释关系；“such 同义重复 accuse”宜收紧为“严重指控通常引出恶评”，不是 such 本身规定同义。",
+    "nextAction": "先把否定范围括成“没有[招致如此恶评]”，再用“未证明”解释否定；分别辨析谴责、恶名和犹豫。",
+    "tags": [
+      "否定范围",
+      "因果解释"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "equivocation",
+        "pos": "n.",
+        "core": "含糊其辞、闪烁其词",
+        "context": "以含混言辞评价君主",
+        "reason": "排除：这描述说话方式，不是被控谋杀叛国所引起的恶评。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "opprobrium",
+        "pos": "n.",
+        "core": "公众谴责、耻辱",
+        "context": "受到强烈谴责和鄙视",
+        "reason": "选择：严重罪名若成立可招致此评价；句中否定其实际发生。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "trepidation",
+        "pos": "n.",
+        "core": "惶恐、不安",
+        "context": "怀着恐惧看待君主",
+        "reason": "排除：后人的判断针对罪责证据，并未说明害怕君主。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "infamy",
+        "pos": "n.",
+        "core": "恶名、臭名昭著",
+        "context": "以极坏的名声被看待",
+        "reason": "选择：与 B 共同表达负面道德声誉；不是一般“名气”。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "levity",
+        "pos": "n.",
+        "core": "轻浮、轻率、不庄重",
+        "context": "轻佻地看待君主",
+        "reason": "排除：与谋杀、叛国及证据不足之间缺少逻辑联系。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "ambivalence",
+        "pos": "n.",
+        "core": "矛盾心态、爱憎交织",
+        "context": "对君主持混合态度",
+        "reason": "排除：未坐实罪名可能造成犹豫，但题干的主要比较是是否遭到恶评，且不与 A 等价。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "0a00952b",
+    "title": "沉积速率作为荒漠化指标",
+    "translation": "沉积物的沉积速率可能是中亚荒漠化的____；塔吉克斯坦一处地点的数据表明，在更新世冰期，随着干旱程度增加，该速率也上升了。",
+    "signals": [
+      "分号",
+      "data show",
+      "as aridity increased"
+    ],
+    "logic": "后文提供的是两个量共同变化的观测，支持用沉积速率指示或衡量荒漠化；不能把相关变化直接升级成因果作用。",
+    "pairReason": "B a gauge of 与 C an indicator of 都表示沉积速率是反映荒漠化程度的指标，两句都只建立指示关系。",
+    "trap": "原选 D a factor in 意为造成或影响荒漠化的因素；数据中的共同上升并没有证明沉积速率造成荒漠化。",
+    "errorAssessment": "用户笔记已辨清 indicator/gauge 为名词指标；原选 C/D 的问题是把“指示”与“影响因素”混配，属于词义及关系类型辨析。",
+    "nextAction": "写出“相关→可作指标；相关≠证明因果”，再说明 B/C 都是名词短语而 D/F 涉及不同因果方向。",
+    "tags": [
+      "重述例证",
+      "因果与相关"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "a restraint on",
+        "pos": "n.短语",
+        "core": "对……的约束",
+        "context": "限制荒漠化的力量",
+        "reason": "排除：干旱越强沉积越快，不支持抑制关系。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "a gauge of",
+        "pos": "n.短语",
+        "core": "……的量尺、衡量指标",
+        "context": "衡量荒漠化的指标",
+        "reason": "选择：共同变化使沉积速率可用来反映荒漠化程度。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "an indicator of",
+        "pos": "n.短语",
+        "core": "……的指示物、指标",
+        "context": "指示荒漠化的信号",
+        "reason": "选择：与 B 同样表达指标关系。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "a factor in",
+        "pos": "n.短语",
+        "core": "……的因素",
+        "context": "影响或促成荒漠化的因素",
+        "reason": "排除：这是因果参与，不能由共同变化推出。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "a hedge against",
+        "pos": "n.短语",
+        "core": "防范……的保护措施",
+        "context": "抵御荒漠化的保障",
+        "reason": "排除：没有显示沉积对荒漠化有防护作用。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "a consequence of",
+        "pos": "n.短语",
+        "core": "……的结果",
+        "context": "荒漠化所导致的结果",
+        "reason": "排除：这提出由荒漠化到沉积的因果关系；题干数据只支持指示，且与 D 方向不同。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "b70001ac",
+    "title": "日常生活题材让给其他媒介",
+    "translation": "由于电影制片厂承受着提高国际销售额的压力，偏爱大预算、奇幻情节的影片，日常家庭生活的呈现便在很大程度上被____电视和文学等其他媒介。",
+    "signals": [
+      "Because",
+      "favored",
+      "fantasy plots / everyday domestic life",
+      "other media"
+    ],
+    "logic": "电影把资源和偏好放在奇幻大片上，因此描绘日常家庭生活的领域主要由其他媒介承担。空格的主语是 representation，而非电影本身。",
+    "pairReason": "A left to 与 B ceded to 都把句子完成为“日常生活的呈现主要留给或让给其他媒介”，两者说明创作领域的分工。",
+    "trap": "原选 E/F 在替换方向上并不相同，而且无论哪种都把“题材呈现”与“媒介”当成彼此替换的东西。",
+    "errorAssessment": "用户回顾已明确主语是普通生活的 representation；这直接支持原先偏离发生在主语和让渡关系的处理上。",
+    "nextAction": "给主语 representation 加括号，写出“把描写任务留给谁”；再分别翻译 substituted for 与 replaced with 的方向。",
+    "tags": [
+      "因果解释",
+      "语法搭配"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "left to",
+        "pos": "v.短语/过去分词",
+        "core": "留给、交由",
+        "context": "把日常生活的表现留给其他媒介",
+        "reason": "选择：说明这些媒介承担电影较少关注的题材。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "ceded to",
+        "pos": "v.短语/过去分词",
+        "core": "让出、让渡给",
+        "context": "把该表现领域让给其他媒介",
+        "reason": "选择：与 A 表达相同的领域让渡结果。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "ascribed to",
+        "pos": "v.短语/过去分词",
+        "core": "归于、归因于",
+        "context": "把该表现归属于其他媒介",
+        "reason": "排除：这是归属或归因判断，不是电影让出表现空间。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "attributed to",
+        "pos": "v.短语/过去分词",
+        "core": "归因于、认为出自",
+        "context": "认为该表现由其他媒介造成或创作",
+        "reason": "排除：未表达因制片偏好而由其他媒介承担的分工。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "substituted for",
+        "pos": "v.短语/过去分词",
+        "core": "被用来代替……",
+        "context": "让日常生活的表现代替其他媒介",
+        "reason": "排除：替换对象类别不匹配；X substituted for Y 是 X 代替 Y。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "replaced with",
+        "pos": "v.短语/过去分词",
+        "core": "被……替换",
+        "context": "用其他媒介替换日常生活的表现",
+        "reason": "排除：题干讲由媒介来表现生活，不能把表现内容与媒介本身交换。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "59c6674a",
+    "title": "学术对话不能仅归为文明辩论",
+    "translation": "地理学中的学术对话从来都不能被____一种文明的论证与反驳过程，因为它还涉及职场中的敌对关系和私人恩怨，而这些常常与学术争端纠缠得无法理清。",
+    "signals": [
+      "never",
+      "since",
+      "also",
+      "workplace and personal antagonisms"
+    ],
+    "logic": "also 表示学术对话还有文明辩论以外的成分。因此整句否认的是将它完全等同于或简化成文明辩论。",
+    "pairReason": "A synonymous with 与 E reducible to 都在 never 的否定范围内表达“不能只把学术对话当作文明的论辩”，保留其复杂性。",
+    "trap": "原选 B distinguishable from 与 never 连用会说“从来无法与文明辩论区分”，反而把二者视为相同，与 A 的完成句相反。",
+    "errorAssessment": "用户笔记已补充 synonymous 和 reducible 的语境义；原选 A/B 的关键错误是忽略 never 后出现的相反命题。",
+    "nextAction": "把 A、B、E 都连同 never 翻成完整中文；确认 A/E 都否认单一归类，而 B 否认差别。",
+    "tags": [
+      "否定范围",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "synonymous with",
+        "pos": "adj.短语",
+        "core": "与……同义、等同",
+        "context": "与文明辩论完全是一回事",
+        "reason": "选择：never 否认这种等同，符合另有私人敌意的说明。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "distinguishable from",
+        "pos": "adj.短语",
+        "core": "可以与……区别",
+        "context": "能够与文明辩论区分",
+        "reason": "排除：never distinguishable 变成无法区别，错误地取消后文的差异。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "possible without",
+        "pos": "adj.短语",
+        "core": "没有……也可能",
+        "context": "没有文明辩论也能存在",
+        "reason": "排除：never possible without 表示文明辩论必不可少，并非题干要说的“还包含别的成分”。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "dismissive of",
+        "pos": "adj.短语",
+        "core": "轻视、不屑于",
+        "context": "轻视文明辩论",
+        "reason": "排除：否认轻视不等于否认学术对话可被简化，关系类型不对。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "reducible to",
+        "pos": "adj.短语",
+        "core": "可化简为、可归结为",
+        "context": "仅用文明辩论来概括",
+        "reason": "选择：never reducible to 强调不能简单归结；reducible 并非只用于否定句。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "inimical toward",
+        "pos": "adj.短语",
+        "core": "敌视的、有害于……的",
+        "context": "敌视文明辩论",
+        "reason": "排除：never inimical 否认敌对关系，没有表达对话内容的复杂性。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "f7e5929b",
+    "title": "套话难以说服谨慎的记者",
+    "translation": "马库斯在这本书的导言中提出煽动性的主张，并依赖劝诫鼓动式的陈词滥调；这些做法不大可能说服____的记者。",
+    "signals": [
+      "inflammatory claims",
+      "hortatory clichés",
+      "not be likely to persuade"
+    ],
+    "logic": "煽动和套话缺少可靠论证，对审慎核查、不会轻信的记者尤其缺乏说服力。空格形容记者的判断方式，而非作者。",
+    "pairReason": "A careful 与 E circumspect 都表示记者审慎考量、不会轻易接受主张，所以两句的说服失败原因一致。",
+    "trap": "原选 C/D 可组成新手或缺乏经验的一组，却没有依据说明这类人会因谨慎审查而拒绝套话。",
+    "errorAssessment": "用户原笔记集中补充 inflammatory、hortatory、circumspect 的词义；有词义学习证据，但尚无原始完整推理。",
+    "nextAction": "给“煽动＋套话”标为证据薄弱，再预测“审慎、不轻信的听众”；区分经验多少与判断是否谨慎。",
+    "tags": [
+      "因果解释",
+      "同义陷阱"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "careful",
+        "pos": "adj.",
+        "core": "小心的、谨慎的",
+        "context": "审慎判断和核查的记者",
+        "reason": "选择：不会仅凭煽动言辞和套话被说服。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "jaded",
+        "pos": "adj.",
+        "core": "厌倦的、因见多而麻木的",
+        "context": "对类似说辞感到厌倦的记者",
+        "reason": "排除：或能设想拒绝的理由，但题干未交代厌倦经历，且没有等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "beginning",
+        "pos": "adj.",
+        "core": "刚开始的、初学的",
+        "context": "刚入行的记者",
+        "reason": "排除：资历浅不等于谨慎，也不足以说明为何不被套话说服。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "inexperienced",
+        "pos": "adj.",
+        "core": "缺乏经验的",
+        "context": "经验不足的记者",
+        "reason": "排除：与 C 可接近，但不是题干针对说服力给出的关键维度。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "circumspect",
+        "pos": "adj.",
+        "core": "审慎的、考虑周全的",
+        "context": "全面考虑后才接受主张的记者",
+        "reason": "选择：与 A 同样强调判断谨慎。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "conventional",
+        "pos": "adj.",
+        "core": "传统的、遵循惯例的",
+        "context": "按传统惯例行事的记者",
+        "reason": "排除：是否传统并不能决定是否接受该煽动性主张。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "decadf08",
+    "title": "数学等价与认知差异",
+    "translation": "苏珊娜·普雷迪格认为，虽然有理小数和分数在数学上等价，学生处理它们时通常却采用____的方式，因此二者在认知上并不等价。",
+    "signals": [
+      "although",
+      "mathematically equivalent",
+      "hence",
+      "not cognitively equivalent"
+    ],
+    "logic": "数学表示等价，但学生的处理方式不同，导致认知上不等价。空格同时受到前面的让步和后面的结论约束。",
+    "pairReason": "B divergent 与 E dissimilar 均使句子表示学生以不同方式处理两种表示形式，因此它们对学生并非认知等价。",
+    "trap": "原选 D/F 说明处理浅率或表面化，无法推出两种形式之间存在处理差异；即使都处理草率，也可能一样。",
+    "errorAssessment": "用户已写“取同 not equivalent”；这是正确的复盘抓手。原选 D/F 的偏差是把差异维度换成了深度维度。",
+    "nextAction": "以“相同数学值→不同处理方式→不等价认知”串起全句，并解释 D/F 即使成立也不能推出差异。",
+    "tags": [
+      "转折让步",
+      "因果解释"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "variable",
+        "pos": "adj.",
+        "core": "可变的、多变的",
+        "context": "处理方法随情况变化",
+        "reason": "排除：variable 是形容词，不是此处的“变量”；多变不明确表示对小数与分数处理不同。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "divergent",
+        "pos": "adj.",
+        "core": "分歧的、不同方向的",
+        "context": "两种处理方式不同",
+        "reason": "选择：与数学等价形成对比，并支持认知不等价。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "unique",
+        "pos": "adj.",
+        "core": "独一无二的、特有的",
+        "context": "独特的处理方式",
+        "reason": "排除：独特不必然说明两种表示之间不同，也缺少等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "cursory",
+        "pos": "adj.",
+        "core": "匆忙粗略的",
+        "context": "粗略地处理两种形式",
+        "reason": "排除：描述投入深度，不是二者之间的差异。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "dissimilar",
+        "pos": "adj.",
+        "core": "不相似的、不同的",
+        "context": "对两种形式采用不同办法",
+        "reason": "选择：与 B 都落在“方式不同”这一比较维度。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "superficial",
+        "pos": "adj.",
+        "core": "表面的、肤浅的",
+        "context": "仅从表面处理",
+        "reason": "排除：与 D 可有接近之处，但浅层处理不直接解释认知不等价。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "7345e9ed",
+    "title": "航空业转型中的动荡",
+    "translation": "分析人士说，未来几周，该国最大的航空公司中有三家可能会在破产保护下运营；这成为该行业跌跌撞撞地经历一场历史性转型时，其____的最新迹象。",
+    "signals": [
+      "bankruptcy protection",
+      "latest sign",
+      "lurches",
+      "historic transformation"
+    ],
+    "logic": "破产保护、踉跄前行与历史转型共同描绘剧烈扰动；空格不仅是有风险，而是行业正在经历动荡。",
+    "pairReason": "A upheaval 与 E convulsion 都把行业状况描写为剧烈震荡或变动，两个完成句给出相同的转型图景。",
+    "trap": "原选 D peril 的风险与破产可能有关，但风险状态不等于 upheaval 的剧变；单个词合乎常识仍不足以组成等价句。",
+    "errorAssessment": "个人字段为空，实际推理尚无证据；A/D 混配可客观显示“剧变”和“危险”未作区分。",
+    "nextAction": "将破产与 lurches 合成“剧烈震荡”，再各用一句中文区分“处于危险”和“经历剧变”。",
+    "tags": [
+      "语境词义",
+      "同义陷阱"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "upheaval",
+        "pos": "n.",
+        "core": "剧变、动荡",
+        "context": "整个行业的重大动荡",
+        "reason": "选择：同时概括破产保护与转型中的颠簸。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "exorbitance",
+        "pos": "n.",
+        "core": "过度、过高",
+        "context": "行业的过分或超常程度",
+        "reason": "排除：通常需价格、收费或要求等对象，此处没有对应尺度。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "affluence",
+        "pos": "n.",
+        "core": "富裕、丰足",
+        "context": "行业富足兴旺",
+        "reason": "排除：与多家企业进入破产保护的图景不合。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "peril",
+        "pos": "n.",
+        "core": "危险、风险",
+        "context": "行业面临的危险",
+        "reason": "排除：可与破产相关，但不与 A 同指转型中的震荡，不能完成等价词对。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "convulsion",
+        "pos": "n.",
+        "core": "痉挛；剧烈动荡",
+        "context": "行业的剧烈震荡",
+        "reason": "选择：取社会经济领域的比喻义，与 A 等价。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "opulence",
+        "pos": "n.",
+        "core": "富足、豪华",
+        "context": "行业的繁盛富裕",
+        "reason": "排除：不是破产及转型颠簸所直接表明的状态。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "8351d0e5",
+    "title": "自称冷静却争论激烈",
+    "translation": "由于该组织经常大力标榜自己是进行____讨论的场所，访客对于它最近的辩论中频频出现的激烈语气感到惊讶。",
+    "signals": [
+      "Because",
+      "trumpeted itself",
+      "startled",
+      "frequently heated"
+    ],
+    "logic": "because 连接“预期”与“惊讶的原因”；startled 表明实际的激烈语气违背其宣传，因此宣传的是温和冷静。",
+    "pairReason": "C temperate 与 E dispassionate 都使组织承诺克制、冷静的讨论；访客遇到激烈争论时，两种句子都会产生同样的预期落差。",
+    "trap": "原选 B/F 把讨论的宣传也写成有力或尖锐，便不能说明访客为何因 heated 感到惊讶。",
+    "errorAssessment": "用户回顾准确指出 startled 造成预期反差；词义拼写原文保留，讲解中规范拼写 dispassionate。",
+    "nextAction": "画出“宣传冷静→预期冷静→实际激烈→惊讶”的链条；不要看到 because 就令空格与 heated 同义。",
+    "tags": [
+      "预期反差",
+      "因果解释"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "elevated",
+        "pos": "adj.",
+        "core": "高的；高尚的、高雅的",
+        "context": "高雅或高水平的讨论",
+        "reason": "排除：讨论高雅不等于情绪冷静，缺少与 heated 的明确对照。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "vigorous",
+        "pos": "adj.",
+        "core": "充满活力的、有力的",
+        "context": "热烈有力的讨论",
+        "reason": "排除：与 heated 方向相近，不能形成惊讶所需的预期落差。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "temperate",
+        "pos": "adj.",
+        "core": "温和的、克制的",
+        "context": "情绪克制、语气温和的讨论",
+        "reason": "选择：与实际激烈争辩形成反差。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "strenuous",
+        "pos": "adj.",
+        "core": "费力的、奋力的",
+        "context": "投入很大精力的讨论",
+        "reason": "排除：强调努力或强度，不表达冷静克制。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "dispassionate",
+        "pos": "adj.",
+        "core": "不受情绪左右的、冷静公正的",
+        "context": "冷静客观的讨论",
+        "reason": "选择：与 C 在此共同指克制情绪的讨论。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "strident",
+        "pos": "adj.",
+        "core": "刺耳的、尖锐强硬的",
+        "context": "语气咄咄逼人的讨论",
+        "reason": "排除：若组织本就如此宣传，实际 heated 不会由此令人惊讶。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "fd064c1b",
+    "title": "委员会初期友好、后来积怨",
+    "translation": "尽管后来种种____会不断困扰这个委员会，它最初召集时的气氛却充满乐观与同伴间的友爱。",
+    "signals": [
+      "For all",
+      "later / initially",
+      "plague",
+      "optimistic camaraderie"
+    ],
+    "logic": "For all 表示尽管，时间形成今昔对照。这里最具体的反差是后来的人际敌意与最初的友好情谊，而不只是一切负面情绪。",
+    "pairReason": "A acrimony 与 D rancor 都使后来委员会内部的关系显得充满怨恨敌意，与最初 camaraderie 的友爱对立。",
+    "trap": "原选 E/F 主要对立于 optimistic，却分别为绝望和挫败，并未共同准确概括 camaraderie 的关系反面。",
+    "errorAssessment": "个人明确记下 for all 的让步功能；原选 E/F 表明负面方向已抓到，但对照的具体维度选得不够准。",
+    "nextAction": "将 optimistic 和 camaraderie 分别标为情绪、关系；证明 A/D 共同回应“关系恶化”，再区分绝望与挫败。",
+    "tags": [
+      "转折让步",
+      "同义陷阱"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "acrimony",
+        "pos": "n.",
+        "core": "尖刻、激烈敌意",
+        "context": "委员会内部的尖刻争执与敌意",
+        "reason": "选择：与最初的友爱关系形成直接反差。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "controversy",
+        "pos": "n.",
+        "core": "争议、争论",
+        "context": "委员会存在的争议",
+        "reason": "排除：有争议不必然存在怨恨，不能与 A/D 一样保留强烈敌意。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "apathy",
+        "pos": "n.",
+        "core": "冷漠、缺乏兴趣",
+        "context": "成员不关心事务的冷淡",
+        "reason": "排除：无兴趣与充满敌意不同，且缺少等价选项。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "rancor",
+        "pos": "n.",
+        "core": "积怨、怨恨",
+        "context": "成员之间持续的怨恨",
+        "reason": "选择：与 A 在本句同指人际关系中的敌意。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "despair",
+        "pos": "n.",
+        "core": "绝望、失去希望",
+        "context": "委员会的绝望情绪",
+        "reason": "排除：虽可与乐观相反，却未说明成员间由友好变敌对，也不等同挫败感。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "frustration",
+        "pos": "n.",
+        "core": "受挫、沮丧",
+        "context": "办事受阻产生的挫败",
+        "reason": "排除：受挫不等于绝望或怨恨，未落实 camaraderie 的关系对照。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "5b17d5b8",
+    "title": "陌生人迅速成为团队",
+    "translation": "实验表明，在一群陌生人之间激发____感，竟然容易得令人吃惊：只需告诉他们将作为一个团队合作，他们就会立刻开始像团队一样协作。",
+    "signals": [
+      "冒号",
+      "just tell",
+      "as a team",
+      "immediately"
+    ],
+    "logic": "冒号后的实际行为解释空格：陌生人迅速把自己视为共同体并协作，核心是同伴联结而不是上下级命令。",
+    "pairReason": "D solidarity 与 E camaraderie 在此都指成员间的团结和伙伴情谊；两种完成句都说明团队身份很容易被激发。",
+    "trap": "原选 C obedience 是对命令或权威的服从。这里虽有 tell 的动作，结果的重点却是共同协作，不是听命。",
+    "errorAssessment": "用户原笔记辨析 obedience、solidarity/solitary 和 camaraderie；原选 C/E 将服从与伙伴团结混成一对。",
+    "nextAction": "看到 tell 不先猜服从，先复述它造成的行为结果；用“彼此团结”分别解释 D/E。",
+    "tags": [
+      "重述例证",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "dominance",
+        "pos": "n.",
+        "core": "支配、优势地位",
+        "context": "群体中的主导感",
+        "reason": "排除：题干没有谁压过谁或占主导的细节。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "hierarchy",
+        "pos": "n.",
+        "core": "等级制度、层级",
+        "context": "群体中地位高低的秩序",
+        "reason": "排除：协作不等于等级关系，且不与 dominance 严格同义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "obedience",
+        "pos": "n.",
+        "core": "服从、顺从",
+        "context": "对指示或权威的服从",
+        "reason": "排除：题干强调成员作为团队合作，而非服从领导者。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "solidarity",
+        "pos": "n.",
+        "core": "团结、共同支持",
+        "context": "陌生人之间的团结感",
+        "reason": "选择：直接概括共同合作的行为。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "camaraderie",
+        "pos": "n.",
+        "core": "伙伴情谊、同伴间亲密友好",
+        "context": "团队成员之间的伙伴感",
+        "reason": "选择：与 D 在本句均指团队内部的联结。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "optimism",
+        "pos": "n.",
+        "core": "乐观",
+        "context": "对合作前景的积极期待",
+        "reason": "排除：没有未来结果的评价，合作本身不证明乐观。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "3a361bf0",
+    "title": "水电早已属于常规能源",
+    "translation": "有些可再生能源技术相当____：例如，水坝和河流提供的水电自 20 世纪初以来一直是发电来源，如今供应全球 16% 的电力。",
+    "signals": [
+      "冒号",
+      "for example",
+      "since the early 1900s",
+      "sixteen percent worldwide"
+    ],
+    "logic": "长期使用和如今具有可观份额共同说明这些技术早已成熟普及，属于常规或主流应用；题干没有成本或效率比较。",
+    "pairReason": "C mainstream 与 D conventional 在这里都把技术描述为已有广泛、长期应用的常规选择，而非新奇边缘技术。",
+    "trap": "原选 B effective 仅说有效，E influential 说有影响；二者不能合成“已广泛沿用”的同一评价。",
+    "errorAssessment": "个人记录为空；从原选只能确认“有效/有影响”与“常规普及”的维度混淆，当时推理尚无证据。",
+    "nextAction": "分别用“使用了一百多年”和“占全球16%”解释沿用与普及；说明这些数字为何不能直接证明廉价或效率高。",
+    "tags": [
+      "重述例证",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "inexpensive",
+        "pos": "adj.",
+        "core": "便宜的",
+        "context": "成本低的能源技术",
+        "reason": "排除：没有成本、价格或费用资料。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "effective",
+        "pos": "adj.",
+        "core": "有效的",
+        "context": "能达到发电目的的技术",
+        "reason": "排除：虽不与事实冲突，但没有与 E 等价，也未概括长期普及的重点。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "mainstream",
+        "pos": "adj.",
+        "core": "主流的、广为接受的",
+        "context": "已进入主流应用的技术",
+        "reason": "选择：长期供应相当份额的电力体现广泛应用。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "conventional",
+        "pos": "adj.",
+        "core": "常规的、惯常的",
+        "context": "长期采用的常规技术",
+        "reason": "选择：与 C 在此同指已有成熟广泛应用。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "influential",
+        "pos": "adj.",
+        "core": "有影响力的",
+        "context": "对能源或社会有影响的技术",
+        "reason": "排除：影响力不是 effective 的同义，也不直接等于常规使用。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "appealing",
+        "pos": "adj.",
+        "core": "有吸引力的",
+        "context": "令人愿意采用的技术",
+        "reason": "排除：实际应用份额并未直接描述人们的喜爱或偏好。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "8746d9a7",
+    "title": "数学进步需要质疑公论",
+    "translation": "____往往是数学发现的一个标志：与所有智力探索一样，当数学研究者抵制顺从公认观点的诱惑时，数学才会取得进展。",
+    "signals": [
+      "冒号",
+      "resist temptation",
+      "acquiesce to",
+      "received opinion"
+    ],
+    "logic": "resist 与 acquiesce 嵌套，整体是“不随声附和公论”。它引出对既有观点的异议和争论，而不只是在强调中立或坚持。",
+    "pairReason": "D Controversy 与 F Disputation 都使数学发现与争议、辩论相连；后半句中的拒绝顺从既有观点为二者提供共同依据。",
+    "trap": "原选 A/E 是不偏私和客观，属于对证据的态度；它们不直接表达对既有观点提出异议。C Creativity 虽与发现常有关，也不能据常识替代文本。",
+    "errorAssessment": "用户已记下 received opinion、公论及争论词义；原选 A/E 的具体来源未知，不能据此断言缺乏批判思考。",
+    "nextAction": "先将 resist ... acquiesce 整体翻成“不肯顺从”，再用一句话说明为何会出现观点争论。",
+    "tags": [
+      "否定范围",
+      "重述例证"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "Impartiality",
+        "pos": "n.",
+        "core": "不偏私、公正",
+        "context": "数学判断不偏袒某一方",
+        "reason": "排除：拒绝顺从公论不等于对各方一视同仁，未直接回指关键行为。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "Persistence",
+        "pos": "n.",
+        "core": "坚持、持续努力",
+        "context": "研究者长期坚持",
+        "reason": "排除：题干未说明持续多久或克服反复失败。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "Creativity",
+        "pos": "n.",
+        "core": "创造力",
+        "context": "产生新想法的能力",
+        "reason": "排除：与发现有关但范围宽；没有另一个选项与之形成相同句义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "Controversy",
+        "pos": "n.",
+        "core": "争议、意见冲突",
+        "context": "对数学观点产生分歧",
+        "reason": "选择：不默许公认看法正为异议提供依据。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "Objectivity",
+        "pos": "n.",
+        "core": "客观性",
+        "context": "不受个人感情左右的判断",
+        "reason": "排除：客观与异议不是同一维度，不能把不从众直接推成无偏见。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "Disputation",
+        "pos": "n.",
+        "core": "争辩、论争",
+        "context": "围绕观点展开辩论",
+        "reason": "选择：与 D 在这里都描述挑战既有观点产生的争论。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "ddc45c66",
+    "title": "微生物总量：站点词对待核",
+    "translation": "研究人员指出，微生物虽然____，但它们构成的地球上活原生质的量，远远超过所有人类、动物和植物合在一起的总量。",
+    "signals": [
+      "although",
+      "microbes",
+      "far more ... than ... combined"
+    ],
+    "logic": "句子对比个体微生物的某种不起眼特征与其巨大的总体生物物质量。看不见与总体量大能够构成让步；个体极小与总体量大同样能够成立。仅凭后半句不能把“多”改写成“常见”。",
+    "pairReason": "站点标 A invisible / F ethereal，并把两者都解作难以感知；但词典中 ethereal 的空灵、非物质或轻盈精致不直接等于不可见，A/F 的完整句义等价尚不能确证。C diminutive / E minuscule 是明确的“极小”词对，也能形成个体小而总量大的让步。保留站点答案，不把替代判断冒充官方答案。",
+    "trap": "原选 A/E 将不可见与极小混合，确实不是严格等价；但不能因此认定站点 A/F 无争议。需要核对原始官方题目及答案，不能为配对硬改 ethereal 的词义。",
+    "errorAssessment": "用户笔记对 ethereal 的轻盈、优美义有词典依据，不能仅因其不同于站点“飘渺≈不可见”就判为词义错误。本题标 needs_review，暂停将其计入可靠纠错规律。",
+    "nextAction": "先分开“可见性”“个体大小”“总体数量”三个维度，说明 A/E 不等价；查得正式答案前，不强记 invisible=ethereal。",
+    "tags": [
+      "词义争议",
+      "转折让步",
+      "同义陷阱"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "invisible",
+        "pos": "adj.",
+        "core": "看不见的、不可见的",
+        "context": "肉眼无法看见的微生物",
+        "reason": "站点选择：单项可与巨大总体量形成让步；但与 F 是否等价尚待核。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "omnipresent",
+        "pos": "adj.",
+        "core": "无所不在的",
+        "context": "到处都存在的微生物",
+        "reason": "排除：与 D 同义，但普遍存在与总体量巨大相互顺应，不能自然承担所需让步。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "diminutive",
+        "pos": "adj.",
+        "core": "极小的、小型的",
+        "context": "个体尺寸很小的微生物",
+        "reason": "站点未选：与 E 是清楚的微小词对，且个体小/总量大有合理让步；不宜强行断言不通。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "ubiquitous",
+        "pos": "adj.",
+        "core": "无处不在的、普遍存在的",
+        "context": "到处可见其存在的微生物",
+        "reason": "排除：与 B 可配对，但没有和后文构成明显反差。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "minuscule",
+        "pos": "adj.",
+        "core": "极小的、微不足道的",
+        "context": "个体极其微小的微生物",
+        "reason": "站点未选：此处尺寸义与 C 等价；与原选 A 的不可见不等价，是否应为正式答案仍待核。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "ethereal",
+        "pos": "adj.",
+        "core": "空灵的、非物质般的；异常轻盈精致的",
+        "context": "若按站点解释则为难以感知，但这一借义存疑",
+        "reason": "站点选择、教练保留：词典不把 ethereal 直接定义为 invisible；微生物有物质实体，需额外语境才能支持该比喻。",
+        "decision": "select"
+      }
+    ],
+    "status": "needs_review",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": [
+      {
+        "title": "Merriam-Webster：ethereal",
+        "url": "https://www.merriam-webster.com/dictionary/ethereal",
+        "checked_at": "2026-12-03",
+        "note": "核对非物质、空灵及精致义；不能据此直接等同 invisible。"
+      },
+      {
+        "title": "Oxford Learner’s Dictionaries：ethereal",
+        "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/ethereal",
+        "checked_at": "2026-12-03",
+        "note": "检索返回词条正文，强调轻盈优美、仿佛超凡的意义。"
+      }
+    ]
+  },
+  {
+    "key": "59692d83",
+    "title": "民调波动的被否定解释",
+    "translation": "这位竞选官员主张，候选人支持率的大幅波动，不是选民的____造成的，而是民调的误差幅度以及彼此不同的方法造成的。",
+    "signals": [
+      "large swings",
+      "a result not of ... but rather of ...",
+      "electorate / polls"
+    ],
+    "logic": "not of 否定一个看似可解释波动的原因，再由 but rather of 提供另一个原因；被否定的原因仍应是能造成波动的易变性，不能因有 not 就填稳定。",
+    "pairReason": "C capriciousness 与 D volatility 都让前半部分表示官员否认选民反复易变导致民调波动，随后将波动归给测量方法。",
+    "trap": "原选 A/F 的准确和一丝不苟原本就不能自然解释大幅波动；对原因的否定并不会把原因内容自动取反。",
+    "errorAssessment": "用户回顾已标出 not of / but rather 并记“直接趋同”；宜理解为波动与其被否定的易变原因同一语义链，而非所有 not 都忽略。",
+    "nextAction": "把整句拆成“现象＝波动；否认原因＝选民易变；主张原因＝民调差异”，然后分别代入 C/D。",
+    "tags": [
+      "否定范围",
+      "因果解释"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "exactitude",
+        "pos": "n.",
+        "core": "精确、准确性",
+        "context": "选民的精确性",
+        "reason": "排除：精确不是选民支持意向大幅变化的自然解释，也不与 F 完全同义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "resurgence",
+        "pos": "n.",
+        "core": "再度兴起、复苏",
+        "context": "选民力量或参与的复兴",
+        "reason": "排除：没有先衰后盛的时间信息，不能解释支持率来回波动。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "capriciousness",
+        "pos": "n.",
+        "core": "反复无常、任性易变",
+        "context": "选民偏好反复变化",
+        "reason": "选择：是可能造成波动但被官员否定的原因。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "volatility",
+        "pos": "n.",
+        "core": "易变、不稳定",
+        "context": "选民支持意向的不稳定性",
+        "reason": "选择：与 C 一样使整句否认选民易变的解释。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "partisanship",
+        "pos": "n.",
+        "core": "党派偏向、偏袒",
+        "context": "选民的党派立场",
+        "reason": "排除：固定偏向不等于反复变化，也缺少等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "scrupulousness",
+        "pos": "n.",
+        "core": "一丝不苟；恪守原则",
+        "context": "选民的认真细致或严谨",
+        "reason": "排除：不直接造成支持率大幅波动，不能因 not 就选与波动反向的词。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "b9ee64a3",
+    "title": "网站从自由尝试走向稳重",
+    "translation": "一本说明如何向网站添加内容的程序手册的出现，可能标志着网站历史上一个新的、更____的阶段；一些贡献者无疑会开始怀念那些不可预测、凡事自己动手的日子。",
+    "signals": [
+      "manual describing procedures",
+      "new, more",
+      "nostalgic",
+      "unpredictable do-it-yourself days"
+    ],
+    "logic": "手册带来明确流程；怀念旧日的随意和不可预测，暗示新阶段更严肃稳重。and 连结两个后果，不能据此抹平新旧反差。",
+    "pairReason": "D sober 与 F staid 在这里都指阶段或氛围变得严肃持重、不再那么随兴，两种完成句保留相同的新旧风格对照。",
+    "trap": "原选 B reticent 是不愿表露或沉默寡言，常指人及其表达；它与 F 的稳重保守不是同义。E prescribed 有规定之义，也可能让人联想到流程，但没有与 D/F 相同的风格含义。",
+    "errorAssessment": "个人记录为空，尚无证据说明选择 B 的原因；能核实的是 B/F 混合了表达意愿与整体风格。",
+    "nextAction": "先写“以前随兴不可预测，现在更严肃规整”；再把 sober 与 staid 代入 phase，排除只描述人少说话的 reticent。",
+    "tags": [
+      "今昔对照",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "fickle",
+        "pos": "adj.",
+        "core": "反复无常的、易变的",
+        "context": "网站阶段更加多变",
+        "reason": "排除：这重复旧日不可预测的特征，不能解释怀念旧日。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "reticent",
+        "pos": "adj.",
+        "core": "沉默寡言的、不愿透露的",
+        "context": "网站阶段变得不愿表达",
+        "reason": "排除：reticent 侧重不愿说，不是稳重；与 phase 的搭配也不自然。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "indecisive",
+        "pos": "adj.",
+        "core": "犹豫不决的、未决的",
+        "context": "网站发展更犹豫不定",
+        "reason": "排除：手册带来程序，并未说明决策犹豫；也不严格等于 fickle。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "sober",
+        "pos": "adj.",
+        "core": "严肃持重的；清醒的",
+        "context": "网站进入更严肃规整的阶段",
+        "reason": "选择：此处不取未醉义，强调不再随意热闹。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "prescribed",
+        "pos": "adj./过去分词",
+        "core": "规定的、指定的",
+        "context": "被规定好的网站阶段",
+        "reason": "排除：规定流程是线索，但 prescribed phase 不如 D/F 自然概括风格，且没有等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "staid",
+        "pos": "adj.",
+        "core": "稳重的、一本正经的、保守的",
+        "context": "网站阶段更持重规矩",
+        "reason": "选择：与 D 在新旧对照中共同表达少了随兴的严肃性。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "5673cbd7",
+    "title": "证据薄弱却不断重复的指控",
+    "translation": "这位作者在 1981 年的一本书中首次指控该官员从事间谍活动；尽管这套指控远非____，充斥着推测而不是有说服力的证据，这项指控从那以后却一直被不间断地反复提起。",
+    "signals": [
+      "though",
+      "far from",
+      "full of suppositions",
+      "rather than compelling evidence",
+      "relentlessly ever since"
+    ],
+    "logic": "推测多、证据少说明指控论证不牢靠；far from 已承担否定，因此空格填牢不可破。外层 though 对照的是证据薄弱但指控持续流传。",
+    "pairReason": "C unassailable 与 F airtight 都把被 far from 否定的性质写成论证无懈可击，完成句均表示指控没有充分证据、容易受质疑。",
+    "trap": "原选 B/D 与 far from 叠加反而说指控远非不可信，即相当可信，和推测而非证据冲突。",
+    "errorAssessment": "用户已记下 airtight 的比喻义；原选 B/D 表明最后完成句的极性与证据方向相反，但当时为何遗漏 far from 尚无证据。",
+    "nextAction": "将 far from 用中文显式写成“远不能算”；依次读出“远不能算无懈可击”和“远不能算不可信”，核对哪句符合推测多。",
+    "tags": [
+      "否定范围",
+      "重述例证"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "unambitious",
+        "pos": "adj.",
+        "core": "没有雄心的、目标不高的",
+        "context": "指控论证缺乏抱负",
+        "reason": "排除：证据强弱与目标大小不是同一维度。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "unconvincing",
+        "pos": "adj.",
+        "core": "不能令人信服的",
+        "context": "论证不可信",
+        "reason": "排除：far from unconvincing 会变为并非不可信，与证据薄弱相反。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "unassailable",
+        "pos": "adj.",
+        "core": "不容攻破或反驳的",
+        "context": "指控无懈可击",
+        "reason": "选择：far from 否定牢靠性，恰与推测多相符。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "implausible",
+        "pos": "adj.",
+        "core": "不似真实的、难以置信的",
+        "context": "指控不合情理",
+        "reason": "排除：经 far from 否定会变成并非不可信，方向错误。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "coherent",
+        "pos": "adj.",
+        "core": "连贯的、有条理的",
+        "context": "论证前后连贯",
+        "reason": "排除：推测多不必然缺乏连贯性；题干集中在证据是否足以确证。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "airtight",
+        "pos": "adj.",
+        "core": "不透气的；严密无漏洞的",
+        "context": "指控证据链无懈可击",
+        "reason": "选择：在 case 的语境取严密义，和 C 同受 far from 否定。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "f790e956",
+    "title": "技术并不天然缩小差距",
+    "translation": "技术对社会并非天生就有____的作用；事实上，有些技术进步抵消了那些正在减少经济不平等的社会变革。",
+    "signals": [
+      "does not",
+      "inherently",
+      "in fact",
+      "some",
+      "counteracted",
+      "reducing economic inequality"
+    ],
+    "logic": "部分技术反而阻碍缩小差距，构成反例，推翻“技术本质上必定促进平等”的笼统说法；不能扩大为所有技术都永远有害。",
+    "pairReason": "A leveling 与 F equalizing 都指缩小差距、使社会更平等；两句都是否认技术天然具备这一作用。",
+    "trap": "原选 D beneficial 太宽，经济平等只是潜在好处之一；否认必然缩小差距并不等于否认所有好处。",
+    "errorAssessment": "个人字段为空，实际推理尚无证据；原选 D/F 可见把一个具体效果与笼统好处混配。",
+    "nextAction": "圈出 inherently、some 和 economic inequality；把结论限制在“并非天然促进平等”，排除更宽的 beneficial。",
+    "tags": [
+      "否定范围",
+      "范围强度"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "leveling",
+        "pos": "adj./分词",
+        "core": "使处于同一水平的",
+        "context": "缩小社会经济差距的",
+        "reason": "选择：与减少经济不平等直接对应，且受 does not inherently 否定。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "pernicious",
+        "pos": "adj.",
+        "core": "有害的、恶性的",
+        "context": "对社会有严重危害的",
+        "reason": "排除：否定天然有害不能由阻碍平等的反例推出。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "corrupting",
+        "pos": "adj./分词",
+        "core": "腐蚀道德的、使败坏的",
+        "context": "使社会道德或制度腐败的",
+        "reason": "排除：题干只谈经济差距，没有腐败或道德败坏的具体证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "beneficial",
+        "pos": "adj.",
+        "core": "有益的",
+        "context": "带来一般社会好处的",
+        "reason": "排除：范围过宽，不能与只指平等效果的 F 形成等价句。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "unsound",
+        "pos": "adj.",
+        "core": "不健全的、不可靠的",
+        "context": "对社会不稳妥或不健康的",
+        "reason": "排除：不直接描述经济平等，且 unsound effect 搭配也不适合本义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "equalizing",
+        "pos": "adj./分词",
+        "core": "使平等的、均等化的",
+        "context": "缩小不平等的",
+        "reason": "选择：与 A 在此都指使社会经济地位更平等。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "c52b364e",
+    "title": "有效治疗成为支柱",
+    "translation": "吸入式类固醇在防止哮喘发作方面如此有效，以至于医生如今把它们视为治疗的____。",
+    "signals": [
+      "So effective ... that",
+      "staving off",
+      "now regard"
+    ],
+    "logic": "倒装的 so ... that 强调疗效显著并带来重要地位：这种治疗成为核心支撑，而不只是在其他治疗之外补一点。",
+    "pairReason": "A a mainstay of 与 E a foundation of 都表示这类药物是治疗的核心支柱或基础，两个完成句给出的重要性相同。",
+    "trap": "原选 C/D 确实可表达补充，却把其地位降为辅助，未体现 so effective 导致的核心地位。此处是题目逻辑，不构成实际用药建议。",
+    "errorAssessment": "用户笔记已辨清 supplement/complement 与 antithesis；原选表明词对找对了一组，但未检验其在整句中的地位强度。",
+    "nextAction": "先预测“核心手段”，再对比支柱/基础与补充；解释为何两个补充词即使近义也不能胜任本句。",
+    "tags": [
+      "因果解释",
+      "同义陷阱"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "a mainstay of",
+        "pos": "n.短语",
+        "core": "……的支柱、主要依靠",
+        "context": "治疗的主要支柱",
+        "reason": "选择：直接体现显著疗效带来的核心地位。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "a precursor to",
+        "pos": "n.短语",
+        "core": "……的前身、先驱",
+        "context": "正式治疗的前身或先导",
+        "reason": "排除：没有先后发展阶段的证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "a supplement to",
+        "pos": "n.短语",
+        "core": "对……的补充",
+        "context": "治疗之外的辅助补充",
+        "reason": "排除：与 D 可成近义组，但没有体现被强调的主要作用。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "a complement to",
+        "pos": "n.短语",
+        "core": "与……相配合的补充",
+        "context": "使其他治疗更完整的辅助办法",
+        "reason": "排除：重心仍是辅助配合，不是成为治疗基础。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "a foundation of",
+        "pos": "n.短语",
+        "core": "……的基础",
+        "context": "治疗的基本支撑",
+        "reason": "选择：与 A 在此同指核心治疗手段。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "an antithesis to",
+        "pos": "n.短语",
+        "core": "……的对立面",
+        "context": "与治疗相反的东西",
+        "reason": "排除：与有效防止发作的正面评价直接冲突。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "5964fa9e",
+    "title": "铁路著述中的赞颂对象",
+    "translation": "大量关于铁路的著述都在寻找值得____的人，因此其中充满了对企业家和管理者的赞颂。",
+    "signals": [
+      "thus",
+      "replete with",
+      "encomiums"
+    ],
+    "logic": "thus 给出结果：既然书中满是赞辞，前面的寻找对象就是为了赞扬其价值，而非指控、痛骂或模仿。",
+    "pairReason": "C exalt 与 D valorize 都使著述的目的变成抬高、肯定人物的价值，后文 encomiums 正是这种赞颂的表现。",
+    "trap": "原选 B rehabilitate 是恢复声誉或地位，不仅是赞美；题干未说这些人物先前受损或遭污名。",
+    "errorAssessment": "用户回顾明确指出动作发出者是铁路著述，并记下赞美方向；这是可核实的复盘结论，但不代表原始推理已被完整记录。",
+    "nextAction": "先把 encomiums 译成“赞辞”，再说出 B 多出的“恢复先前损失”条件；独立代入 C/D。",
+    "tags": [
+      "因果解释",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "indict",
+        "pos": "v.",
+        "core": "起诉、控告；指责",
+        "context": "指控铁路业人物",
+        "reason": "排除：与满篇赞辞方向相反；并非所有批评都等于法律起诉。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "rehabilitate",
+        "pos": "v.",
+        "core": "使康复；恢复名誉地位",
+        "context": "为人物恢复声誉",
+        "reason": "排除：需要既有声誉受损等背景，题干没有这一额外条件。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "exalt",
+        "pos": "v.",
+        "core": "赞扬、抬高、颂扬",
+        "context": "颂扬企业家或管理者",
+        "reason": "选择：能自然导致后文充满赞辞。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "valorize",
+        "pos": "v.",
+        "core": "赋予价值、提高地位或评价",
+        "context": "肯定并抬高人物的价值",
+        "reason": "选择：在赞辞语境中与 C 同样表示推崇，并非只指经济上的抬价。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "emulate",
+        "pos": "v.",
+        "core": "努力仿效、赶上",
+        "context": "以人物为榜样加以模仿",
+        "reason": "排除：著述寻找可赞美的人不等于作者要模仿其行为。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "excoriate",
+        "pos": "v.",
+        "core": "严厉斥责、痛斥",
+        "context": "痛斥铁路业人物",
+        "reason": "排除：与 encomiums 的赞扬方向相反。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": [
+      {
+        "title": "Merriam-Webster：valorize",
+        "url": "https://www.merriam-webster.com/dictionary/valorize",
+        "checked_at": "2026-12-03",
+        "note": "核对赋予价值或优点的义项，支持本题推崇人物的语境义。"
+      }
+    ]
+  },
+  {
+    "key": "0ecaaa22",
+    "title": "帮忙背后的私利",
+    "translation": "普赖斯知道怎样给别人帮忙：有时仅仅出于善意，但常常是出于____。",
+    "signals": [
+      "sometimes just from kindness",
+      "but often",
+      "out of"
+    ],
+    "logic": "同一种帮忙行为可以有不同动机；but 把少数纯善意与更常见的谋私利动机相对照。",
+    "pairReason": "A self-interest 与 D opportunism 在本句均说明他借帮忙为自己谋好处，和单纯善意相反；不要求二词在所有语境完全同义。",
+    "trap": "原选 C magnanimity 是宽宏慷慨，仍与 kindness 同向；与 A 的私利不能组成等价的动机。",
+    "errorAssessment": "用户原笔记已接近 opportunism 的趋利义；应把“不公情景”修正为利用机会或形势，机会本身不一定不公，关键是少顾原则与后果。",
+    "nextAction": "保持“行为相同、动机不同”，用“借帮忙谋利”代入 A/D；区分慷慨与自利。",
+    "tags": [
+      "转折让步",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "self-interest",
+        "pos": "n.",
+        "core": "自身利益、自利",
+        "context": "为自己谋取利益",
+        "reason": "选择：与纯粹善意的动机形成对照。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "benevolence",
+        "pos": "n.",
+        "core": "仁慈、善意",
+        "context": "出于善心帮助别人",
+        "reason": "排除：只是重复 kindness，未提供 but 后的不同动机。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "magnanimity",
+        "pos": "n.",
+        "core": "宽宏大量、慷慨",
+        "context": "出于宽厚慷慨",
+        "reason": "排除：仍属于善意一侧，和 A 的自身利益不等价。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "opportunism",
+        "pos": "n.",
+        "core": "投机主义、见机谋利",
+        "context": "利用帮忙的机会为自己谋好处",
+        "reason": "选择：本句取自利动机，与 A 完成相同的对照。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "disinterest",
+        "pos": "n.",
+        "core": "无私、公正；无兴趣",
+        "context": "出于无私不偏的立场",
+        "reason": "排除：本题动机语境取无私义，与私利相反；不能混成 uninterested 的单一义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "mercy",
+        "pos": "n.",
+        "core": "慈悲、宽恕、怜悯",
+        "context": "因怜悯而帮助",
+        "reason": "排除：仍是善意动机，不支持转向谋利。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": [
+      {
+        "title": "Merriam-Webster：opportunism",
+        "url": "https://www.merriam-webster.com/dictionary/opportunism",
+        "checked_at": "2026-12-03",
+        "note": "利用机会或情势，往往不顾原则与后果；不要求情势本身“不公”。"
+      }
+    ]
+  },
+  {
+    "key": "71fca95e",
+    "title": "盐鳕鱼补足日常饮食",
+    "translation": "在 19 世纪的波多黎各，食用盐渍鳕鱼的习惯扩展到全体民众；在较贫寒家庭的餐桌上，它成为一种____食物，为其他食材增添风味，并提供急需的蛋白质。",
+    "signals": [
+      "entire population",
+      "humbler families",
+      "adding flavor to other products",
+      "supplying much-needed protein"
+    ],
+    "logic": "空格后的两个功能说明鳕鱼是在其他食物基础上补充风味和营养。普及程度和贫寒背景不是决定其功能定位的直接线索。",
+    "pairReason": "D a supplemental 与 E a complementary 都把鳕鱼描述为补充既有饮食的食物，分别带入后都说明它增添风味并补足营养。",
+    "trap": "原选 C essential 强调不可或缺，F commonplace 强调常见；一个说重要性，一个说普及度，均不等价于后文明确的补充功能。",
+    "errorAssessment": "用户记下两个补充词；原选 C/F 显示可能抓了急需或普及细节，但具体当时思路尚无证据，不能确定是哪一个线索导致。",
+    "nextAction": "优先为 adding/supplying 写一个共同概括“补足其他食物”；分别解释必需、常见、补充三个不同维度。",
+    "tags": [
+      "重述例证",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "an exotic",
+        "pos": "adj.短语",
+        "core": "异国的、新奇的",
+        "context": "带有异域特色的食物",
+        "reason": "排除：没有产地或陌生感的证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "an affordable",
+        "pos": "adj.短语",
+        "core": "负担得起的",
+        "context": "价格可承受的食物",
+        "reason": "排除：贫寒背景可能使人联想价格，但题干未给价格信息，后文写的是功能。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "an essential",
+        "pos": "adj.短语",
+        "core": "必不可少的",
+        "context": "不可缺少的食物",
+        "reason": "排除：急需蛋白质不等于只有鳕鱼不可替代，也不与 F 等价。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "a supplemental",
+        "pos": "adj.短语",
+        "core": "补充的、额外添加的",
+        "context": "补充主有饮食的食物",
+        "reason": "选择：增味、供给蛋白质都是补充已有食物的作用。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "a complementary",
+        "pos": "adj.短语",
+        "core": "补足的、相辅相成的",
+        "context": "与其他食物互补的食物",
+        "reason": "选择：与 D 在这里都指补充营养与风味。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "a commonplace",
+        "pos": "adj.短语",
+        "core": "常见的、普通的",
+        "context": "十分常见的食物",
+        "reason": "排除：全民食用可支持常见，却不能概括后文强调的功能，也不等价于必需。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "bac880db",
+    "title": "环保与经济收益可以兼得",
+    "translation": "许多理论家认为，防治工业污染的措施必然会提高生产成本，但最近几份报告记录了一些创新，它们在____环境损害的同时，也带来了经济收益。",
+    "signals": [
+      "necessarily increase production costs",
+      "but",
+      "while also",
+      "economic benefits"
+    ],
+    "logic": "转折反驳的是环保必然付出经济代价：这些创新既减轻环境损害，又带来收益。空格需保持改善环境的方向，同时不擅自升级成完全杜绝。",
+    "pairReason": "D mitigate 与 E curtail 都表示使环境损害减少，两个完成句都说明环境改善和经济收益可以同时实现。",
+    "trap": "原选 B preclude 是阻止发生、排除可能，强于 D/E 的减轻或缩减。A offset 在此应译“抵消、补偿”，不能因站点写“偏移”而误排；但其抵消影响不如 D/E 直接减少损害构成紧密等价对。",
+    "errorAssessment": "用户明确记“preclude 太绝对”，这是对词义强度的复盘；不要把规则泛化成所有强词都不选，应先比较本题的证据和配对含义。",
+    "nextAction": "把 preclude、mitigate、curtail、offset 分成“防止发生”“减轻程度”“减少数量或范围”“以相反作用抵消”；再验证 D/E 的共同句义。",
+    "tags": [
+      "范围强度",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "offset",
+        "pos": "v.",
+        "core": "抵消、补偿",
+        "context": "以其他作用抵消环境损害",
+        "reason": "排除为最佳等价对：并非“偏移”；可能与减轻影响接近，但强调抵偿关系，题干未写相反力量，D/E 更直接同指减少损害。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "preclude",
+        "pos": "v.",
+        "core": "使不能发生、排除可能",
+        "context": "防止环境损害发生",
+        "reason": "排除：比减少或减轻更强，与原选 E 不等价，缺少完全防止的限定证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "disclose",
+        "pos": "v.",
+        "core": "透露、揭示",
+        "context": "揭示环境损害",
+        "reason": "排除：只说明让人知道，并未减少损害，无法承接防治污染的讨论。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "mitigate",
+        "pos": "v.",
+        "core": "减轻、缓和",
+        "context": "降低环境损害的程度",
+        "reason": "选择：体现环保效果，与经济收益并存。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "curtail",
+        "pos": "v.",
+        "core": "削减、限制",
+        "context": "减少环境损害的数量或范围",
+        "reason": "选择：与 D 在本句同指减少环境危害。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "divulge",
+        "pos": "v.",
+        "core": "泄露、透露",
+        "context": "公开原先未公开的环境损害",
+        "reason": "排除：与 C 的披露方向接近，但揭露不等于环保改善。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": [
+      {
+        "title": "Merriam-Webster：offset",
+        "url": "https://www.merriam-webster.com/dictionary/offset",
+        "checked_at": "2026-12-03",
+        "note": "及物动词取抵消、补偿义；站点的“偏移”不是本句适用义项。"
+      }
+    ]
+  },
+  {
+    "key": "87a66170",
+    "title": "短暂占据物理学研究焦点",
+    "translation": "物理学的“墓地”里散布着失败理论的残骸、无法解释的效应，以及那些曾短暂____研究聚光灯、随后又迅速从人们视野中消失的反常粒子。",
+    "signals": [
+      "briefly",
+      "the research spotlight",
+      "then",
+      "rapidly fade from view"
+    ],
+    "logic": "spotlight 是研究关注的比喻；先短暂成为焦点，后迅速被遗忘。因此空格需要获得关注，不是使关注更强、更久或熄灭。",
+    "pairReason": "D capture 与 F secure 均表示获得研究界的关注；两种完成句都保持“短暂得到关注→迅速消失”的时间变化。",
+    "trap": "原选 A douse 把聚光灯熄灭，B intensify 把它增强，二者方向相反，也没有共同说明这些研究对象一度成为焦点。",
+    "errorAssessment": "用户回顾补充 secure 的获得义与 douse、perpetuate 的词义；尚无证据还原当时 A/B 的具体选择依据。",
+    "nextAction": "把 spotlight 改写成“研究者关注”，重新翻译每个动词搭配；以“获得关注”验证 D/F。",
+    "tags": [
+      "时间对照",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "douse",
+        "pos": "v.",
+        "core": "泼灭、熄灭",
+        "context": "浇灭研究的聚光灯",
+        "reason": "排除：意味着让关注消失，不能表达先成为焦点再淡出的历程。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "intensify",
+        "pos": "v.",
+        "core": "加强、增强",
+        "context": "加强研究关注的强度",
+        "reason": "排除：并未说研究对象得到关注，且不与 A 同义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "perpetuate",
+        "pos": "v.",
+        "core": "使持续、使永久化",
+        "context": "让研究关注长期延续",
+        "reason": "排除：与 briefly 和迅速淡出相冲突。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "capture",
+        "pos": "v.",
+        "core": "捕获；吸引、赢得",
+        "context": "吸引并占据研究关注",
+        "reason": "选择：capture the spotlight 是获得焦点地位的比喻。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "extinguish",
+        "pos": "v.",
+        "core": "熄灭、使消失",
+        "context": "使研究聚光灯熄灭",
+        "reason": "排除：与 A 接近，但不符合先短暂获得关注的时间关系。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "secure",
+        "pos": "v.",
+        "core": "获得、取得；使安全稳固",
+        "context": "赢得研究界的注意",
+        "reason": "选择：这里是动词获得义，与 D 在 spotlight 搭配中等价。",
+        "decision": "select"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  },
+  {
+    "key": "f545f227",
+    "title": "冷静评估国家前景",
+    "translation": "约翰·德拉马尼·马哈马愿意如此____地考虑自己国家的未来，这表明他作为作家的成熟：他的回忆录诚实得令人欣赏，倾向于作出清醒的评估，而不是夸大成就。",
+    "signals": [
+      "冒号",
+      "honest",
+      "clear-eyed assessments",
+      "rather than exaggerated accounts"
+    ],
+    "logic": "冒号解释空格；清醒评估并避免夸大，突出的是不被情绪或自我吹嘘带走、以分析看待现实，不只是看得深。",
+    "pairReason": "B dispassionately 与 E analytically 在 clear-eyed assessments 的限定下都表示冷静理性地评估未来；两句都与夸大成就相对。",
+    "trap": "原选 C insightfully 是有洞见、有深度，可能是优点，却不保证客观克制；它与 E 不必形成相同的反夸大评价。",
+    "errorAssessment": "用户回顾已明确“insight 不等价客观冷静”，这是与题干证据一致的区分；不把其自动升级为已稳定掌握。",
+    "nextAction": "为 clear-eyed 写“冷静理性”，为 insightful 写“洞察深”；说明深刻并不必然不夸大，再代入 B/E。",
+    "tags": [
+      "重述例证",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "cheerfully",
+        "pos": "adv.",
+        "core": "愉快地、乐观地",
+        "context": "带着愉快情绪考虑未来",
+        "reason": "排除：诚实清醒不等于乐观，未描写积极情绪。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "dispassionately",
+        "pos": "adv.",
+        "core": "冷静客观地、不受感情左右地",
+        "context": "克制情绪地评估国家前景",
+        "reason": "选择：直接吻合 clear-eyed 与不夸大的评价。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "insightfully",
+        "pos": "adv.",
+        "core": "有洞察力地、深刻地",
+        "context": "富于洞见地思考前景",
+        "reason": "排除：洞见不保证客观或克制，与 E 不必产生同样含义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "evocatively",
+        "pos": "adv.",
+        "core": "唤起感情或记忆地",
+        "context": "以能唤起情感联想的方式思考",
+        "reason": "排除：强调表达感染力，而本题强调评估的冷静性。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "analytically",
+        "pos": "adv.",
+        "core": "分析地、运用分析方法地",
+        "context": "理性分析国家未来",
+        "reason": "选择：在清醒评估的语境中与 B 同指理性客观的考虑。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "blithely",
+        "pos": "adv.",
+        "core": "愉快无忧地；漫不经心地",
+        "context": "轻快甚至不以为意地考虑未来",
+        "reason": "排除：无忧或轻率都不等于清醒评估，不能由文章令人欣赏推出。",
+        "decision": "reject"
+      }
+    ],
+    "status": "complete",
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "sources": []
+  }
+]

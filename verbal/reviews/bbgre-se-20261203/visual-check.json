@@ -1,0 +1,32 @@
+{
+  "status": "rendered_dom_verified",
+  "date": "2026-12-03",
+  "timezone": "Asia/Kuala_Lumpur",
+  "scope": "final 261-card offline HTML",
+  "observedCards": 261,
+  "observedDifficultyCounts": {
+    "2": 47,
+    "3": 131,
+    "4": 54,
+    "5": 29
+  },
+  "sampledCards": [
+    "SE-001",
+    "SE-002",
+    "SE-261"
+  ],
+  "finalBuildSample": "SE-261: original DF, site CF, exact personal note, complete translation, 6 option rows",
+  "allDetailsExpandCollapse": {
+    "total": 696,
+    "expanded": 696,
+    "collapsed": 0
+  },
+  "sampleTableWidth": {
+    "viewport": 920,
+    "content": 920
+  },
+  "screenshot": "not verified: capture timed out; rendered DOM and layout dimensions were checked",
+  "sourceAnswerSwitchRestored": true,
+  "sourceAnswerSwitchChecked": false,
+  "htmlSHA256": "79d73f82ecfb44182d6111adcee1e621d9a2eafe24f80251b9e2a2426170af53"
+}
