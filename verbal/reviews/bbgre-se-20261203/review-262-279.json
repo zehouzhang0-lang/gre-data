@@ -1,0 +1,1713 @@
+[
+  {
+    "key": "5c79250b",
+    "local_id": "SE-262",
+    "title": "有说教口吻仍有想象与趣味",
+    "translation": "尽管她的诗歌有明显____的倾向，却并不完全由虔敬的情感表达构成：它常常激发想象力，并带来生动有趣的阅读享受。",
+    "signals": [
+      "Despite a tendency",
+      "overtly",
+      "does not consist solely",
+      "pious sentiments",
+      "冒号",
+      "sparks the imagination / lively entertainment"
+    ],
+    "logic": "让步先承认诗歌有道德宣讲的姿态，主句否定的却是“只有这类内容”：想象力与趣味说明它还有其他艺术价值。not 只管 solely，不能与 despite 机械抵消。",
+    "pairReason": "站点选 A preachy / D sanctimonious。本句取二者在道德宣讲、摆出虔敬姿态方面的交集，两句都先承认这一口吻，再肯定不止于此。D 另带自命道德高尚、假虔诚的批评，强于 A；不能说两词在真诚程度上完全等价。",
+    "trap": "原选 C/F 都说不真诚，却没有限定道德说教的主题；把 pious 一律译成伪善，会把“诗歌不只含虔敬情感”误缩成真假问题。",
+    "errorAssessment": "用户选中线索识别问题，笔记明确把虔诚表达联到伪善或说教。教练修正：pious 可真诚也可贬义；说教不必然虚伪。现有笔记不足以还原最初选 C/F 的全部过程。",
+    "nextAction": "先圈 solely，把整句复述为“有道德说教倾向，但还有想象与趣味”；再分别给 A 写说教、D 写自命高尚，说明仅在本句口吻上匹配。",
+    "tags": [
+      "转折让步",
+      "否定范围",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "preachy",
+        "pos": "adj.",
+        "core": "爱说教的、明显道德化的",
+        "context": "诗歌有直接劝诫或宣讲道德的口吻",
+        "translation": "诗歌有直接劝诫或宣讲道德的口吻",
+        "reason": "选择：与 pious sentiments 的道德虔敬主题呼应，但本身不必含虚伪。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "querulous",
+        "pos": "adj.",
+        "core": "爱抱怨的、牢骚多的",
+        "context": "诗歌明显充满抱怨",
+        "translation": "诗歌明显充满抱怨",
+        "reason": "排除：题干没有不满或抱怨的内容。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "insincere",
+        "pos": "adj.",
+        "core": "不真诚的",
+        "context": "诗歌的情感表达不真诚",
+        "translation": "诗歌的情感表达不真诚",
+        "reason": "排除：过于宽泛，不能直接解释道德说教与想象趣味的对照。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "sanctimonious",
+        "pos": "adj.",
+        "core": "假装虔诚的、自命道德高尚的",
+        "context": "诗歌摆出高尚虔敬、训诫人的姿态",
+        "translation": "诗歌摆出高尚虔敬、训诫人的姿态",
+        "reason": "选择（站点）：道德宣讲姿态与 A 在此接近；其伪善或优越感含义更强，不能抹去差别。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "plaintive",
+        "pos": "adj.",
+        "core": "哀婉的、带悲伤的",
+        "context": "诗歌口吻忧伤哀婉",
+        "translation": "诗歌口吻忧伤哀婉",
+        "reason": "排除：没有伤感线索；悲伤也不等于虔敬或说教。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "disingenuous",
+        "pos": "adj.",
+        "core": "不坦诚的、装作真诚的",
+        "context": "诗歌表达虚假坦率或有所掩饰",
+        "translation": "诗歌表达虚假坦率或有所掩饰",
+        "reason": "排除：与 C 可成真假维度的近义对，但不如 A/D 对应道德宣讲的具体口吻。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "pious 不是伪善的固定同义词；preachy 也不必然假虔诚。保留站点 A/D 的语境配对，同时保留 D 更强的自义、虚伪色彩；本句评价诗歌口吻，不核实作者私人信仰或言行。 关联旧 SE166（key ba4ba431）：题干、六选项及列表正文与本条完全相同，是同一道题的另一来源、今日再错记录，不能计作新增独立题。旧记录为 2026-11-25 22:51、精选•六选二63、原选 D/E；本记录为 2026-12-03 20:25、会员•六选二51、原选 C/F，站点答案均 A/D。旧个人笔记只列三个词义；今日新增将虔诚表达联到伪善或说教的解释。只据两份可见记录比较，平台替换或合并机制未知。",
+    "sources": [
+      {
+        "title": "Merriam-Webster: pious",
+        "url": "https://www.merriam-webster.com/dictionary/pious",
+        "checked_at": "2026-12-03",
+        "note": "既有真诚虔敬、宗教性义，也有显摆虔诚及伪善义，不能无条件等于假虔诚。"
+      },
+      {
+        "title": "Merriam-Webster: preachy",
+        "url": "https://www.merriam-webster.com/dictionary/preachy",
+        "checked_at": "2026-12-03",
+        "note": "核心是明显道德说教，并不必然不真诚。"
+      },
+      {
+        "title": "Merriam-Webster: sanctimonious",
+        "url": "https://www.merriam-webster.com/dictionary/sanctimonious",
+        "checked_at": "2026-12-03",
+        "note": "常用义带假虔诚或自命道德高尚的批评，比一般说教更强。"
+      },
+      {
+        "title": "Merriam-Webster: disingenuous",
+        "url": "https://www.merriam-webster.com/dictionary/disingenuous",
+        "checked_at": "2026-12-03",
+        "note": "核心是不坦诚或制造坦率假象，与一般不真诚同属真假维度，不专指道德说教。"
+      }
+    ]
+  },
+  {
+    "key": "546af53b",
+    "local_id": "SE-263",
+    "title": "把大脑视为自我生物机制的代称",
+    "translation": "对许多人来说，大脑已经变得____自我的生物运作机制；而神经科学所许诺的自我认识，也激起了人们的强烈求知欲，想了解新发现会如何参与讨论那些由来已久的问题。",
+    "signals": [
+      "for many people",
+      "has become",
+      "self-knowledge promised by neuroscience",
+      "and",
+      "weigh in on age-old questions"
+    ],
+    "logic": "在人们的观念中，研究脑就像研究自我的生物机制，因此神经科学被期待带来自我认识。and 连接相容的陈述，但不是只靠一个 and 就能推出同义；还须核对后半的知识来源。",
+    "pairReason": "A tantamount to 与 B synonymous with 都把大脑视为自我生物运作机制的等同表达；两句说的是许多人的认知关联。B 此处并非要求两个词在语言学上严格同义。",
+    "trap": "原选 C implicated in 只说涉及，F subservient to 说从属于；关联、从属、包含都不等于等同，更不能把后半改成“自我意识获得主观能动性”。",
+    "errorAssessment": "个人笔记写了由包含关系推等同，又写选择等同；但页面原答案是 C/F。两者须分开保留，不能把复盘结论改写成历史作答。教练指出的可核验问题是“包含→等同”并不成立；“永远相信第一直觉”也无本题复测证据支持。",
+    "nextAction": "写三条关系“大脑涉及机制／大脑从属机制／人们把二者等同”，逐条代回；用 neuroscience 承诺 self-knowledge 支持第三条，并保留 for many people。",
+    "tags": [
+      "重述例证",
+      "关系辨析",
+      "观点归属"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "tantamount to",
+        "pos": "adj.短语",
+        "core": "等同于、相当于",
+        "context": "在人们看来等同于自我的生物运作机制",
+        "translation": "在人们看来等同于自我的生物运作机制",
+        "reason": "选择：与神经科学被视为自我认识途径相协调。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "synonymous with",
+        "pos": "adj.短语",
+        "core": "与……同义；被视为等同",
+        "context": "成为自我生物机制的等同表达",
+        "translation": "成为自我生物机制的等同表达",
+        "reason": "选择：此处取概念等同义，与 A 完成句相同。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "implicated in",
+        "pos": "分词短语",
+        "core": "牵涉、参与其中",
+        "context": "大脑参与自我的生物机制",
+        "translation": "大脑参与自我的生物机制",
+        "reason": "排除为最佳配对：仅有关联，力度弱于等同，且不与原选 F 同义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "divorced from",
+        "pos": "分词短语",
+        "core": "与……分离、脱节",
+        "context": "大脑与自我的生物机制脱离",
+        "translation": "大脑与自我的生物机制脱离",
+        "reason": "排除：难以衔接由神经科学获得自我认识的期待。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "detached from",
+        "pos": "分词短语",
+        "core": "与……脱离、不相联系",
+        "context": "大脑与自我生物机制分开",
+        "translation": "大脑与自我生物机制分开",
+        "reason": "排除：与 D 同义，但方向不合后半。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "subservient to",
+        "pos": "adj.短语",
+        "core": "从属于、受……支配",
+        "context": "大脑受自我的生物机制支配",
+        "translation": "大脑受自我的生物机制支配",
+        "reason": "排除：从属关系不等于参与或等同，题干未建立这种层级。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "保留作为许多人观念的陈述，不改写成已证实的哲学同一论。self-knowledge 是自我认识，既不直接等于自我意识，也不是主观能动性。",
+    "sources": []
+  },
+  {
+    "key": "38ae1077",
+    "local_id": "SE-264",
+    "title": "西装与口才之下的钢铁意志",
+    "translation": "人们喜欢听州长鼓舞人心的演说，而他的雄辩口才使对手放松警惕，低估了他的____——也就是那身光鲜西装之下如淬炼钢铁般的内在力量。",
+    "signals": [
+      "inspiring speeches",
+      "eloquence lulls",
+      "underestimating",
+      "同位语 the tempered steel",
+      "beneath sleek suits"
+    ],
+    "logic": "光鲜外表和迷人口才使对手误判，后面的钢铁比喻明确解释被低估的是坚定不屈的意志，而不是仁慈。",
+    "pairReason": "A tenacity 与 B resolve 在钢铁意志的语境中都表示坚韧、坚定决心；两句都说对手低估了他坚持到底的力量。",
+    "trap": "原选 D kindness / E compassion 都与善意有关，但 steel 支持坚韧，不能因演说令人喜欢就推出内在仁慈。",
+    "errorAssessment": "未填写个人错因或文字，尚无证据确定原推理；教练只核对原选的善意维度与钢铁比喻的意志维度不同。",
+    "nextAction": "把同位语单独译成“钢铁般意志”，再反填空格；解释 underestimating 是对手的误判，不能反过来给州长判定缺少意志。",
+    "tags": [
+      "重述例证",
+      "比喻线索"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "tenacity",
+        "pos": "n.",
+        "core": "坚韧、坚持不懈",
+        "context": "州长不轻易放弃的意志",
+        "translation": "州长不轻易放弃的意志",
+        "reason": "选择：钢铁比喻支持坚定不屈。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "resolve",
+        "pos": "n.",
+        "core": "决心、坚定意志",
+        "context": "州长坚定到底的决心",
+        "translation": "州长坚定到底的决心",
+        "reason": "选择：此处与 A 都体现坚强意志。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "resourcefulness",
+        "pos": "n.",
+        "core": "足智多谋、善于解决困难",
+        "context": "州长善找办法的能力",
+        "translation": "州长善找办法的能力",
+        "reason": "排除：机智与韧性是不同维度，钢铁未指多样谋略。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "kindness",
+        "pos": "n.",
+        "core": "善良、友善",
+        "context": "州长对人的好意",
+        "translation": "州长对人的好意",
+        "reason": "排除：没有把钢铁解释为善意的依据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "compassion",
+        "pos": "n.",
+        "core": "同情、怜悯",
+        "context": "州长对他人的同情心",
+        "translation": "州长对他人的同情心",
+        "reason": "排除：与 D 有交集，却不能解释同位语的坚硬力量。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "frankness",
+        "pos": "n.",
+        "core": "坦率、直言不讳",
+        "context": "州长说话直率",
+        "translation": "州长说话直率",
+        "reason": "排除：口才好不必坦率，钢铁比喻也不指表达是否直白。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "",
+    "sources": []
+  },
+  {
+    "key": "1103644a",
+    "local_id": "SE-265",
+    "title": "地下活动使简单景观的错觉难破",
+    "translation": "稀树草原或大草原的景观表面看来很简单，但这只是假象；然而，要____这种错觉确实需要花费功夫，因为这些地方实际发生的许多过程都发生在地下。",
+    "signals": [
+      "apparent simplicity",
+      "illusory",
+      "but",
+      "takes real effort",
+      "because",
+      "underground"
+    ],
+    "logic": "作者已判定“简单”是假象；复杂过程藏在地下，必须揭示这些不易见的活动，才能摆脱错觉。空格是清除错误认识，而非证实它。",
+    "pairReason": "A dispel 与 E dismiss 都可表示驱除、摒弃这一错误印象；两句均说地下活动不易察见，使人很难摆脱“这里很简单”的看法。",
+    "trap": "原选 B acknowledge 是承认，C confirm 是确认或强化，二者不是清除错觉的等价动作。D disavow 偏否认关联或不再认同，不如 A/E 对应摆脱错误印象。",
+    "errorAssessment": "个人记录为空，尚无证据还原原选原因；教练可检验的是空格作用于 illusion，而 underground 解释为何难以纠正表象。",
+    "nextAction": "先把 illusion 标为已被作者判假的印象，再写“地下过程不易见→错觉难清除”；代入 A/E 均应保留 takes real effort 的困难程度。",
+    "tags": [
+      "因果解释",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "dispel",
+        "pos": "v.",
+        "core": "驱散、消除",
+        "context": "消除景观简单的错觉",
+        "translation": "消除景观简单的错觉",
+        "reason": "选择：揭示地下复杂活动后，错误印象才能被驱散。",
+        "decision": "select"
+      },
+      {
+        "letter": "B",
+        "word": "acknowledge",
+        "pos": "v.",
+        "core": "承认、认可其存在",
+        "context": "承认自己有这种错觉",
+        "translation": "承认自己有这种错觉",
+        "reason": "排除：承认存在不等于清除，且与 C 的确认不是等价动作。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "confirm",
+        "pos": "v.",
+        "core": "确认、证实；强化",
+        "context": "确认或强化简单的印象",
+        "translation": "确认或强化简单的印象",
+        "reason": "排除：方向不是摆脱已判为假的表象，不能解释本句要费力纠错。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "disavow",
+        "pos": "v.",
+        "core": "否认关联；公开不承认",
+        "context": "声明不认同这种错觉",
+        "translation": "声明不认同这种错觉",
+        "reason": "排除为最佳配对：偏声明否认，与通过认识证据消除印象不同，缺少等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "dismiss",
+        "pos": "v.",
+        "core": "打消、摒弃；不予接受",
+        "context": "从心中摒弃景观简单的印象",
+        "translation": "从心中摒弃景观简单的印象",
+        "reason": "选择：此处与 A 都表示摆脱错误看法，不是解雇义。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "perceive",
+        "pos": "v.",
+        "core": "察觉、感知",
+        "context": "察觉到这种错觉",
+        "translation": "察觉到这种错觉",
+        "reason": "排除为最佳配对：察觉错觉与消除错觉不是同一动作，不能与其他选项组成等价完成句。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "underground 明确是地下，不应只译作笼统的隐蔽；prairie 是大草原景观，不是人工牧场。",
+    "sources": []
+  },
+  {
+    "key": "ffba4ece",
+    "local_id": "SE-266",
+    "title": "因惯于欺瞒而被专家打折采信",
+    "translation": "艺术家吉尔伯特·斯图尔特（1755—1828）以____而闻名的程度如此之高，以至于一些现代专家往往对他与自己画作的所有者通信时所作的断言打折采信。",
+    "signals": [
+      "So ... that 倒装",
+      "reputation for",
+      "some specialists",
+      "routinely discount assertions",
+      "in correspondence"
+    ],
+    "logic": "专家惯常降低其陈述的可信度，原因应是他说话欺瞒、不诚实的名声；不是花钱吝啬，也不是单纯名气大。",
+    "pairReason": "D dissembling 侧重伪装、隐瞒真相，E mendacity 侧重说谎、不诚实；在通信可信度的语境中，两句都说因惯于欺骗而不被充分相信。",
+    "trap": "原选 A self-aggrandizement 是抬高自己，B parsimony 是吝啬，两者不等价；自我吹嘘可能夸大事实，但并不等于普遍欺瞒。",
+    "errorAssessment": "用户标记线索识别问题，并记 dissemble 的掩饰义。没有完整原推理，尚无证据确定为何选 B；教练需让 discount 的宾语 assertions 锁定可信度。",
+    "nextAction": "把 discount assertions 译“降低断言的可信权重”，不要当作打商品折扣；再用 D/E 说明为何通信不可靠，并保留 some 的范围。",
+    "tags": [
+      "因果解释",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "self-aggrandizement",
+        "pos": "n.",
+        "core": "自我抬高、扩大自身声望",
+        "context": "自我吹捧、抬高自己",
+        "translation": "自我吹捧、抬高自己",
+        "reason": "排除为最佳配对：可能导致部分夸大，但不等于惯于欺瞒，也不与 B 同义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "parsimony",
+        "pos": "n.",
+        "core": "过度节俭、吝啬",
+        "context": "他不愿花钱",
+        "translation": "他不愿花钱",
+        "reason": "排除：钱财态度没有直接解释通信内容不可信。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "opportunism",
+        "pos": "n.",
+        "core": "机会主义、见机牟利",
+        "context": "他为利益随势而动",
+        "translation": "他为利益随势而动",
+        "reason": "排除：投机并不必然说谎，题干没有追逐机会的线索。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "dissembling",
+        "pos": "动名词",
+        "core": "伪装、掩饰真相",
+        "context": "以假象隐瞒真实情况",
+        "translation": "以假象隐瞒真实情况",
+        "reason": "选择：这种欺瞒名声能够解释专家不充分相信其断言。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "mendacity",
+        "pos": "n.",
+        "core": "说谎、不诚实",
+        "context": "惯于说不实的话",
+        "translation": "惯于说不实的话",
+        "reason": "选择：与 D 在本句都落在言语不可靠这一维度，不只是笼统的虚伪。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "miserliness",
+        "pos": "n.",
+        "core": "吝啬、悭吝",
+        "context": "对钱财极其吝惜",
+        "translation": "对钱财极其吝惜",
+        "reason": "排除：与 B 成对，却没有回应陈述可信度。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "dissembling 与 mendacity 的方式有别：掩饰不一定等于直接说假话；本题配对取欺瞒导致断言不可靠的共同结果。",
+    "sources": [
+      {
+        "title": "Merriam-Webster: dissemble",
+        "url": "https://www.merriam-webster.com/dictionary/dissemble",
+        "checked_at": "2026-12-03",
+        "note": "指以假象掩盖事实、感受或意图，不只指字面说假话。"
+      },
+      {
+        "title": "Merriam-Webster: mendacity",
+        "url": "https://www.merriam-webster.com/dictionary/mendacity",
+        "checked_at": "2026-12-03",
+        "note": "指说谎、不诚实；比笼统的虚伪更准确地对应断言可信度。"
+      }
+    ]
+  },
+  {
+    "key": "bee028db",
+    "local_id": "SE-267",
+    "title": "未知本质不等于从未探测到",
+    "translation": "尽管“没有人知道暗物质是什么”这一说法仍然____，一些科学家却质疑与之相对应的另一项断言——“暗物质尚未被探测到”。",
+    "signals": [
+      "Although",
+      "claim ... what dark matter is",
+      "remains",
+      "some scientists dispute",
+      "parallel assertion ... has not been detected"
+    ],
+    "logic": "两个命题分别谈本质是否已知、是否曾被探测，不能当成同一判断。让步保留第一个说法成立，却指出第二个受到质疑。",
+    "pairReason": "B sound 与 D unassailable 都肯定第一个命题仍站得住脚；D 的无可反驳强于 B 的合理可靠，但两句在这里均与另一命题受到质疑形成对照。",
+    "trap": "原选 F prominent 只说显著、有名，不说明命题合理性；parallel 表示相关的并列断言，不保证两个命题真假相同。",
+    "errorAssessment": "个人笔记已准确指出 prominent 缺少合理、不可推翻的意思，并抓到 dispute。尚无独立复测证据，不能据这条复盘认定已稳定掌握。",
+    "nextAction": "写出两栏“是什么／有没有被探测到”，分别标第一项站得住、第二项有人质疑；再检验 B/D 均评价可信度，而非知名度。",
+    "tags": [
+      "转折让步",
+      "命题区分",
+      "程度限定"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "contentious",
+        "pos": "adj.",
+        "core": "有争议的、引发争论的",
+        "context": "第一项说法仍有争议",
+        "translation": "第一项说法仍有争议",
+        "reason": "排除：会与后半受质疑同向，不能构成所需对比。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "sound",
+        "pos": "adj.",
+        "core": "可靠的、合理的、有根据的",
+        "context": "不知道其本质这一说法仍成立",
+        "translation": "不知道其本质这一说法仍成立",
+        "reason": "选择：与后项被质疑相对照。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "questionable",
+        "pos": "adj.",
+        "core": "可疑的、值得怀疑的",
+        "context": "第一项说法的可信度仍有问题",
+        "translation": "第一项说法的可信度仍有问题",
+        "reason": "排除：与第二项受到质疑同向，削弱 although 的对照。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "unassailable",
+        "pos": "adj.",
+        "core": "无可攻击的、难以反驳的",
+        "context": "第一项说法仍无法被驳倒",
+        "translation": "第一项说法仍无法被驳倒",
+        "reason": "选择：与 B 共同肯定命题成立，但语义力度更强。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "unverifiable",
+        "pos": "adj.",
+        "core": "无法核实的",
+        "context": "第一项说法尚不能被验证",
+        "translation": "第一项说法尚不能被验证",
+        "reason": "排除：不可核实不等于已合理成立，也不等于无可反驳。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "prominent",
+        "pos": "adj.",
+        "core": "显著的、突出的、有名的",
+        "context": "这一说法很引人注意",
+        "translation": "这一说法很引人注意",
+        "reason": "排除：知名度不是 dispute 对应的真伪或合理性维度。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "仅复述题干内部对两个命题的处理，不据此额外判定现实中暗物质研究的最新进展。",
+    "sources": []
+  },
+  {
+    "key": "9bc2b87a",
+    "local_id": "SE-268",
+    "title": "同类行为却受到不同归责",
+    "translation": "这位官员（Chancellor）因一个政权虐待政治反对者而严厉谴责它，却令人费解地____了另一个做过类似事情的政权。",
+    "signals": [
+      "castigated",
+      "mistreatment of political opponents",
+      "whereas",
+      "inexplicably",
+      "similar acts"
+    ],
+    "logic": "两政权行为相似，官员却给出相反的责任判断：一方被谴责，另一方被开脱。inexplicably 强调这种区别对待难以理解。",
+    "pairReason": "B exculpated 与 F absolved 都可表示为其免除过错或责任；两句均与前半谴责形成免责方向的对照。不必额外假定进行过正式法律赦免。",
+    "trap": "原选 C impugned 是质疑、攻击，仍与 castigated 的负面态度同向，不能与 F 免除责任等价；E cosseted 的宠爱也不同于明确开脱。",
+    "errorAssessment": "用户已选线索与词义问题，并记 exculpate 是开脱而非根除。教练补充：absolve 本题宜译免除责难，不必限为法律赦免；没有原过程，不能断定当时具体混淆了哪一词形。",
+    "nextAction": "先把 whereas 两侧写为“谴责／免责”，把 similar acts 放在两边共同依据上；逐项区分质疑、忽略、宠爱和开脱。",
+    "tags": [
+      "转折让步",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "adjured",
+        "pos": "v.过去式",
+        "core": "恳求、郑重要求或命令",
+        "context": "恳切要求另一个政权做某事",
+        "translation": "恳切要求另一个政权做某事",
+        "reason": "排除：没有要求的内容，也不表达免除其责任。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "exculpated",
+        "pos": "v.过去式",
+        "core": "开脱、使免于被指责",
+        "context": "为另一政权开脱过错",
+        "translation": "为另一政权开脱过错",
+        "reason": "选择：与前半严厉谴责形成相反归责。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "impugned",
+        "pos": "v.过去式",
+        "core": "质疑、攻击其诚信或正确性",
+        "context": "攻击或质疑另一政权",
+        "translation": "攻击或质疑另一政权",
+        "reason": "排除：仍是负面指责，不能与 F 免除责任等价。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "neglected",
+        "pos": "v.过去式",
+        "core": "忽略、疏于关注",
+        "context": "未理会另一政权",
+        "translation": "未理会另一政权",
+        "reason": "排除为最佳配对：不理会不等于主动开脱，缺少等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "cosseted",
+        "pos": "v.过去式",
+        "core": "宠爱、过度呵护",
+        "context": "对另一政权宠护有加",
+        "translation": "对另一政权宠护有加",
+        "reason": "排除为最佳配对：优待不必然免除具体行为的过错，不与 B/F 等义。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "absolved",
+        "pos": "v.过去式",
+        "core": "解除责任、免除罪责",
+        "context": "免除另一政权的责难",
+        "translation": "免除另一政权的责难",
+        "reason": "选择：此处与 B 都说为类似行为免除责任。",
+        "decision": "select"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "原文未提供国家或制度，Chancellor 的具体官职不能确定，译文保留原词并用官员称呼；不沿用未经限定的大法官称谓。",
+    "sources": [
+      {
+        "title": "Merriam-Webster: exculpate",
+        "url": "https://www.merriam-webster.com/dictionary/exculpate",
+        "checked_at": "2026-12-03",
+        "note": "解除被指称的过错或罪责，支持本题开脱义。"
+      },
+      {
+        "title": "Merriam-Webster: absolve",
+        "url": "https://www.merriam-webster.com/dictionary/absolve",
+        "checked_at": "2026-12-03",
+        "note": "可解除责任或责难，不必推定为经过正式法律赦免程序。"
+      }
+    ]
+  },
+  {
+    "key": "5c0dad92",
+    "local_id": "SE-269",
+    "title": "冰川融化对考古带来意外裨益",
+    "translation": "全球冰川的迅速融化，虽然是全球变暖的一个不祥提醒，却给考古学家带来了____，因为冰川储藏着自史前时期保存下来的冰冻材料。",
+    "signals": [
+      "while",
+      "ominous reminder",
+      "for archaeologists",
+      "since",
+      "storehouses of frozen materials"
+    ],
+    "logic": "整体气候现象令人担忧，但特定受益者是考古学家：冰中保存的古物随融化变得可接近，解释了他们获得材料的好处。",
+    "pairReason": "D a boon 与 E a windfall 都指所得益处；此处非考古学家主动造成的融冰让材料出现，E 更强调意外收获，两句均表达考古研究获得裨益。",
+    "trap": "原选 A/F 都是难题，虽然互为近义，却不能回应材料宝库带来的优势；B/C 麻烦一组同样与特定考古收益不符。",
+    "errorAssessment": "用户明确自报遗漏关系词与线索词，并记录 ominous、boon、windfall；这支持本题复盘重点，但不自动证明之后已能在计时题中使用。",
+    "nextAction": "把评价分成“气候：不祥／考古材料：获益”，再用 since 后的储藏物解释第二栏；两项都需保留 for archaeologists 的范围。",
+    "tags": [
+      "转折让步",
+      "因果解释",
+      "范围限定"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "a conundrum",
+        "pos": "冠词+n.",
+        "core": "难题、谜团",
+        "context": "考古学家遇到难解的问题",
+        "translation": "考古学家遇到难解的问题",
+        "reason": "排除：宝库所解释的是得到材料的好处，而非为何难以解答。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "a nuisance",
+        "pos": "冠词+n.",
+        "core": "麻烦、令人烦扰之事",
+        "context": "给考古学家添麻烦",
+        "translation": "给考古学家添麻烦",
+        "reason": "排除：未对应冰中材料这一正面理由。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "an inconvenience",
+        "pos": "冠词+n.",
+        "core": "不便、麻烦",
+        "context": "使考古工作更不方便",
+        "translation": "使考古工作更不方便",
+        "reason": "排除：与 B 接近，却与让步后的受益方向不合。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "a boon",
+        "pos": "冠词+n.",
+        "core": "益处、有利之事",
+        "context": "帮助考古学家获得古代材料",
+        "translation": "帮助考古学家获得古代材料",
+        "reason": "选择：直接概括材料释放带来的研究裨益。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "a windfall",
+        "pos": "冠词+n.",
+        "core": "意外收获",
+        "context": "非预期获得的考古材料机会",
+        "translation": "非预期获得的考古材料机会",
+        "reason": "选择：与 D 在本句同指所得益处，并更突出意外性。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "a puzzle",
+        "pos": "冠词+n.",
+        "core": "谜题、难以理解的事",
+        "context": "使考古学家困惑的现象",
+        "translation": "使考古学家困惑的现象",
+        "reason": "排除：与 A 可配，但题干在说明资源收益。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "这里的收益限定于考古材料获取；不能把某类研究者的裨益改写成对冰川融化的整体正面评价。",
+    "sources": []
+  },
+  {
+    "key": "71ba2a0d",
+    "local_id": "SE-270",
+    "title": "宽容要协调反感与宽宏",
+    "translation": "作者认为，从某种意义上说，宽容是一种内部并不和谐的心态：它要求把____与一定程度的宽宏大量协调起来。",
+    "signals": [
+      "argues",
+      "in a sense",
+      "internally inharmonious",
+      "冒号",
+      "reconciliation of ... with",
+      "a certain magnanimity"
+    ],
+    "logic": "宽容同时容纳对他人的负面感受和宽宏态度，所以内有张力；reconciliation 是协调二者，不是保证负面感受已完全消失。",
+    "pairReason": "E enmity 是敌意，F antipathy 是强烈反感；虽然敌对强度有别，两句都说宽容需要把负面的不喜欢与宽宏并置协调。",
+    "trap": "原选 C indignation 是因认为不公而愤慨，不等于对某对象的敌意或反感；题干没有具体的不公事件。D indifference 才是漠不关心，与 antipathy 不同。",
+    "errorAssessment": "用户选中词义辨析问题，并明确提醒 antipathy 不是冷漠。教练据此强化反感与冷漠的差别；原选 C 的具体思考过程仍尚无证据。",
+    "nextAction": "先将 magnanimity 译宽宏，再预测需调和的负面感受；分别标“enmity 敌意／antipathy 反感／indignation 对不公的愤慨／indifference 冷漠”。",
+    "tags": [
+      "重述例证",
+      "对比区分",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "prejudice",
+        "pos": "n.",
+        "core": "偏见、先入为主的判断",
+        "context": "带偏见地评价他人",
+        "translation": "带偏见地评价他人",
+        "reason": "排除为最佳配对：判断失公不等于敌意感受，也没有准确的等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "discretion",
+        "pos": "n.",
+        "core": "审慎、判断力；酌情处理权",
+        "context": "谨慎审度情况",
+        "translation": "谨慎审度情况",
+        "reason": "排除：谨慎与宽宏不天然构成内在冲突，缺少负面感受。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "indignation",
+        "pos": "n.",
+        "core": "义愤、对不公的愤慨",
+        "context": "因认为受到不公而愤怒",
+        "translation": "因认为受到不公而愤怒",
+        "reason": "排除：多出不公或冒犯的触发条件，不等于普遍反感。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "indifference",
+        "pos": "n.",
+        "core": "漠不关心、冷漠",
+        "context": "对别人没有兴趣或关切",
+        "translation": "对别人没有兴趣或关切",
+        "reason": "排除：无所谓与讨厌是不同态度，不能代替 F。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "enmity",
+        "pos": "n.",
+        "core": "敌意、仇视",
+        "context": "对某人或某事抱有敌对感受",
+        "translation": "对某人或某事抱有敌对感受",
+        "reason": "选择：与宽宏态度存在需要协调的张力。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "antipathy",
+        "pos": "n.",
+        "core": "反感、强烈厌恶",
+        "context": "对某对象有明显不喜欢",
+        "translation": "对某对象有明显不喜欢",
+        "reason": "选择：与 E 同为负面抵触感，虽通常不必达到敌对程度。",
+        "decision": "select"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "reviewNote": "enmity 与 antipathy 的共同点是负面抵触，而不是完全相同强度；作者的限定 in a sense 与 a certain 均保留。",
+    "sources": []
+  },
+  {
+    "key": "707c03e3",
+    "local_id": "SE-271",
+    "title": "污水与破败建筑揭示不健康环境",
+    "translation": "作者在她那本讲述 19 世纪中叶巴黎的书中配上照片，揭示当时城中普遍存在的____环境：照片中可以看到，污水排到街道上，街道两旁排列着破败的建筑。",
+    "signals": [
+      "mid-nineteenth-century Paris",
+      "conditions that prevailed",
+      "冒号",
+      "sewage ... draining onto street",
+      "crumbling buildings"
+    ],
+    "logic": "冒号后的污水和破败建筑解释环境何以恶劣，最明确的共同方向是危害健康。空格修饰整体现实环境，不只是建筑外观或看图后的心情。",
+    "pairReason": "D noxious 指有害的，F insalubrious 指有损健康的；在污水遍街的环境语境，两句都说照片揭示当时普遍存在的不健康生活条件。",
+    "trap": "原选 A/E 分别描述沉闷凄凉和破旧不牢，不能互相等同。E 能呼应建筑破败，却没有与 A 形成同一环境健康判断；配对还须覆盖污水这一关键例证。",
+    "errorAssessment": "用户亲写“暗沉不等于磨损”，已注意原选不等价，并记 noxious 有害。dreary 宜理解为沉闷凄凉；weary 是疲倦，并不是建筑破败义。笔记仅并列两词，尚无证据断定用户曾把它们等同。",
+    "nextAction": "先用污水预测“有害健康”，再分别写 dreary、weary、ramshackle 的情绪、疲劳和结构状态义；遮住答案配出 D/F 并指出两条环境证据。",
+    "tags": [
+      "重述例证",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "dreary",
+        "pos": "adj.",
+        "core": "沉闷、凄凉、令人沮丧的",
+        "context": "让人感到沉闷凄凉的城市环境",
+        "translation": "让人感到沉闷凄凉的城市环境",
+        "reason": "排除：可描述观感，但不等于破败或有害健康，不能与原选 E 形成等价句。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "ambiguous",
+        "pos": "adj.",
+        "core": "有歧义、模棱两可的",
+        "context": "难以作唯一理解的环境状况",
+        "translation": "难以作唯一理解的环境状况",
+        "reason": "排除：照片具体揭示污水和破败，没有多种解释难分的线索。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "obscure",
+        "pos": "adj.",
+        "core": "不清楚、不为人知的；昏暗的",
+        "context": "模糊难辨或不为人知的城市状况",
+        "translation": "模糊难辨或不为人知的城市状况",
+        "reason": "排除：环境是否清楚与是否危害健康不同，不能重述所列问题。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "noxious",
+        "pos": "adj.",
+        "core": "有害、损害健康的",
+        "context": "对居民健康有害的环境",
+        "translation": "对居民健康有害的环境",
+        "reason": "选择：污水排到街道上直接支持环境不健康。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "ramshackle",
+        "pos": "adj.",
+        "core": "破旧不牢、摇摇欲坠的",
+        "context": "破败失修的城市环境",
+        "translation": "破败失修的城市环境",
+        "reason": "排除为最佳配对：与 crumbling 建筑有关，但与 A 的凄凉不等价，亦未直接表达污水危害健康这一共同方向。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "insalubrious",
+        "pos": "adj.",
+        "core": "不健康、有害健康的",
+        "context": "卫生恶劣、有损健康的环境",
+        "translation": "卫生恶劣、有损健康的环境",
+        "reason": "选择：与 D 在此同指不利于健康的生活条件。",
+        "decision": "select"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete"
+  },
+  {
+    "key": "b99bb129",
+    "local_id": "SE-272",
+    "title": "核能前景看好时声望已开始衰退",
+    "translation": "尽管在 20 世纪 70 年代中期，核能似乎已准备好在能源供应中发挥比当时还大的作用，但事实上，它的声望已开始____。",
+    "signals": [
+      "Although",
+      "mid-1970s",
+      "seemed poised",
+      "a still greater role",
+      "in fact",
+      "prestige",
+      "had already begun"
+    ],
+    "logic": "让步对照看似将进一步扩大作用的前景与事实上已经下降的声望。poised 在此是蓄势待发；不是该词孤立的反义，而是两种发展趋势形成反差。",
+    "pairReason": "B waning 与 E ebbing 都把核能声望描述为逐渐减退；两句保留“实际衰退已开始”与“看似即将更重要”的时间和趋势反差。",
+    "trap": "原选 B/D 同属负向但不完全等价：waning 描述声望本身走低，undermining 描述使声望受损的削弱作用。D 可能相关，却不如 E 与 B 直接重述同一趋势。",
+    "errorAssessment": "用户亲写 ebbing 衰退，并选中词汇辨析错因；该义项正确。尚无证据说明当时为何将 D 与 B 配对，不把结果推定成忽略 although。",
+    "nextAction": "按“似乎将扩大／事实上已衰退”复述时间线，再把声望下降与削弱声望的作用分开；独立代入 B/E。",
+    "tags": [
+      "转折让步",
+      "时间关系",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "evaluation",
+        "pos": "n.",
+        "core": "评价、评估",
+        "context": "对核能声望进行评估",
+        "translation": "对核能声望进行评估",
+        "reason": "排除：评估是观察判断活动，未表达与看好前景相反的下降趋势。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "waning",
+        "pos": "n.／动名词",
+        "core": "减弱、衰退",
+        "context": "核能声望的逐渐衰退",
+        "translation": "核能声望的逐渐衰退",
+        "reason": "选择：与 already begun 构成已经启动的下降过程。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "defense",
+        "pos": "n.",
+        "core": "防御、辩护、维护",
+        "context": "对核能声望的维护",
+        "translation": "对核能声望的维护",
+        "reason": "排除：维护声望不直接说声望本身在走低，缺少所需反差。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "undermining",
+        "pos": "n.／动名词",
+        "core": "削弱、破坏根基",
+        "context": "使核能声望受损的削弱过程",
+        "translation": "使核能声望受损的削弱过程",
+        "reason": "排除为最佳配对：强调削弱作用，而 B/E 直接描述声望下降；负向一致不足以等价。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "ebbing",
+        "pos": "n.／动名词",
+        "core": "退潮；衰减、减退",
+        "context": "核能声望的减退",
+        "translation": "核能声望的减退",
+        "reason": "选择：取抽象衰退义，与 B 描述同一下降趋势。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "vindication",
+        "pos": "n.",
+        "core": "证明正当、洗清指责",
+        "context": "证明核能的声望有根据",
+        "translation": "证明核能的声望有根据",
+        "reason": "排除：证明正当不等于声望衰退，也不能与看好前景形成所需反差。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete"
+  },
+  {
+    "key": "f299b97e",
+    "local_id": "SE-273",
+    "title": "会议表现平庸却以洞察力闻名",
+    "translation": "鉴于这位部门主任作出的贡献如此有限——在重要政策会议上默默坐着，而且通常听从低级别助手的意见——他竟享有如此高的____声誉，着实令人惊讶。",
+    "signals": [
+      "Given that",
+      "feeble contributor",
+      "silently at important policy meetings",
+      "usually deferring",
+      "surprising",
+      "reputation for"
+    ],
+    "logic": "surprising 标出实际表现与声誉的反差：没有展现独立见解的人却以敏锐判断著称。这里是作者呈现的反差，不能据沉默本身断言一个人必然没有智慧。",
+    "pairReason": "B perspicacity 与 F discernment 都指敏锐洞察、明辨判断能力；两句都说主任有聪慧善断的名声，与会议中贡献有限的表现形成意外落差。",
+    "trap": "原选 B/D 的 detachment 是超然、不卷入情绪，可与客观性相关，却不是洞察力。默默坐着或听从别人也不能直接证明公正或客观。",
+    "errorAssessment": "用户已亲写 perspicacity 与 discernment 的洞察、明辨义，释义方向正确；已选词汇辨析标签，但原选 D 的具体思路尚无证据。",
+    "nextAction": "把“实际贡献有限”和“洞察力声誉”写成两栏，再说明 detachment 的情感距离为何不等于看问题透彻。",
+    "tags": [
+      "语气判断",
+      "比较关系",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "magnanimity",
+        "pos": "n.",
+        "core": "宽宏大量、气量大",
+        "context": "主任宽厚有气量的声誉",
+        "translation": "主任宽厚有气量的声誉",
+        "reason": "排除：没有对待他人过错、胜败等宽容行为的证据。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "perspicacity",
+        "pos": "n.",
+        "core": "洞察力、敏锐判断力",
+        "context": "主任看问题透彻的名声",
+        "translation": "主任看问题透彻的名声",
+        "reason": "选择：与 F 等价，和未展现多少独立贡献形成作者强调的反差。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "impartiality",
+        "pos": "n.",
+        "core": "公正、不偏不倚",
+        "context": "主任不偏袒任何人的声誉",
+        "translation": "主任不偏袒任何人的声誉",
+        "reason": "排除：题干没有对不同人或利益方一视同仁的材料。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "detachment",
+        "pos": "n.",
+        "core": "超然、疏离；客观冷静",
+        "context": "主任不被情感卷入的名声",
+        "translation": "主任不被情感卷入的名声",
+        "reason": "排除：冷静或疏离不等于洞察敏锐，不能与原选 B 等价。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "benevolence",
+        "pos": "n.",
+        "core": "仁慈、善意",
+        "context": "主任待人仁善的声誉",
+        "translation": "主任待人仁善的声誉",
+        "reason": "排除：沉默、依从助手并不直接证明仁善，也不解释声誉反差。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "discernment",
+        "pos": "n.",
+        "core": "辨别力、明辨能力",
+        "context": "主任善于洞察和判断的名声",
+        "translation": "主任善于洞察和判断的名声",
+        "reason": "选择：与 B 同指能看清问题的能力。",
+        "decision": "select"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete"
+  },
+  {
+    "key": "df984099",
+    "local_id": "SE-274",
+    "title": "古代文献的遗漏形成集体沉默",
+    "translation": "这位传记作者为古代文献中大量存在的____而叹息；她说，这些现象如此普遍，几乎等同于一场“合谋保持沉默”。",
+    "signals": [
+      "laments",
+      "abound",
+      "texts from antiquity",
+      "they",
+      "so prevalent ... that",
+      "nearly",
+      "conspiracy of silence"
+    ],
+    "logic": "后半把前述现象概括为几乎集体缄默，指向该写而没有写的遗漏、空白。nearly 与 she says 保留作者的修辞判断，不能据此认定已经证实有人合谋。",
+    "pairReason": "D elisions 指删略或省略之处，E lacunae 指缺口或缺失部分；在古代文献语境，两句都哀叹记录大量缺失，以至近乎集体沉默。",
+    "trap": "原选 C/F 是歪曲或失实陈述，强调说了不准确的话；silence 则抓没有留下话语或信息，不能仅因二者都损害史料质量就等同。",
+    "errorAssessment": "错因标签和个人文字均为空，尚无证据重建选择 C/F 的心理。可以确认原选落在失真维度，而决定性证据要求缺失维度。",
+    "nextAction": "并排写“没记载”和“记载不真实”，把 silence 放进前一栏；解释 elisions/lacunae 的共同信息缺口，并保留 nearly。",
+    "tags": [
+      "重述例证",
+      "指代衔接",
+      "程度限定"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "fallacies",
+        "pos": "n.复数",
+        "core": "谬误、错误推理",
+        "context": "古代文献中的错误论证或观念",
+        "translation": "古代文献中的错误论证或观念",
+        "reason": "排除：错误论证仍是写出的内容，不直接对应沉默。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "myths",
+        "pos": "n.复数",
+        "core": "神话；流传的不实观念",
+        "context": "文献中的神话或不实传说",
+        "translation": "文献中的神话或不实传说",
+        "reason": "排除：古代不自动等于神话，且有故事不同于信息缺口。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "misrepresentations",
+        "pos": "n.复数",
+        "core": "失实描述、歪曲陈述",
+        "context": "文献对史实的不准确表述",
+        "translation": "文献对史实的不准确表述",
+        "reason": "排除：与 F 可配，但描述失真不等于没有记录。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "elisions",
+        "pos": "n.复数",
+        "core": "省略、删略之处",
+        "context": "古代文献省去的内容",
+        "translation": "古代文献省去的内容",
+        "reason": "选择：取一般省略义，遗漏造成信息上的沉默。",
+        "decision": "select"
+      },
+      {
+        "letter": "E",
+        "word": "lacunae",
+        "pos": "n.复数",
+        "core": "空白、缺失部分",
+        "context": "古代文献中的记录缺口",
+        "translation": "古代文献中的记录缺口",
+        "reason": "选择：与 D 均指欠缺的信息，能接到 silence。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "distortions",
+        "pos": "n.复数",
+        "core": "扭曲、歪曲",
+        "context": "文献中被扭曲的史实",
+        "translation": "文献中被扭曲的史实",
+        "reason": "排除：原选虽有同义性，但把信息缺失换成了信息变形。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "sources": [
+      {
+        "title": "Merriam-Webster：elision",
+        "url": "https://www.merriam-webster.com/dictionary/elision",
+        "checked_at": "2026-12-03",
+        "note": "核对除语音省略外的一般 omission 义。"
+      },
+      {
+        "title": "Merriam-Webster：lacuna",
+        "url": "https://www.merriam-webster.com/dictionary/lacuna",
+        "checked_at": "2026-12-03",
+        "note": "核对文本或信息中空白、缺失部分的义项；lacunae 为复数。"
+      }
+    ]
+  },
+  {
+    "key": "84db2152",
+    "local_id": "SE-275",
+    "title": "特立独行言论与循常规委员冲突",
+    "translation": "她的言论虽然符合她特立独行的个性，却自然使她与委员会中那些更____的成员意见相左。",
+    "signals": [
+      "while",
+      "in keeping with",
+      "maverick personality",
+      "at odds with",
+      "more"
+    ],
+    "logic": "言论与她个人性格一致，却与另一群人的立场冲突。at odds with 要求这些委员更守传统、随主流，不是把特立独行误解为情绪多变。",
+    "pairReason": "E orthodox 与 F conformist 在这里都把委员描述为遵从既有观念和惯例；两个完成句都对照她的独立不从众与成员的守常规。",
+    "trap": "原选 A/F 把情绪或行为变化快与遵从惯例混合，不能等价。mercurial/capricious 关注变化无常，不是 maverick 的准确反义。",
+    "errorAssessment": "用户笔记已把 orthodox 与 conformist 联系起来，配对方向正确；须补足词性和对象：此处两项作形容词，指遵从通行观念或习俗，不是泛称听命于某人的“顺从者”。原选 A 的过程未记录。",
+    "nextAction": "将关系分成“她的言论≈她的个性”和“她≠守常规的委员”；再保留 more 的比较，独立排除多变这一维度。",
+    "tags": [
+      "转折让步",
+      "比较关系",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "mercurial",
+        "pos": "adj.",
+        "core": "多变、喜怒无常的",
+        "context": "委员会成员性情变化快的",
+        "translation": "委员会成员性情变化快的",
+        "reason": "排除：变化速度不等于守正统，不能与 F 配成等价句。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "circumspect",
+        "pos": "adj.",
+        "core": "审慎、谨慎的",
+        "context": "成员行事小心审慎的",
+        "translation": "成员行事小心审慎的",
+        "reason": "排除：谨慎的人也可能特立独行，未表达遵从惯例的对照。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "capricious",
+        "pos": "adj.",
+        "core": "反复无常、任性的",
+        "context": "成员举止随心而变的",
+        "translation": "成员举止随心而变的",
+        "reason": "排除：与 A 同属多变维度，不是传统观念与独立立场的冲突。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "inhibited",
+        "pos": "adj.",
+        "core": "拘谨、受抑制的",
+        "context": "成员表达和行为较拘束的",
+        "translation": "成员表达和行为较拘束的",
+        "reason": "排除：表达受抑制不必意味着信奉正统。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "orthodox",
+        "pos": "adj.",
+        "core": "正统的、遵循传统观念的",
+        "context": "更认同既有惯例和观念的",
+        "translation": "更认同既有惯例和观念的",
+        "reason": "选择：与 maverick 的独立不从众相对。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "conformist",
+        "pos": "adj.",
+        "core": "遵从通行标准或习俗的",
+        "context": "更循常规、更随主流的",
+        "translation": "更循常规、更随主流的",
+        "reason": "选择：此处形容词用法与 E 共同构成守常规一方。",
+        "decision": "select"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "sources": [
+      {
+        "title": "Merriam-Webster：conformist",
+        "url": "https://www.merriam-webster.com/dictionary/conformist",
+        "checked_at": "2026-12-03",
+        "note": "核对形容词词性及遵循通行标准、习俗义，不仅是名词“顺从者”。"
+      }
+    ]
+  },
+  {
+    "key": "aa355695",
+    "local_id": "SE-276",
+    "title": "排废入河是否需要立即处置",
+    "translation": "帕特森认为废物流入河中是一个____的状况；相比之下，从工厂主对此保持沉默来判断，他们认为这个问题不需要立即采取行动。",
+    "signals": [
+      "Patterson thought",
+      "by contrast",
+      "judging from their silence",
+      "felt",
+      "did not require immediate action"
+    ],
+    "logic": "对照双方对行动时效的判断：工厂主被推断为不认为要立即处理，帕特森则认为紧迫。沉默是推断依据，不是厂主的直接发言；紧迫也不等于问题复杂或令人疲惫。",
+    "pairReason": "C a pressing 与 E an exigent 都表示需要紧急关注、处理的状况；两句均让帕特森的紧迫判断与厂主的不急态度相反。",
+    "trap": "原选 D/E 中 enervating 表示使人衰弱、耗尽精力，不等于 urgent。废物问题即便令人疲惫，也不能由此直接推出需要立即行动。",
+    "errorAssessment": "个人错因和文字为空，尚无证据说明原选 D 是词义混淆还是另一种考虑。记录只支持对衰弱与紧迫两个完成句维度作比较。",
+    "nextAction": "先分别译出“厂主不需马上处理”和“帕特森认为需马上处理”，再选 C/E；额外口述 judging from 使哪一项成为推断。",
+    "tags": [
+      "比较关系",
+      "否定范围",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "a lingering",
+        "pos": "adj.短语",
+        "core": "迟迟未消失、持续的",
+        "context": "一个久拖不散的状况",
+        "translation": "一个久拖不散的状况",
+        "reason": "排除：持续多久与是否急需当前行动不同，不能对应 immediate。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "a convoluted",
+        "pos": "adj.短语",
+        "core": "错综复杂、难理清的",
+        "context": "一个难以理清的状况",
+        "translation": "一个难以理清的状况",
+        "reason": "排除：与 F 可近义，但复杂性不等于紧急性。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "a pressing",
+        "pos": "adj.短语",
+        "core": "紧迫、急需处理的",
+        "context": "一个需要马上处理的状况",
+        "translation": "一个需要马上处理的状况",
+        "reason": "选择：与厂主“不需要立即行动”的态度形成直接对照。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "an enervating",
+        "pos": "adj.短语",
+        "core": "使人衰弱、耗费精力的",
+        "context": "一个让人精疲力竭的状况",
+        "translation": "一个让人精疲力竭的状况",
+        "reason": "排除：enervating 不是紧急，无法与 E 形成相同的时效判断。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "an exigent",
+        "pos": "adj.短语",
+        "core": "紧急、迫切的；要求高的",
+        "context": "一个迫切需要处置的状况",
+        "translation": "一个迫切需要处置的状况",
+        "reason": "选择：取紧急义，与 C 都要求及时行动。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "an intricate",
+        "pos": "adj.短语",
+        "core": "复杂精细、盘根错节的",
+        "context": "一个结构复杂的状况",
+        "translation": "一个结构复杂的状况",
+        "reason": "排除：与 B 同向，却未命中 by contrast 所比较的紧迫程度。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete"
+  },
+  {
+    "key": "3d0375f4",
+    "local_id": "SE-277",
+    "title": "大型微行星碰撞虽罕见但碎片多",
+    "translation": "虽然微行星带中那些最大的微行星之间的碰撞是____的，但这类碰撞一旦发生，就可能释放出大量碎片。",
+    "signals": [
+      "Although",
+      "the largest planetesimals",
+      "in a planetesimal belt",
+      "can",
+      "large amounts of debris",
+      "when they occur"
+    ],
+    "logic": "对照的是发生次数少与单次后果大：不常碰撞，但发生时仍可产生大量碎片。不是把碎片多反推每次碰撞很小，也不能把 can 译成必然。",
+    "pairReason": "B exceptional 取不常发生、属于例外的义，E rare 指罕见；两个完成句都保留低频碰撞与大量碎片之间的让步。",
+    "trap": "原选 C/E 的 irregular 可指不规律、间歇发生，未必直接断言频率很低；发生很多次也可以间隔不固定。B/E 更直接给出共同的罕见判断。",
+    "errorAssessment": "用户亲写不规则不等同少见，抓住了本题差别。需保留多义边界：irregular 也能描述发生不连续、不定期，不能据本题扩展为所有语境都与偶发毫无关联；此处不规律不足以推出 rare。",
+    "nextAction": "画“碰撞频率／单次碎片量”两列，分别填少和多；再举频繁但无规律的事件，证明 irregular 不能自动推出罕见。",
+    "tags": [
+      "转折让步",
+      "数量程度",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "risky",
+        "pos": "adj.",
+        "core": "有风险、危险的",
+        "context": "最大的微行星相撞有风险的",
+        "translation": "最大的微行星相撞有风险的",
+        "reason": "排除：风险与碎片多并不形成低频但后果大的对照，也无等价搭档。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "exceptional",
+        "pos": "adj.",
+        "core": "例外的、少见的；杰出的",
+        "context": "最大的微行星相撞并不常见的",
+        "translation": "最大的微行星相撞并不常见的",
+        "reason": "选择：取不寻常、罕见义，不是优秀杰出义，与 E 相同。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "irregular",
+        "pos": "adj.",
+        "core": "不规则、不规律；间歇的",
+        "context": "碰撞发生不定期、不连续的",
+        "translation": "碰撞发生不定期、不连续的",
+        "reason": "排除为最佳配对：缺乏规律不直接等于数量少，不能与 E 保证相同频率判断。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "violent",
+        "pos": "adj.",
+        "core": "猛烈、暴烈的",
+        "context": "碰撞十分猛烈的",
+        "translation": "碰撞十分猛烈的",
+        "reason": "排除：猛烈与大量碎片相互顺应，不承接这里的低频让步。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "rare",
+        "pos": "adj.",
+        "core": "罕见、少有的",
+        "context": "这类大型微行星碰撞很少发生的",
+        "translation": "这类大型微行星碰撞很少发生的",
+        "reason": "选择：与 B 同指发生少，后半补充罕见事件也可有大后果。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "powerful",
+        "pos": "adj.",
+        "core": "强有力、作用强的",
+        "context": "碰撞冲击力很强的",
+        "translation": "碰撞冲击力很强的",
+        "reason": "排除：与 D 可近义，但强冲击与大量碎片方向一致，非所需对照。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete",
+    "sources": [
+      {
+        "title": "Merriam-Webster：planetesimal",
+        "url": "https://www.merriam-webster.com/dictionary/planetesimal",
+        "checked_at": "2026-12-03",
+        "note": "核对形成行星过程中的小天体含义，译为微行星，保留原术语而非笼统改作小行星。"
+      },
+      {
+        "title": "Merriam-Webster：irregular",
+        "url": "https://www.merriam-webster.com/dictionary/irregular",
+        "checked_at": "2026-12-03",
+        "note": "核对发生或活动缺少连续性、规律的义项；此处不能直接推出 rare 的低频。"
+      }
+    ]
+  },
+  {
+    "key": "ca81f03b",
+    "local_id": "SE-278",
+    "title": "母性行为常规在自然界有大量例外",
+    "translation": "尽管我们可能很愿意相信，动物母亲的天性就是养育并保护自己的幼崽，但事实上，自然界中存在大量____那套标准母性行为模式的母亲。",
+    "signals": [
+      "As much as we may like to believe",
+      "nurture and protect their young",
+      "in fact",
+      "abounds with",
+      "standard maternal script"
+    ],
+    "logic": "让步对照人们希望相信的母性常规与大量不按这一常规行事的真实情况。script 是行为模式的比喻，空格需写违背常规，而非接受遵从。",
+    "pairReason": "C defy 与 E flout 都表示不遵循、违反该母性模式；两个完成句都说自然界有大量行为不符合标准期待的动物母亲。",
+    "trap": "原选 D/F 是接受和遵守，虽方向相近，却使现实延续原来的理想期待，丢失 As much as ... in fact 的让步。A undermine 强调削弱模式的效力，未直接说主体自己的行为不遵循它。",
+    "errorAssessment": "用户已把 As much as we may like to believe 记为让步关系，并记 flout 公然无视规则，方向正确。所选错因也指关系识别；没有记录更细作答过程，不额外推定是漏看 in fact。",
+    "nextAction": "将前后分别写为“我们愿信都护幼”和“实际有很多不循此模式”，再配 C/E；说明这里的 script 并非纸面剧本。",
+    "tags": [
+      "转折让步",
+      "范围限定",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "undermine",
+        "pos": "v.",
+        "core": "削弱、破坏根基",
+        "context": "削弱标准母性模式的效力或可信度",
+        "translation": "削弱标准母性模式的效力或可信度",
+        "reason": "排除为最佳配对：强调造成削弱，不直接等于这些母亲自身不守模式。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "revise",
+        "pos": "v.",
+        "core": "修订、修改",
+        "context": "修改标准母性行为模式",
+        "translation": "修改标准母性行为模式",
+        "reason": "排除：修改规则与违背既定规则不是同一动作。",
+        "decision": "reject"
+      },
+      {
+        "letter": "C",
+        "word": "defy",
+        "pos": "v.",
+        "core": "违抗、不遵从；不符合",
+        "context": "不按标准母性模式行事",
+        "translation": "不按标准母性模式行事",
+        "reason": "选择：与希望相信的养育保护常规形成反差。",
+        "decision": "select"
+      },
+      {
+        "letter": "D",
+        "word": "accept",
+        "pos": "v.",
+        "core": "接受、认可",
+        "context": "接受那套标准母性模式",
+        "translation": "接受那套标准母性模式",
+        "reason": "排除：与理想常规同向，不能表达现实中的大量例外。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "flout",
+        "pos": "v.",
+        "core": "公然无视、违反",
+        "context": "无视标准母性模式的要求",
+        "translation": "无视标准母性模式的要求",
+        "reason": "选择：与 C 都表达行为不循常规；动物语境是拟人化说法，不必添加自觉反抗的心理。",
+        "decision": "select"
+      },
+      {
+        "letter": "F",
+        "word": "comply with",
+        "pos": "v.短语",
+        "core": "遵守、依从",
+        "context": "遵循标准的母性行为模式",
+        "translation": "遵循标准的母性行为模式",
+        "reason": "排除：直接延续前半所希望相信的情况，转折方向不符。",
+        "decision": "reject"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete"
+  },
+  {
+    "key": "5782c823",
+    "local_id": "SE-279",
+    "title": "传达战争复杂却未能稳健厘清",
+    "translation": "这本书成功地让读者强烈感受到玫瑰战争是多么____，但它为厘清这种混乱所作的努力却不够稳健。",
+    "signals": [
+      "succeeds in conveying",
+      "a powerful sense of how",
+      "but",
+      "resolve the confusion",
+      "less than sure-footed"
+    ],
+    "logic": "but 对照的是成功展示与未能稳健解释两种表现，不要求把空格与 confusion 取反。confusion 回接被展示的战争复杂难解，less than sure-footed 也不是断言毫无努力或彻底失败。",
+    "pairReason": "B complex 强调战争错综复杂，F confounding 强调它令人困惑；在后文明说混乱难以厘清的语境，两句都说本书展示了战争的复杂难解，却没有同样出色地解释清楚。",
+    "trap": "原选 C/E 都说破坏性强，配成近义词也不够：毁坏程度不能直接成为后文 the confusion 所要解释的内容。战争可能破坏大，但本句证据落在理解难度。",
+    "errorAssessment": "用户笔记提醒检查前后句意，并记录 sure-footed 稳健，这是有用线索。“双重取反”不宜作为数词口诀；此题应落实为成功展示与解释不稳健的反差，空格和 confusion 则同向。",
+    "nextAction": "给两个动词目标分别标“传达复杂感：成功”“厘清复杂性：不足”，然后用 confusion 配 B/F；独立排除虽同义但不谈理解难度的 C/E。",
+    "tags": [
+      "转折让步",
+      "指代衔接",
+      "语境词义"
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "word": "disheartening",
+        "pos": "adj.",
+        "core": "令人灰心、沮丧的",
+        "context": "战争令读者感到灰心的",
+        "translation": "战争令读者感到灰心的",
+        "reason": "排除：情绪上的沮丧不是 confusion 所指的理解混乱。",
+        "decision": "reject"
+      },
+      {
+        "letter": "B",
+        "word": "complex",
+        "pos": "adj.",
+        "core": "复杂、错综的",
+        "context": "战争情况错综复杂、难以厘清的",
+        "translation": "战争情况错综复杂、难以厘清的",
+        "reason": "选择：后文要解开这种混乱，支持复杂性这一核心。",
+        "decision": "select"
+      },
+      {
+        "letter": "C",
+        "word": "destructive",
+        "pos": "adj.",
+        "core": "破坏性的、毁灭性的",
+        "context": "战争造成严重毁坏的",
+        "translation": "战争造成严重毁坏的",
+        "reason": "排除：与 E 可同义，但破坏结果不等于难以理解。",
+        "decision": "reject"
+      },
+      {
+        "letter": "D",
+        "word": "divisive",
+        "pos": "adj.",
+        "core": "造成分裂、引发对立的",
+        "context": "战争使群体分裂的",
+        "translation": "战争使群体分裂的",
+        "reason": "排除：社会分裂与认识上的混乱不同，题干没有围绕阵营分裂展开。",
+        "decision": "reject"
+      },
+      {
+        "letter": "E",
+        "word": "damaging",
+        "pos": "adj.",
+        "core": "有害、造成损害的",
+        "context": "战争给人或社会带来损害的",
+        "translation": "战争给人或社会带来损害的",
+        "reason": "排除：与 C 同向，却无法直接承接 the confusion 的解释对象。",
+        "decision": "reject"
+      },
+      {
+        "letter": "F",
+        "word": "confounding",
+        "pos": "adj.／现在分词",
+        "core": "令人困惑、难以解释的",
+        "context": "战争复杂到令人困惑的",
+        "translation": "战争复杂到令人困惑的",
+        "reason": "选择：直接呼应 confusion，与 B 在此共同表达复杂难解。",
+        "decision": "select"
+      }
+    ],
+    "technique_ids": [
+      "v_se_dual_equivalence"
+    ],
+    "status": "complete"
+  }
+]

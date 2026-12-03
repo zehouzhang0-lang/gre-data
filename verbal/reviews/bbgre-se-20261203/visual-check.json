@@ -1,32 +1,24 @@
 {
   "status": "rendered_dom_verified",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "Asia/Kuala_Lumpur",
-  "scope": "final 261-card offline HTML",
-  "observedCards": 261,
+  "scope": "final 279-record / 278-question offline HTML",
+  "observedCards": 279,
+  "observedUniqueQuestions": 278,
   "observedDifficultyCounts": {
-    "2": 47,
+    "2": 53,
     "3": 131,
-    "4": 54,
-    "5": 29
+    "4": 61,
+    "5": 34
   },
   "sampledCards": [
-    "SE-001",
-    "SE-002",
-    "SE-261"
+    "SE-166",
+    "SE-262",
+    "SE-279"
   ],
-  "finalBuildSample": "SE-261: original DF, site CF, exact personal note, complete translation, 6 option rows",
-  "allDetailsExpandCollapse": {
-    "total": 696,
-    "expanded": 696,
-    "collapsed": 0
-  },
-  "sampleTableWidth": {
-    "viewport": 920,
-    "content": 920
-  },
-  "screenshot": "not verified: capture timed out; rendered DOM and layout dimensions were checked",
+  "finalBuildSample": "SE-262 and SE-279: exact original notes, complete translations, A-F six rows; SE-166/262 duplicate association verified",
+  "screenshot": "not performed; actual rendered DOM checked",
   "sourceAnswerSwitchRestored": true,
   "sourceAnswerSwitchChecked": false,
-  "htmlSHA256": "79d73f82ecfb44182d6111adcee1e621d9a2eafe24f80251b9e2a2426170af53"
+  "htmlSHA256": "a11f1c2463b81e2cb8e56f2a2c18159f8d2fdff266654bce13eaff46ac472f31"
 }

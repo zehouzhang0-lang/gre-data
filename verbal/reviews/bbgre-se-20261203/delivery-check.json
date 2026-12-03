@@ -1,43 +1,68 @@
 {
-  "raw": 261,
-  "cards": 261,
-  "options": 1566,
-  "exactPersonalFields": 173,
-  "exactImprovementFields": 148,
+  "frozen": 279,
+  "baseFrozen": 261,
+  "addendumFrozen": 18,
+  "baseSnapshotSHA256": "51d2aaf5b982a5bbf47e23a6411a26cad4c2ec0ea70572fb817f8482e5cac6be",
+  "addendumSnapshotSHA256": "637ec6d69cfa5a3f0c1dbc610ae6aa4a0faa5aac97b7f9a16a43d738dff51363",
+  "raw": 279,
+  "cards": 279,
+  "uniqueQuestions": 278,
+  "duplicateGroups": [
+    {
+      "keys": [
+        "ba4ba431",
+        "5c79250b"
+      ],
+      "localIds": [
+        "SE-166",
+        "SE-262"
+      ],
+      "sources": [
+        "精选•六选二63",
+        "会员•六选二51"
+      ],
+      "wrongTimes": [
+        "2026-11-25 22:51",
+        "2026-12-03 20:25"
+      ]
+    }
+  ],
+  "questionIdentityRule": "whitespace-normalized full prompt + ordered six options",
+  "options": 1674,
+  "difficulty": {
+    "4": 61,
+    "2": 53,
+    "3": 131,
+    "5": 34
+  },
+  "exactPersonalFields": 187,
+  "exactImprovementFields": 159,
   "uniqueAnchors": true,
   "internalLinksValid": true,
   "externalResources": 0,
   "browserCheck": {
     "status": "rendered_dom_verified",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "timezone": "Asia/Kuala_Lumpur",
-    "scope": "final 261-card offline HTML",
-    "observedCards": 261,
+    "scope": "final 279-record / 278-question offline HTML",
+    "observedCards": 279,
+    "observedUniqueQuestions": 278,
     "observedDifficultyCounts": {
-      "2": 47,
+      "2": 53,
       "3": 131,
-      "4": 54,
-      "5": 29
+      "4": 61,
+      "5": 34
     },
     "sampledCards": [
-      "SE-001",
-      "SE-002",
-      "SE-261"
+      "SE-166",
+      "SE-262",
+      "SE-279"
     ],
-    "finalBuildSample": "SE-261: original DF, site CF, exact personal note, complete translation, 6 option rows",
-    "allDetailsExpandCollapse": {
-      "total": 696,
-      "expanded": 696,
-      "collapsed": 0
-    },
-    "sampleTableWidth": {
-      "viewport": 920,
-      "content": 920
-    },
-    "screenshot": "not verified: capture timed out; rendered DOM and layout dimensions were checked",
+    "finalBuildSample": "SE-262 and SE-279: exact original notes, complete translations, A-F six rows; SE-166/262 duplicate association verified",
+    "screenshot": "not performed; actual rendered DOM checked",
     "sourceAnswerSwitchRestored": true,
     "sourceAnswerSwitchChecked": false,
-    "htmlSHA256": "79d73f82ecfb44182d6111adcee1e621d9a2eafe24f80251b9e2a2426170af53"
+    "htmlSHA256": "a11f1c2463b81e2cb8e56f2a2c18159f8d2fdff266654bce13eaff46ac472f31"
   },
   "missingCount": 0,
   "pendingAnalysisCount": 0,
