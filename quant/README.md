@@ -1,0 +1,28 @@
+# Quant 做题与错题索引
+
+题目来源为《数学机经 900 题》（`quant_900`）、《数学 170 难题》4.0（`quant_170_hard_4_0`）和 BBGRE 模考。用材料、单元、原题号一起定位。《900 题》的 Easy、Medium、Hard 和书末补充套题各有自己的编号。BBGRE 用卷名、考试日期、节次与题号定位。《数学满分宝典》3.0 用于回查知识点，PDF 第 5–6 页是目录。
+
+## 从哪里接续
+
+- [12 月 3 日 · 数学 900 · Section 11 Hard 第 1–20 题](submissions/20261203_2057_quant900_section11.md)按题号列出题型、知识点与宝典小节。该组为自报已做，逐题原答和用时待补。
+- 12 月 3 日续做范围为 Section 12 Hard 第 21–40 题和 Section 13 Hard 第 41–50 题。查实际完成位置时，以后续作答记录或平台事件为准。
+
+## 已有平台作答
+
+以下均来自《数学机经 900 题》。点题号可见本人原答。事件中的用时均为空。
+
+| 单元 | 原题号与作答事件 | 题型 | 可查知识点 |
+|---|---|---|---|
+| Section 1 Easy | [1](../platform/events/9fa527f4-8ab5-4490-9969-65b941c87be3.json) | 数量比较 | 代数式与方程约束 |
+| Section 1 Easy | [2](../platform/events/bdc58216-f2ec-43de-94d8-7743b997f1cc.json) | 数量比较 | 三角形第三边的范围 |
+| Section 1 Easy | [3](../platform/events/4ddfa609-6423-438e-9c58-728880cd2974.json) | 数量比较 | 坐标图中横纵坐标的比较 |
+| Section 1 Easy | [4](../platform/events/e9db9794-9058-4438-9add-fb8d7c1288d5.json) | 数量比较 | 代数等式、幂 |
+| Section 1 Easy | [5](../platform/events/95ac73cc-b58c-4851-aef6-b5677744a12f.json) | 数量比较 | 等式约束与正负关系 |
+| Section 1 Easy | [6](../platform/events/e5539de3-7ce4-4e30-b6e9-da6399f032c5.json) | 单选 | 等边三角形、面积分割 |
+| Section 1 Easy | [7](../platform/events/480619a4-8ef3-4109-97e7-4cec3e71fb90.json) | 数值填空 | 平均数与整体平移 |
+| Section 1 Easy | [8](../platform/events/90b34f29-b78a-42ab-9f07-2bb8a567656d.json) | 数量比较 | 区间内变量大小的判断 |
+| Section 2 Easy | [21](../platform/events/92338302-ddb9-41ee-bcf8-e98aaee73ce9.json) | 数量比较 | 正数的积与和 |
+
+## 错题与复测
+
+在 [submissions](submissions/) 中按具体知识点（如“标准差”）或题型查找历史题。新作答保留原答、已知用时和来源；有平台事件时引用原事件。核对后在同一份记录写明参考答案与来源、哪一步出错及其证据、对应技巧和下一次检验。查同类题用知识点，查反复出现的失误用错因标签。只有完成范围或没有本人原答的题，先保留待核状态。

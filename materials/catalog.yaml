@@ -438,7 +438,12 @@ materials:
     sha256: 81789D49DAF72BA23927158C94CC86293103FB9FAD994B1AFE700D7699E4EECE
     role: primary_quant_drill
     structure: difficulty_sections
-    answer_status: external_not_present
+    answer_status: external_partial
+    answer_retrieval: {account: 张巍GRE, keyword: "GRE最新数学机经900题", verified_pdf_page: 2}
+    answer_sources:
+      - {scope: "Medium 第 1–140 题", count: 140, record: materials/answer-sources/20261203_wechat_quant900_medium.json}
+      - {scope: "Hard 第 1–140 题", count: 140, record: materials/answer-sources/20261203_wechat_quant900_hard.json}
+      - {scope: "书末新 Section 1–25，各 20 题", count: 500, record: materials/answer-sources/20261203_wechat_quant900_supplement.json}
   - id: reading_core_vocab
     filename: GRE阅读机经核心词汇 .pdf
     repo_path: materials/files/GRE阅读机经核心词汇 .pdf
@@ -460,16 +465,25 @@ materials:
     cover_version: "4.0"
     metadata_title_version: "3.0"
     answer_status: external_not_present
+    answer_retrieval: {account: 张巍GRE, keyword: "数学170难题答案", verified_pdf_page: 2}
+  - id: quant_full_score_guide
+    filename: 张巍GRE数学满分宝典3.0（2026年）.pdf
+    repo_path: materials/files/张巍GRE数学满分宝典3.0（2026年）.pdf
+    role: quant_concept_reference
+    size_bytes: 244561138
+    pages: 359
+    sha256: E2DFF8919D597BDCDC5057821CA2DB0528A8F097F9AD50B77A07CA04B9B2DB5E
+    edition: "3.0（前言，PDF 第 2 页）"
+    contents_pages: "5-6"
+    source_kind: user_provided
+    tracked_in_git: false
+    verified_at: "2026-12-03"
 missing_for_plan:
   - id: gre_beginner_intro
     title: GRE小白入门
     required_days: [1, 2, 3, 4, 5, 6]
     status: not_provided
-  - id: quant_full_score_guide
-    title: GRE数学满分宝典
-    required_days: [1, 2, 3, 4, 5, 6]
-    requirement: 50_pages_per_day
-    status: not_provided
 missing_answer_sets:
   - for_material: quant_900
+    scope: "Easy 与读图表部分"
   - for_material: quant_170_hard_4_0

@@ -1,0 +1,1260 @@
+{
+  "schema_version": 1,
+  "answer_source": "user_provided",
+  "method": "article_text_and_visual_image_transcription",
+  "sources": [
+    {
+      "id": "wechat_quant900_medium_20261203",
+      "material": "quant_900",
+      "publisher": "张巍老师GRE",
+      "title": "【medium部分】数学机经900题答案和解析【medium部分】",
+      "url": "https://mp.weixin.qq.com/s/e5OBYDFhfkxZZ2oGhA7PqQ",
+      "article_published_date": "2026-03-24",
+      "checked_on": "2026-12-03",
+      "pdf_filename": "张巍GRE最新数学机经900题 .pdf",
+      "pdf_sha256": "81789d49daf72ba23927158c94cc86293103fb9fad994b1afe700d7699e4eece",
+      "scope": "Medium 第 1–140 题，对应项目 PDF 的 Section 4–10。以题号及实物 PDF 页为准。",
+      "text_locator": "text:qN 表示正文中标有 N. 的答案行。",
+      "image_locator": "imageI:qN 表示正文区第 I 张图片中标有 N. 的答案行。图片在正文区按出现次序从 1 编号。",
+      "images": [
+        {
+          "article_image": 1,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzjICwXoCMWEhibnGlxn7BKkCSUkpcJ5A8xCaRORFzQQ1ozeYXzG8icvsA/640?wx_fmt=png",
+          "sha256": "86a56fc9c377df683f2e58f2ba6b178f44cf33cab018947ba1d0df93c9a30081",
+          "image_dimensions": [
+            1080,
+            155
+          ],
+          "questions": [
+            1
+          ]
+        },
+        {
+          "article_image": 2,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYz9sPo58uxn9Wpib14ciby7AcxicBXesibibXghAVtltbuic6GwxbsxPic5gAgg/640?wx_fmt=png",
+          "sha256": "df1809cfd000aa5af1cbbe93247e1507de08de52803dd491d75ad109d055785d",
+          "image_dimensions": [
+            944,
+            180
+          ],
+          "questions": [
+            15
+          ]
+        },
+        {
+          "article_image": 3,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYz2Td9PeMRE1ibibYX4jZr5D1eDBTiarZPFREKYzFZc4XK7VADoDBXicRFnQ/640?wx_fmt=png",
+          "sha256": "114a8dc6edd04a3b67f47c6c7247fe3004956419476bbd445a0cb922e383ae6a",
+          "image_dimensions": [
+            202,
+            128
+          ],
+          "questions": [
+            19
+          ]
+        },
+        {
+          "article_image": 4,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzMU52SKjNcwbsicFb2g841qyoicFqqgXRiaTGLnicrhxoJAdL7MoVelgprQ/640?wx_fmt=png",
+          "sha256": "928ef89b24b914d1455c6a4ef40e2dffa8a1867a118bceda659eb853b6d30525",
+          "image_dimensions": [
+            312,
+            130
+          ],
+          "questions": [
+            22
+          ]
+        },
+        {
+          "article_image": 5,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzNq5UeROn88BicUyLAhxD6F4Jlb1SIBVl7u1fl0b34Hns3iatGPyT0lVA/640?wx_fmt=png",
+          "sha256": "9098bc98487c9d5f059831179816d95bd227ed02fc8123936cc2917fc18ef864",
+          "image_dimensions": [
+            624,
+            452
+          ],
+          "questions": [
+            27,
+            28
+          ]
+        },
+        {
+          "article_image": 7,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzXQSgiaaNgqvFRaXg7M2VOALgNKdFFLFuS4Dd4AX4kJNkOxCjm37Iib6Q/640?wx_fmt=png",
+          "sha256": "f4df113894ed5e355e22cb723ea1ed3d9b448177455198b0bcfecb8f114f47d8",
+          "image_dimensions": [
+            216,
+            130
+          ],
+          "questions": [
+            60
+          ]
+        },
+        {
+          "article_image": 9,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzib9VBH5xXKODR0eWJFIL1lFNiaWv6wTp3jJIgGRxhky3wk1GhZlHhrcg/640?wx_fmt=png",
+          "sha256": "d0fe7d27e9a2f7998cb70c6fc0bd866607e6651433f7a181beee4f8ce1e9a4ae",
+          "image_dimensions": [
+            250,
+            94
+          ],
+          "questions": [
+            66
+          ]
+        },
+        {
+          "article_image": 11,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzulVawAbpMyaIQH6Pdwq0FhDWfXXh4r8XMAEiaF8NNicy0kkicwMNpFITg/640?wx_fmt=png",
+          "sha256": "5a4df49d019edf8eb5adf754a4435081c20f2501c9cf177c5fa6f65ba5d95f46",
+          "image_dimensions": [
+            354,
+            182
+          ],
+          "questions": [
+            69
+          ]
+        },
+        {
+          "article_image": 12,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYz6iayicGXdAETOicC3IicIfWgcR0KuMpOhKA55rReukn0QlaEagn0mfZE2A/640?wx_fmt=png",
+          "sha256": "37f10ff4dab14e9bbfd5d0a055c815253ded8a8ba9a067cf27bac69a3c1bd00f",
+          "image_dimensions": [
+            686,
+            82
+          ],
+          "questions": [
+            71
+          ]
+        },
+        {
+          "article_image": 13,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzwp8fa0MUorNQdxzyfMxhKxaWK8LLHEbHGpgKT7RoiavB7g45mR6fOicg/640?wx_fmt=png",
+          "sha256": "c946bc85ac5a0047b5215323574aaa7a629d2040a017885588f2c9aa651fa0cf",
+          "image_dimensions": [
+            640,
+            322
+          ],
+          "questions": [
+            72
+          ]
+        },
+        {
+          "article_image": 14,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzcOGAoW7kzMWEob2s20lewMR5b4EobEr7se9Ta8ZrKSCKZHrej9R9ibQ/640?wx_fmt=png",
+          "sha256": "a4f0966b2c324889203a57f972e59d4894286758443301836d20335261f804b1",
+          "image_dimensions": [
+            494,
+            220
+          ],
+          "questions": [
+            73
+          ]
+        },
+        {
+          "article_image": 15,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzlsZC3u2LW0HeeIDic70m9IPFvhMFhibOdNTI5nhU84cVT8pHaDOwtfBg/640?wx_fmt=png",
+          "sha256": "16c0f92a445f0b80481bbbbb26de1917e39985c19e555b1be88b0f408193cea4",
+          "image_dimensions": [
+            366,
+            168
+          ],
+          "questions": [
+            74
+          ]
+        },
+        {
+          "article_image": 16,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYz0gRQpzuUXOq3Txat4ovNGf1ElYEKc0t9jTNYdgl2P5pibywNPLo3C8w/640?wx_fmt=png",
+          "sha256": "21ed27b834d48c7f3e2b24788e2336f3d75f268b170b54369f15a7258f5216d3",
+          "image_dimensions": [
+            370,
+            148
+          ],
+          "questions": [
+            77
+          ]
+        },
+        {
+          "article_image": 17,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzGKMZ21J1sDF94CQ5XfyyVp9UcPzbAYwBcrIrUBQ5lYic4RY75a41UAg/640?wx_fmt=png",
+          "sha256": "303db5cef4f2fd2195c6030beb5780f993ae1b4d1441c07bea6c6d99d4a77580",
+          "image_dimensions": [
+            322,
+            92
+          ],
+          "questions": [
+            78
+          ]
+        },
+        {
+          "article_image": 18,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYztaia3ISbcWnQ2DtYiby6VejrousxNQt0JjzLS5EZgc1HVgnFSvMZibCyA/640?wx_fmt=png",
+          "sha256": "8dbe7f96261424fd65c89480711f46172b6e79d38d0febb6d420081814a9945a",
+          "image_dimensions": [
+            554,
+            124
+          ],
+          "questions": [
+            80
+          ]
+        },
+        {
+          "article_image": 19,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzRNwZ9ibKohz5KsSqEib5orjTfCjYc4fDT0dBEvdUv2ShedibnwicXL07qg/640?wx_fmt=png",
+          "sha256": "49103ea9275ab3ca5f7e2a89022aaa7ef32112bcb1192b82f5b52d23aacf71ac",
+          "image_dimensions": [
+            408,
+            170
+          ],
+          "questions": [
+            83
+          ]
+        },
+        {
+          "article_image": 20,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYz0kd1YEcOoUpDpkiaYA0HZyhKFDrls5C9STUibeBCnrl0BmYAghJXMrbg/640?wx_fmt=png",
+          "sha256": "7f17e05e13f954e6c9192912dcbb7b9c35a282f0fd67cf4a3ee626b70f38420f",
+          "image_dimensions": [
+            658,
+            86
+          ],
+          "questions": [
+            91
+          ]
+        },
+        {
+          "article_image": 21,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzpCGibnzxzMzypjQZnFEWA2fKM15CO0v6AZlJcBk4mPJcwuMTzUYnj3w/640?wx_fmt=png",
+          "sha256": "083fa6103d8c6fff463fffccfed05b65ca33d5143b35489d18a4988a4987ff7c",
+          "image_dimensions": [
+            626,
+            124
+          ],
+          "questions": [
+            101
+          ]
+        },
+        {
+          "article_image": 23,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYze3jGMP6SPGjcJEKxGgT6OhCyPnlkpwXCxxReI7R3AVQsW6rRWSNiczw/640?wx_fmt=png",
+          "sha256": "c40f17867950628adfebab246c85613cd8bcec54e0d981c0738f87a270e206ef",
+          "image_dimensions": [
+            482,
+            240
+          ],
+          "questions": [
+            117
+          ]
+        },
+        {
+          "article_image": 24,
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/wXtmT7ibKFKW9cKeYGOmJ16XDvibf0tAYzIYbHibSwUWn5ogiaIw1dDJUqhLusUpMXRMwAaFJ4UfQTMzEfp5cD21icw/640?wx_fmt=png",
+          "sha256": "e6a99085f99ec5379d7d69a640fe0d7eeee2dcae6ff75070250caf86314c44c8",
+          "image_dimensions": [
+            700,
+            186
+          ],
+          "questions": [
+            123
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "medium": 140,
+    "article_text": 119,
+    "article_image": 21
+  },
+  "items": [
+    {
+      "unit": "section4_medium",
+      "question": "1",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:image1:q1",
+      "pdf_page": 17
+    },
+    {
+      "unit": "section4_medium",
+      "question": "2",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q2",
+      "pdf_page": 17
+    },
+    {
+      "unit": "section4_medium",
+      "question": "3",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q3",
+      "pdf_page": 17
+    },
+    {
+      "unit": "section4_medium",
+      "question": "4",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q4",
+      "pdf_page": 17
+    },
+    {
+      "unit": "section4_medium",
+      "question": "5",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q5",
+      "pdf_page": 17
+    },
+    {
+      "unit": "section4_medium",
+      "question": "6",
+      "answer": "5",
+      "source_ref": "wechat_quant900_medium_20261203:text:q6",
+      "pdf_page": 18
+    },
+    {
+      "unit": "section4_medium",
+      "question": "7",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q7",
+      "pdf_page": 18
+    },
+    {
+      "unit": "section4_medium",
+      "question": "8",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q8",
+      "pdf_page": 18
+    },
+    {
+      "unit": "section4_medium",
+      "question": "9",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q9",
+      "pdf_page": 18
+    },
+    {
+      "unit": "section4_medium",
+      "question": "10",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q10",
+      "pdf_page": 18
+    },
+    {
+      "unit": "section4_medium",
+      "question": "11",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q11",
+      "pdf_page": 18
+    },
+    {
+      "unit": "section4_medium",
+      "question": "12",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q12",
+      "pdf_page": 19
+    },
+    {
+      "unit": "section4_medium",
+      "question": "13",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q13",
+      "pdf_page": 19
+    },
+    {
+      "unit": "section4_medium",
+      "question": "14",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q14",
+      "pdf_page": 19
+    },
+    {
+      "unit": "section4_medium",
+      "question": "15",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image2:q15",
+      "pdf_page": 19
+    },
+    {
+      "unit": "section4_medium",
+      "question": "16",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q16",
+      "pdf_page": 20
+    },
+    {
+      "unit": "section4_medium",
+      "question": "17",
+      "answer": "3/2",
+      "source_ref": "wechat_quant900_medium_20261203:text:q17",
+      "pdf_page": 20
+    },
+    {
+      "unit": "section4_medium",
+      "question": "18",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q18",
+      "pdf_page": 20
+    },
+    {
+      "unit": "section4_medium",
+      "question": "19",
+      "answer": "AC",
+      "source_ref": "wechat_quant900_medium_20261203:image3:q19",
+      "pdf_page": 20
+    },
+    {
+      "unit": "section4_medium",
+      "question": "20",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q20",
+      "pdf_page": 20
+    },
+    {
+      "unit": "section5_medium",
+      "question": "21",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q21",
+      "pdf_page": 22
+    },
+    {
+      "unit": "section5_medium",
+      "question": "22",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:image4:q22",
+      "pdf_page": 22
+    },
+    {
+      "unit": "section5_medium",
+      "question": "23",
+      "answer": "2.5",
+      "source_ref": "wechat_quant900_medium_20261203:text:q23",
+      "pdf_page": 22
+    },
+    {
+      "unit": "section5_medium",
+      "question": "24",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q24",
+      "pdf_page": 22
+    },
+    {
+      "unit": "section5_medium",
+      "question": "25",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q25",
+      "pdf_page": 22
+    },
+    {
+      "unit": "section5_medium",
+      "question": "26",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q26",
+      "pdf_page": 23
+    },
+    {
+      "unit": "section5_medium",
+      "question": "27",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image5:q27",
+      "pdf_page": 23
+    },
+    {
+      "unit": "section5_medium",
+      "question": "28",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:image5:q28",
+      "pdf_page": 23
+    },
+    {
+      "unit": "section5_medium",
+      "question": "29",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q29",
+      "pdf_page": 23
+    },
+    {
+      "unit": "section5_medium",
+      "question": "30",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q30",
+      "pdf_page": 24
+    },
+    {
+      "unit": "section5_medium",
+      "question": "31",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q31",
+      "pdf_page": 24
+    },
+    {
+      "unit": "section5_medium",
+      "question": "32",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q32",
+      "pdf_page": 24
+    },
+    {
+      "unit": "section5_medium",
+      "question": "33",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q33",
+      "pdf_page": 25
+    },
+    {
+      "unit": "section5_medium",
+      "question": "34",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q34",
+      "pdf_page": 25
+    },
+    {
+      "unit": "section5_medium",
+      "question": "35",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q35",
+      "pdf_page": 25
+    },
+    {
+      "unit": "section5_medium",
+      "question": "36",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q36",
+      "pdf_page": 25
+    },
+    {
+      "unit": "section5_medium",
+      "question": "37",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q37",
+      "pdf_page": 25
+    },
+    {
+      "unit": "section5_medium",
+      "question": "38",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q38",
+      "pdf_page": 25
+    },
+    {
+      "unit": "section5_medium",
+      "question": "39",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q39",
+      "pdf_page": 26
+    },
+    {
+      "unit": "section5_medium",
+      "question": "40",
+      "answer": "11",
+      "source_ref": "wechat_quant900_medium_20261203:text:q40",
+      "pdf_page": 26,
+      "pdf_choice": "C"
+    },
+    {
+      "unit": "section6_medium",
+      "question": "41",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q41",
+      "pdf_page": 27
+    },
+    {
+      "unit": "section6_medium",
+      "question": "42",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q42",
+      "pdf_page": 27
+    },
+    {
+      "unit": "section6_medium",
+      "question": "43",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q43",
+      "pdf_page": 27
+    },
+    {
+      "unit": "section6_medium",
+      "question": "44",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q44",
+      "pdf_page": 27
+    },
+    {
+      "unit": "section6_medium",
+      "question": "45",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q45",
+      "pdf_page": 28
+    },
+    {
+      "unit": "section6_medium",
+      "question": "46",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q46",
+      "pdf_page": 28
+    },
+    {
+      "unit": "section6_medium",
+      "question": "47",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q47",
+      "pdf_page": 28
+    },
+    {
+      "unit": "section6_medium",
+      "question": "48",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q48",
+      "pdf_page": 28
+    },
+    {
+      "unit": "section6_medium",
+      "question": "49",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q49",
+      "pdf_page": 29
+    },
+    {
+      "unit": "section6_medium",
+      "question": "50",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q50",
+      "pdf_page": 29
+    },
+    {
+      "unit": "section6_medium",
+      "question": "51",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q51",
+      "pdf_page": 29
+    },
+    {
+      "unit": "section6_medium",
+      "question": "52",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q52",
+      "pdf_page": 29
+    },
+    {
+      "unit": "section6_medium",
+      "question": "53",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q53",
+      "pdf_page": 29
+    },
+    {
+      "unit": "section6_medium",
+      "question": "54",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q54",
+      "pdf_page": 30
+    },
+    {
+      "unit": "section6_medium",
+      "question": "55",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q55",
+      "pdf_page": 30
+    },
+    {
+      "unit": "section6_medium",
+      "question": "56",
+      "answer": "18",
+      "source_ref": "wechat_quant900_medium_20261203:text:q56",
+      "pdf_page": 30
+    },
+    {
+      "unit": "section6_medium",
+      "question": "57",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q57",
+      "pdf_page": 30
+    },
+    {
+      "unit": "section6_medium",
+      "question": "58",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q58",
+      "pdf_page": 30
+    },
+    {
+      "unit": "section6_medium",
+      "question": "59",
+      "answer": "4",
+      "source_ref": "wechat_quant900_medium_20261203:text:q59",
+      "pdf_page": 31,
+      "pdf_choice": "A"
+    },
+    {
+      "unit": "section6_medium",
+      "question": "60",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image7:q60",
+      "pdf_page": 31
+    },
+    {
+      "unit": "section7_medium",
+      "question": "61",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q61",
+      "pdf_page": 32
+    },
+    {
+      "unit": "section7_medium",
+      "question": "62",
+      "answer": "87120",
+      "source_ref": "wechat_quant900_medium_20261203:text:q62",
+      "pdf_page": 32
+    },
+    {
+      "unit": "section7_medium",
+      "question": "63",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q63",
+      "pdf_page": 32
+    },
+    {
+      "unit": "section7_medium",
+      "question": "64",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q64",
+      "pdf_page": 32
+    },
+    {
+      "unit": "section7_medium",
+      "question": "65",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q65",
+      "pdf_page": 32
+    },
+    {
+      "unit": "section7_medium",
+      "question": "66",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image9:q66",
+      "pdf_page": 33
+    },
+    {
+      "unit": "section7_medium",
+      "question": "67",
+      "answer": "50.4%",
+      "source_ref": "wechat_quant900_medium_20261203:text:q67",
+      "pdf_page": 33
+    },
+    {
+      "unit": "section7_medium",
+      "question": "68",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q68",
+      "pdf_page": 33
+    },
+    {
+      "unit": "section7_medium",
+      "question": "69",
+      "answer": "3",
+      "source_ref": "wechat_quant900_medium_20261203:image11:q69",
+      "pdf_page": 33
+    },
+    {
+      "unit": "section7_medium",
+      "question": "70",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q70",
+      "pdf_page": 34
+    },
+    {
+      "unit": "section7_medium",
+      "question": "71",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:image12:q71",
+      "pdf_page": 34
+    },
+    {
+      "unit": "section7_medium",
+      "question": "72",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image13:q72",
+      "pdf_page": 34
+    },
+    {
+      "unit": "section7_medium",
+      "question": "73",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:image14:q73",
+      "pdf_page": 34
+    },
+    {
+      "unit": "section7_medium",
+      "question": "74",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:image15:q74",
+      "pdf_page": 34
+    },
+    {
+      "unit": "section7_medium",
+      "question": "75",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q75",
+      "pdf_page": 34
+    },
+    {
+      "unit": "section7_medium",
+      "question": "76",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q76",
+      "pdf_page": 35
+    },
+    {
+      "unit": "section7_medium",
+      "question": "77",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:image16:q77",
+      "pdf_page": 35
+    },
+    {
+      "unit": "section7_medium",
+      "question": "78",
+      "answer": "1.3",
+      "source_ref": "wechat_quant900_medium_20261203:image17:q78",
+      "pdf_page": 35
+    },
+    {
+      "unit": "section7_medium",
+      "question": "79",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q79",
+      "pdf_page": 35
+    },
+    {
+      "unit": "section7_medium",
+      "question": "80",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image18:q80",
+      "pdf_page": 35
+    },
+    {
+      "unit": "section8_medium",
+      "question": "81",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q81",
+      "pdf_page": 36
+    },
+    {
+      "unit": "section8_medium",
+      "question": "82",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q82",
+      "pdf_page": 36
+    },
+    {
+      "unit": "section8_medium",
+      "question": "83",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:image19:q83",
+      "pdf_page": 36
+    },
+    {
+      "unit": "section8_medium",
+      "question": "84",
+      "answer": "0.65",
+      "source_ref": "wechat_quant900_medium_20261203:text:q84",
+      "pdf_page": 36
+    },
+    {
+      "unit": "section8_medium",
+      "question": "85",
+      "answer": "23",
+      "source_ref": "wechat_quant900_medium_20261203:text:q85",
+      "pdf_page": 36
+    },
+    {
+      "unit": "section8_medium",
+      "question": "86",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q86",
+      "pdf_page": 37
+    },
+    {
+      "unit": "section8_medium",
+      "question": "87",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q87",
+      "pdf_page": 37
+    },
+    {
+      "unit": "section8_medium",
+      "question": "88",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q88",
+      "pdf_page": 37
+    },
+    {
+      "unit": "section8_medium",
+      "question": "89",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q89",
+      "pdf_page": 37
+    },
+    {
+      "unit": "section8_medium",
+      "question": "90",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q90",
+      "pdf_page": 37
+    },
+    {
+      "unit": "section8_medium",
+      "question": "91",
+      "answer": "40",
+      "source_ref": "wechat_quant900_medium_20261203:image20:q91",
+      "pdf_page": 37
+    },
+    {
+      "unit": "section8_medium",
+      "question": "92",
+      "answer": "8",
+      "source_ref": "wechat_quant900_medium_20261203:text:q92",
+      "pdf_page": 38
+    },
+    {
+      "unit": "section8_medium",
+      "question": "93",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q93",
+      "pdf_page": 38
+    },
+    {
+      "unit": "section8_medium",
+      "question": "94",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q94",
+      "pdf_page": 38
+    },
+    {
+      "unit": "section8_medium",
+      "question": "95",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q95",
+      "pdf_page": 38
+    },
+    {
+      "unit": "section8_medium",
+      "question": "96",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q96",
+      "pdf_page": 38
+    },
+    {
+      "unit": "section8_medium",
+      "question": "97",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q97",
+      "pdf_page": 38
+    },
+    {
+      "unit": "section8_medium",
+      "question": "98",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q98",
+      "pdf_page": 39
+    },
+    {
+      "unit": "section8_medium",
+      "question": "99",
+      "answer": "60",
+      "source_ref": "wechat_quant900_medium_20261203:text:q99",
+      "pdf_page": 39,
+      "pdf_choice": "D"
+    },
+    {
+      "unit": "section8_medium",
+      "question": "100",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q100",
+      "pdf_page": 39
+    },
+    {
+      "unit": "section9_medium",
+      "question": "101",
+      "answer": "32",
+      "source_ref": "wechat_quant900_medium_20261203:image21:q101",
+      "pdf_page": 40
+    },
+    {
+      "unit": "section9_medium",
+      "question": "102",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q102",
+      "pdf_page": 40
+    },
+    {
+      "unit": "section9_medium",
+      "question": "103",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q103",
+      "pdf_page": 40
+    },
+    {
+      "unit": "section9_medium",
+      "question": "104",
+      "answer": "CE",
+      "source_ref": "wechat_quant900_medium_20261203:text:q104",
+      "pdf_page": 40
+    },
+    {
+      "unit": "section9_medium",
+      "question": "105",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q105",
+      "pdf_page": 40
+    },
+    {
+      "unit": "section9_medium",
+      "question": "106",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q106",
+      "pdf_page": 41
+    },
+    {
+      "unit": "section9_medium",
+      "question": "107",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q107",
+      "pdf_page": 41
+    },
+    {
+      "unit": "section9_medium",
+      "question": "108",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q108",
+      "pdf_page": 41
+    },
+    {
+      "unit": "section9_medium",
+      "question": "109",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q109",
+      "pdf_page": 41
+    },
+    {
+      "unit": "section9_medium",
+      "question": "110",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q110",
+      "pdf_page": 41
+    },
+    {
+      "unit": "section9_medium",
+      "question": "111",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q111",
+      "pdf_page": 42
+    },
+    {
+      "unit": "section9_medium",
+      "question": "112",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q112",
+      "pdf_page": 42
+    },
+    {
+      "unit": "section9_medium",
+      "question": "113",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q113",
+      "pdf_page": 42
+    },
+    {
+      "unit": "section9_medium",
+      "question": "114",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q114",
+      "pdf_page": 42
+    },
+    {
+      "unit": "section9_medium",
+      "question": "115",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q115",
+      "pdf_page": 43
+    },
+    {
+      "unit": "section9_medium",
+      "question": "116",
+      "answer": "CD",
+      "source_ref": "wechat_quant900_medium_20261203:text:q116",
+      "pdf_page": 43
+    },
+    {
+      "unit": "section9_medium",
+      "question": "117",
+      "answer": "BC",
+      "source_ref": "wechat_quant900_medium_20261203:image23:q117",
+      "pdf_page": 43
+    },
+    {
+      "unit": "section9_medium",
+      "question": "118",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q118",
+      "pdf_page": 43
+    },
+    {
+      "unit": "section9_medium",
+      "question": "119",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q119",
+      "pdf_page": 43
+    },
+    {
+      "unit": "section9_medium",
+      "question": "120",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q120",
+      "pdf_page": 44
+    },
+    {
+      "unit": "section10_medium",
+      "question": "121",
+      "answer": "BC",
+      "source_ref": "wechat_quant900_medium_20261203:text:q121",
+      "pdf_page": 45
+    },
+    {
+      "unit": "section10_medium",
+      "question": "122",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q122",
+      "pdf_page": 45
+    },
+    {
+      "unit": "section10_medium",
+      "question": "123",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:image24:q123",
+      "pdf_page": 45
+    },
+    {
+      "unit": "section10_medium",
+      "question": "124",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q124",
+      "pdf_page": 45
+    },
+    {
+      "unit": "section10_medium",
+      "question": "125",
+      "answer": "76",
+      "source_ref": "wechat_quant900_medium_20261203:text:q125",
+      "pdf_page": 45
+    },
+    {
+      "unit": "section10_medium",
+      "question": "126",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q126",
+      "pdf_page": 46
+    },
+    {
+      "unit": "section10_medium",
+      "question": "127",
+      "answer": "22",
+      "source_ref": "wechat_quant900_medium_20261203:text:q127",
+      "pdf_page": 46
+    },
+    {
+      "unit": "section10_medium",
+      "question": "128",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q128",
+      "pdf_page": 46
+    },
+    {
+      "unit": "section10_medium",
+      "question": "129",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q129",
+      "pdf_page": 46
+    },
+    {
+      "unit": "section10_medium",
+      "question": "130",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q130",
+      "pdf_page": 46
+    },
+    {
+      "unit": "section10_medium",
+      "question": "131",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q131",
+      "pdf_page": 46
+    },
+    {
+      "unit": "section10_medium",
+      "question": "132",
+      "answer": "B",
+      "source_ref": "wechat_quant900_medium_20261203:text:q132",
+      "pdf_page": 47
+    },
+    {
+      "unit": "section10_medium",
+      "question": "133",
+      "answer": "E",
+      "source_ref": "wechat_quant900_medium_20261203:text:q133",
+      "pdf_page": 47
+    },
+    {
+      "unit": "section10_medium",
+      "question": "134",
+      "answer": "ABD",
+      "source_ref": "wechat_quant900_medium_20261203:text:q134",
+      "pdf_page": 47
+    },
+    {
+      "unit": "section10_medium",
+      "question": "135",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q135",
+      "pdf_page": 48
+    },
+    {
+      "unit": "section10_medium",
+      "question": "136",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q136",
+      "pdf_page": 48
+    },
+    {
+      "unit": "section10_medium",
+      "question": "137",
+      "answer": "9",
+      "source_ref": "wechat_quant900_medium_20261203:text:q137",
+      "pdf_page": 48
+    },
+    {
+      "unit": "section10_medium",
+      "question": "138",
+      "answer": "D",
+      "source_ref": "wechat_quant900_medium_20261203:text:q138",
+      "pdf_page": 48
+    },
+    {
+      "unit": "section10_medium",
+      "question": "139",
+      "answer": "C",
+      "source_ref": "wechat_quant900_medium_20261203:text:q139",
+      "pdf_page": 48
+    },
+    {
+      "unit": "section10_medium",
+      "question": "140",
+      "answer": "A",
+      "source_ref": "wechat_quant900_medium_20261203:text:q140",
+      "pdf_page": 49
+    }
+  ],
+  "pending": [],
+  "notes": [
+    "answer 逐题保留公众号作答形式。第 40、59、99 题在原文给出数值，pdf_choice 为本仓库 PDF 中对应选项。第 67 题原文含百分号。",
+    "Medium 第 102 题可在文件第 40 页找到；本机派生目录未单列。该页第 101 题是阴影面积填数题，两题须按印刷题号区分。",
+    "本文件记录教材答案来源，不记录任何个人作答、用时、成绩或技巧状态。"
+  ]
+}
