@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: "2026-11-24"
+updated_at: "2026-12-03"
 states: [unknown, learned, applied, reliable]
 items:
   - id: v_tc_logic_map
@@ -51,9 +51,21 @@ items:
   - {id: v_rc_author_function, area: verbal, status: unknown, evidence: []}
   - {id: v_rc_inference_minimum, area: verbal, status: unknown, evidence: []}
   - {id: v_pacing_two_pass, area: verbal, status: unknown, evidence: []}
-  - {id: q_translate_constraints, area: quantitative, status: unknown, evidence: []}
-  - {id: q_qc_counterexample, area: quantitative, status: unknown, evidence: []}
-  - {id: q_choose_representation, area: quantitative, status: unknown, evidence: []}
+  - id: q_translate_constraints
+    area: quantitative
+    status: learned
+    evidence:
+      - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: mixed, note: "22题把递推关系写成方程解对；21题将取整定义的不等号写反；28题选出的阴影与原变量范围不符，个人思路未写。负数和坐标逆向求范围待复测。"}
+  - id: q_qc_counterexample
+    area: quantitative
+    status: learned
+    evidence:
+      - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: success, note: "23题主动取满足约束的 n=10、17，得到相等与小于两种关系，正确判 D。整组自报约21分钟，严格计时条件未知。"}
+  - id: q_choose_representation
+    area: quantitative
+    status: learned
+    evidence:
+      - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: mixed, note: "29题以图分组找出二十世纪非绘画的210件并反算350；27题列出相邻两位数对，未覆盖全部三位数，按中间位分类的复测尚未完成。"}
   - {id: q_di_units_base, area: quantitative, status: unknown, evidence: []}
   - {id: q_estimate_verify, area: quantitative, status: unknown, evidence: []}
   - {id: q_error_checklist, area: quantitative, status: unknown, evidence: []}
