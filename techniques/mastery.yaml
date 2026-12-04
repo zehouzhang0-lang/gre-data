@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: "2026-12-03"
+updated_at: "2026-12-04"
 states: [unknown, learned, applied, reliable]
 items:
   - id: v_tc_logic_map
@@ -55,6 +55,7 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: mixed, note: "46题画集合图并列出差相等，本人确认选C。42题把密度值设为1/2，选B。下次须先写目标点左侧的累计面积。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: mixed, note: "22题把递推关系写成方程解对；21题将取整定义的不等号写反；28题选出的阴影与原变量范围不符，个人思路未写。负数和坐标逆向求范围待复测。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: success, note: "看过讲解后，第28题红笔写回两条严格不等式并移项至−1。是同题订正，换条件复测待做。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: mixed, note: "36题把两组领取人数相等写成正确方程，40题右图把矩形顶点次序改成ABDC，37题尝试代圆方程但停在切线方向。"}
@@ -68,12 +69,14 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: mixed, note: "43题列幂的余数、44题枚举赛果、45题画数轴，三题均答对。41题列出对角线关系后留空，共同平均数加减半差的写法待复测。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: mixed, note: "29题以图分组找出二十世纪非绘画的210件并反算350；27题列出相邻两位数对，未覆盖全部三位数，按中间位分类的复测尚未完成。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: mixed, note: "38题用同余条件列举得到82并圈余5，自己标注耗时多。39题均值写75，尚未利用对称性或总和验算。"}
   - id: q_di_units_base
     area: quantitative
     status: unknown
     evidence:
+      - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: failure, note: "49题把增长额写成以1999年为基数，50题把全体中的投票率再乘登记率，两题均留空。下次先写每个百分数的分母，再求登记者中的投票率。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: mixed, note: "31题算对图上面积却以图上数值作答。34题算出40%后又写76%并留空，仍需检验基数及所求。"}
   - id: q_estimate_verify
     area: quantitative
