@@ -55,6 +55,7 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-04", record: quant/submissions/20261204_1444_quant900_section13.md, result: success, note: "57题黑笔修正路线后列对两个比例及全程12a+2a=420。失分发生在合并系数。阅读至列式用时待分段记录。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: mixed, note: "46题画集合图并列出差相等，本人确认选C。42题把密度值设为1/2，选B。下次须先写目标点左侧的累计面积。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: mixed, note: "22题把递推关系写成方程解对；21题将取整定义的不等号写反；28题选出的阴影与原变量范围不符，个人思路未写。负数和坐标逆向求范围待复测。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: success, note: "看过讲解后，第28题红笔写回两条严格不等式并移项至−1。是同题订正，换条件复测待做。"}
@@ -76,6 +77,7 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-04", record: quant/submissions/20261204_1444_quant900_section13.md, result: success, note: "新题51用12+4=16名就读过美校者作分母，12/16=3/4正确。全组自报每题接近3分钟，单题具体用时和计时条件未知。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: success, note: "49、50题讲解后，三个新句子的分母辨认3/3，准确指出2025年销售额、社团成员总数、毕业班学生总数。百分比基数辨认达到learned，用时未知。待用200人投票题检验独立列式与计算。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: failure, note: "49题把增长额写成以1999年为基数，50题把全体中的投票率再乘登记率，两题均留空。下次先写每个百分数的分母，再求登记者中的投票率。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: mixed, note: "31题算对图上面积却以图上数值作答。34题算出40%后又写76%并留空，仍需检验基数及所求。"}
@@ -83,6 +85,7 @@ items:
     area: quantitative
     status: unknown
     evidence:
+      - {date: "2026-12-04", record: quant/submissions/20261204_1444_quant900_section13.md, result: failure, note: "53题黑笔展开根式后留空，红笔写估算。待下次先给两边估量级，再用严格上下界确认大小。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: failure, note: "39题写均值75且留空；四数成对和均为300，草稿未用成对中点150或离差和为零校核。"}
   - {id: q_error_checklist, area: quantitative, status: unknown, evidence: []}
   - {id: q_pacing_two_pass, area: quantitative, status: unknown, evidence: []}
