@@ -55,6 +55,7 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-05", record: quant/submissions/20261205_1613_quant900_set_p199.md, result: failure, note: "新 Section 20 Hard 第18题选 D。此点到前两处各375米、到第三处225米。个人过程未知；下次用两个独立等距条件，代回核对三处。"}
       - {date: "2026-12-05", record: quant/submissions/20261205_1422_full_score_guide_circle.md, result: mixed, note: "宝典3.5第2题选D，草稿把半圆弧长20直接当作半径。第12题选E、算出240/360，但书面条件把与RQ的比较写成与PQ比较。下次在列式前标长度含义及距离端点。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1444_quant900_section13.md, result: success, note: "57题黑笔修正路线后列对两个比例及全程12a+2a=420。失分发生在合并系数。阅读至列式用时待分段记录。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: mixed, note: "46题画集合图并列出差相等，本人确认选C。42题把密度值设为1/2，选B。下次须先写目标点左侧的累计面积。"}
