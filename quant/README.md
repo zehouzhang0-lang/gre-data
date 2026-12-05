@@ -4,13 +4,13 @@
 
 ## 从哪里接续
 
-**12 月 5 日 · 当前进度。** [3.1 直线和角第 1–4 题](submissions/20261205_1606_full_score_guide_lines_angles.md)已核对，3/4，第 1 题 QC 待迁移检验。按小节继续看[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)、[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)、[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)的知识点。
+**12 月 5 日 · 当前进度。** [3.1 直线和角第 1–4 题](submissions/20261205_1606_full_score_guide_lines_angles.md)已核对，3/4，第 1 题 QC 待迁移检验。[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)的两道 Hard 配套题均已答对，详见下文。接着做[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)的《900 题》原 Section 15 Hard 第 93 题（PDF 73），之后是[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)。
 
 **选题偏好。** 主动出题先找同考点、有明确 Hard 标记且尚未作答的题，再用 Medium 补缺，跳过 Easy；教材未分级的例题可作知识点参考。挑题时检查原题号、版本和重复收录，给出难度及 PDF 页码。
 
 **出题语言。** 本人要求“全部上英文原题”。独立作答时展示原书的英文题干、括注、全部选项及配图，保留原顺序。批改和讲解时再给中文翻译。
 
-**Hard 迁移进度。** [新 Section 20 第 18 题](submissions/20261205_1613_quant900_set_p199.md)原答 D，参考 A。本人已看懂中垂线的订正，独立复测待做。当前进入[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)，新 Section 10 第 11 题（十边形的外角，已讲题意）与原 Section 16 第 106 题（六边形的周长，首次展示）待答。
+**Hard 迁移进度。** [新 Section 20 第 18 题](submissions/20261205_1613_quant900_set_p199.md)原答 D，参考 A。本人已看懂中垂线的订正，独立复测待做。[新 Section 10 第 11 题](submissions/20261205_1643_quant900_set_p154.md)在题意与列式辅导后作答 A（32°）；[原 Section 16 第 106 题](submissions/20261205_1643_quant900_section16.md)作答 C（周长为 DE 的 4 倍）。两题用时均未知。
 
 **已练小节。** [3.6 三维图形](sections/quant_full_score_guide_3_6_solid_figures.md)综合训练第 1–5 题已完成，[五题原答与批改](submissions/20261205_1549_full_score_guide_solid_figures.md)为 5/5。用时自报“正常时间”，具体分钟数未知。正文两个算例尚未收到作答。
 
