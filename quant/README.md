@@ -4,7 +4,9 @@
 
 ## 从哪里接续
 
-**12 月 5 日 · 当前进度。** 第三章几何回到前四节，按原书顺序做[3.1 直线和角](sections/quant_full_score_guide_3_1_lines_angles.md)（4 题）、[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)（2 题）、[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)（9 题）、[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)（9 题）。这 24 道综合训练已整理，等候按节提交原答和实际用时。
+**12 月 5 日 · 当前进度。** [3.1 直线和角第 1–4 题](submissions/20261205_1606_full_score_guide_lines_angles.md)已核对，3/4，第 1 题 QC 待迁移检验。按小节继续看[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)、[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)、[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)的知识点。
+
+**选题偏好。** 主动出题先找同考点、有明确 Hard 标记且尚未作答的题，再用 Medium 补缺，跳过 Easy；教材未分级的例题可作知识点参考。挑题时检查原题号、版本和重复收录，给出难度及 PDF 页码。
 
 **已练小节。** [3.6 三维图形](sections/quant_full_score_guide_3_6_solid_figures.md)综合训练第 1–5 题已完成，[五题原答与批改](submissions/20261205_1549_full_score_guide_solid_figures.md)为 5/5。用时自报“正常时间”，具体分钟数未知。正文两个算例尚未收到作答。
 

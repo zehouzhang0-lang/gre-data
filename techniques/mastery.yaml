@@ -65,6 +65,7 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-05", record: quant/submissions/20261205_1606_full_score_guide_lines_angles.md, result: failure, note: "宝典3.1第1题在没有平行条件时选A。保持上交点不动、转动下方直线可使关系改变。未提供草稿，具体判断过程未知。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: success, note: "23题主动取满足约束的 n=10、17，得到相等与小于两种关系，正确判 D。整组自报约21分钟，严格计时条件未知。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: failure, note: "35题在必须成立的多选里拒绝B并接受C。用−50和150即可推翻C；此项检验尚未见于其初答。"}
   - id: q_choose_representation
