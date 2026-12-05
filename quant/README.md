@@ -4,7 +4,7 @@
 
 ## 从哪里接续
 
-**12 月 5 日 · 当前进度。** [3.1 直线和角第 1–4 题](submissions/20261205_1606_full_score_guide_lines_angles.md)已核对，3/4，第 1 题 QC 待迁移检验。[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)的两道 Hard 配套题均已答对，详见下文。接着做[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)的《900 题》原 Section 15 Hard 第 93 题（PDF 73），之后是[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)。
+**12 月 5 日 · 当前进度。** [3.1 直线和角第 1–4 题](submissions/20261205_1606_full_score_guide_lines_angles.md)已核对，3/4，第 1 题 QC 待迁移检验。[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)的两道 Hard 配套题均已答对，详见下文。目前在[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)。《900 题》原 Section 15 Hard 第 93 题（PDF 73）已提示如何选择斜边，本人尚未提交选项。下次用同类题检验能否自行构造一组可行边长。之后是[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)。
 
 **选题偏好。** 主动出题先找同考点、有明确 Hard 标记且尚未作答的题，再用 Medium 补缺，跳过 Easy；教材未分级的例题可作知识点参考。挑题时检查原题号、版本和重复收录，给出难度及 PDF 页码。
 
