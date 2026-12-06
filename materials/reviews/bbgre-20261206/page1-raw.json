@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "kind": "bbgre_wrong_list_snapshot",
+  "captured_at": "2026-12-06T16:43+08:00",
+  "source_url": "https://bibiji.site/nav/personal/wrongs",
+  "page": 1,
+  "page_size": 10,
+  "notebook_question_count": 574,
+  "displayed_time_offset": "+08:00",
+  "coverage_note": "本快照记录第 1 页可见的题型、难度、站点标签、题干文字、错题时间和题源。选项、图表、个人原选、站点答案、错因与笔记均未读取。",
+  "comparison": {
+    "archive": "verbal/reviews/bbgre-se-20261203",
+    "scope": "六选二，难度 2–5",
+    "archived_record_count": 279,
+    "last_wrong_time": "2026-12-03T20:25+08:00",
+    "note": "本页 10 条错题时间均晚于旧归档的最新错题时间。本页题型均在该归档范围之外。"
+  },
+  "items": [
+    {
+      "type": "数学题·多选题",
+      "difficulty": 4,
+      "tags": [
+        "数学知识点: Arithmetic",
+        "数学知识点: 指数与根的算术",
+        "数学知识点: 指数幂的个位循环性"
+      ],
+      "prompt": "The units digit of 7^{n} is r , and the units digit of 9^{n} is t , where n, r, and t are positive integers. Which of the following could be the value of r+ t ? indicate all such values.",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·单选题",
+      "difficulty": 5,
+      "tags": [
+        "数学知识点: Data Analysis",
+        "数学知识点: 集合与容斥",
+        "数学知识点: 三集合问题"
+      ],
+      "prompt": "Professor Lopez is teaching three different courses with an average (arithmetic mean) enrollment of 32 students per course. If 5 students are taking two of these courses, 3 other students are taking all three courses, and all of the others are taking only one of the courses, what is the total number of different students enrolled in the three courses?",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·比较题",
+      "difficulty": 2,
+      "tags": [
+        "数学知识点: Arithmetic",
+        "数学知识点: 整数与数的性质",
+        "数学知识点: 奇偶性运算",
+        "数学知识点: 指数与根的算术",
+        "数学知识点: 通过指数奇偶性判断正负性"
+      ],
+      "prompt": "p is an integer. Quantity A: (-1)^{p(p+1)} Quantity B: 1",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·比较题",
+      "difficulty": 4,
+      "tags": [
+        "数学知识点: Arithmetic",
+        "数学知识点: 分数与比例",
+        "数学知识点: 比例及相关应用题"
+      ],
+      "prompt": "In a company with n employees, 1/4 of the employees had no absences last week, 1/2 had 1 absence, 1/8 had 2 absences, and the rest had more than 2 absences. Quantity A: The total number of employee absences last week Quantity B: n",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·单选题",
+      "difficulty": 4,
+      "tags": [
+        "数学知识点: Arithmetic",
+        "数学知识点: 百分比",
+        "数学知识点: 增/降幅百分比的计算",
+        "数学知识点: 百分比增减关系的描述"
+      ],
+      "prompt": "Jason invested different amounts of money in two stocks at the beginning of a six-month period. During the period, the value of one stock increased by 25 percent, while the value of the other stock decreased by 20 percent. If the value of each stock was $12,000 at the end of the period, how did the total value of the stocks change during the period?",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·单选题",
+      "difficulty": 5,
+      "tags": [
+        "数学知识点: Data Analysis",
+        "数学知识点: 数据的集中趋势与离散程度",
+        "数学知识点: 图表阅读",
+        "数学知识点: 平均数",
+        "数学知识点: 中位数",
+        "数学知识点: 众数",
+        "数学知识点: 条形图"
+      ],
+      "prompt": "A certain experiment consists of making 11 observations of the variable x. The experiment was performed twice, resulting in the two frequency distributions shown. For these observations of x, which of the statistics mean, median, and mode, if any, had the same value both times the experiment was performed?",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·填空题",
+      "difficulty": 4,
+      "tags": [
+        "数学知识点: Geometry",
+        "数学知识点: 立体几何",
+        "数学知识点: 圆柱体",
+        "数学知识点: 长方体与正方体"
+      ],
+      "prompt": "A right circular cylinder with a volume of 16π is inscribed in a cube. What is the volume of the cube?",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "数学题·多选题",
+      "difficulty": 4,
+      "tags": [
+        "数学知识点: Data Analysis",
+        "数学知识点: 集合与容斥",
+        "数学知识点: 双集合交并补集的最大与最小"
+      ],
+      "prompt": "The probability that both events A and B will occur is \\frac{1}{2} . Which of the following values could be the probability that event A will occur? Indicate all such values.",
+      "time": "2026-12-06 16:13",
+      "source": "模考 9"
+    },
+    {
+      "type": "填空题·单空题",
+      "difficulty": 2,
+      "tags": [
+        "取同: and",
+        "取反: but",
+        "线索词: dross"
+      ],
+      "prompt": "The research institute publishes new material on its Web site well in advance of its appearance in print; inevitably, there is a lot of dross, but fortunately, much of the material is both ____ and free.",
+      "time": "2026-12-06 15:15",
+      "source": "模考 8"
+    },
+    {
+      "type": "填空题·双空题",
+      "difficulty": 5,
+      "tags": [
+        "取反: rather than"
+      ],
+      "prompt": "So perhaps the lesson is that rather than wanting their monarchy to (i)____ its modernized Scandinavian counterparts, the British public cherishes it most when it is most (ii)____.",
+      "time": "2026-12-06 15:15",
+      "source": "模考 8"
+    }
+  ]
+}
