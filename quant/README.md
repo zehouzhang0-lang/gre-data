@@ -4,6 +4,8 @@
 
 ## 从哪里接续
 
+**Claude 会话记忆：** [claude_memory.md](claude_memory.md)（断点、偏好、待复测题、错因统计；每次练习后更新）。**12 月 7 日最新：** 整数专题第四轮 [7/12](submissions/20261207_1540_integer_set_round4.md)，第五轮 [8/12](submissions/20261207_2022_integer_set_round5.md)（题目见 [handoffs/20261207_1530_quant.md](../handoffs/20261207_1530_quant.md)）。
+
 **12 月 5 日 · 当前进度。** [3.1 直线和角第 1–4 题](submissions/20261205_1606_full_score_guide_lines_angles.md)已核对，3/4，第 1 题 QC 待迁移检验。[3.2 多边形](sections/quant_full_score_guide_3_2_polygons.md)的两道 Hard 配套题均已答对，详见下文。目前在[3.3 三角形](sections/quant_full_score_guide_3_3_triangles.md)。《900 题》原 Section 15 Hard 第 93 题（PDF 73）已提示如何选择斜边，本人尚未提交选项。下次用同类题检验能否自行构造一组可行边长。之后是[3.4 四边形](sections/quant_full_score_guide_3_4_quadrilaterals.md)。
 
 **选题偏好。** 主动出题先找同考点、有明确 Hard 标记且尚未作答的题，再用 Medium 补缺，跳过 Easy；教材未分级的例题可作知识点参考。挑题时检查原题号、版本和重复收录，给出难度及 PDF 页码。

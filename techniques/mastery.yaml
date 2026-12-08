@@ -55,6 +55,8 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: failure, note: "第五轮5题设5位abcde得120，忽略less than 10,000最多4位，且漏{5,6,7}；参考54。10题把8×7当组合数选B，委员会无序应为C(8,3)=C(8,5)=56。"}
+      - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: success, note: "第五轮4题按密码长度4/5/6分类得1800，6题按不配衬衫分类得22，7题由q≥5推出r²<90。两类结构分开计算已用对。用时未报。"}
       - {date: "2026-12-05", record: quant/submissions/20261205_1613_quant900_set_p199.md, result: failure, note: "新 Section 20 Hard 第18题选 D。本人随后说明用两条中垂线，并分别取纵、横坐标平均。作线策略正确；把斜边中点的横坐标直接用作两中垂线交点的横坐标。下次先写中点，再确定垂直方向，最后代回等距条件。"}
       - {date: "2026-12-05", record: quant/submissions/20261205_1422_full_score_guide_circle.md, result: mixed, note: "宝典3.5第2题选D，草稿把半圆弧长20直接当作半径。第12题选E、算出240/360，但书面条件把与RQ的比较写成与PQ比较。下次在列式前标长度含义及距离端点。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1444_quant900_section13.md, result: success, note: "57题黑笔修正路线后列对两个比例及全程12a+2a=420。失分发生在合并系数。阅读至列式用时待分段记录。"}
@@ -66,6 +68,9 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-07", record: quant/submissions/20261207_2110_data_analysis_round6.md, result: failure, note: "第六轮2题只算x在中间一种情形得15，漏x≥17得27；4题默认平方变大选B，未试0<a,b,c<1；7题已算出Tmin=44、Tmax=74却判不合，答成另一情形的极差35；10题推出boys均值=74.4−1.2x/y但未判D。下次分情形题先列全情形表再逐一代回。"}
+      - {date: "2026-12-07", record: quant/submissions/20261207_2110_data_analysis_round6.md, result: success, note: "第六轮5题由median=Q3推出50至75百分位相等选C；6题设中位数x、列(3600+x)/25为整数且100<x<200，选BF；8题A项两端代回得19。"}
+      - {date: "2026-12-07", record: quant/submissions/20261207_2102_full_score_guide_4_2_batch1.md, result: failure, note: "宝典4.2第8题区间数据求最老20人极差，只算最大64−45=19选A，未检验最小55−54=1，应选D。第4题最小极差选C?，应取160−144=16。下次区间数据极差写出最大与最小两式。"}
       - {date: "2026-12-05", record: quant/submissions/20261205_1606_full_score_guide_lines_angles.md, result: failure, note: "宝典3.1第1题在没有平行条件时选A。保持上交点不动、转动下方直线可使关系改变。未提供草稿，具体判断过程未知。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2127_quant900_section12.md, result: success, note: "23题主动取满足约束的 n=10、17，得到相等与小于两种关系，正确判 D。整组自报约21分钟，严格计时条件未知。"}
       - {date: "2026-12-03", record: quant/submissions/20261203_2250_quant900_section12.md, result: failure, note: "35题在必须成立的多选里拒绝B并接受C。用−50和150即可推翻C；此项检验尚未见于其初答。"}
@@ -73,6 +78,9 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-07", record: quant/submissions/20261207_2102_full_score_guide_4_2_batch1.md, result: mixed, note: "宝典4.2第5题由两条z分数式相减求σ=1.2、μ=13.9，正确；第6题未答，草稿写z公式，未用SD(ax+b)=|a|SD(x)。待线性变换统计量复测。"}
+      - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: failure, note: "第五轮2题代入n=5、30得35、60即停，漏n=55（余10）；8题找到33即停，漏20+12+7=39。下次反解同余写通式并列全一个周期；极值从最大和向下逐个排除。"}
+      - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: success, note: "第五轮1题用7的倍数取余得r=3，3题看出5!起为20的倍数得13，9题数3的因子得6。mod 几已写清。"}
       - {date: "2026-12-05", record: quant/submissions/20261203_2250_quant900_section12.md, result: failure, note: "复做原 Section 12 Hard 37 时仍未选答案，本人指出直线斜率已忘较多。本次转入辅导，用时未知。待用圆心 (1,2)、切点 (4,3) 独立检验从半径方向写出切线方程。"}
       - {date: "2026-12-05", record: quant/submissions/20261205_1422_full_score_guide_circle.md, result: success, note: "宝典3.5第3题以240°识别优弧，第10题用3、4、5的关系确定半径，两题纸面选项与原书一致。整组12题用时16分钟。"}
       - {date: "2026-12-04", record: quant/submissions/20261204_1305_quant900_section13.md, result: mixed, note: "43题列幂的余数、44题枚举赛果、45题画数轴，三题均答对。41题列出对角线关系后留空，共同平均数加减半差的写法待复测。"}
