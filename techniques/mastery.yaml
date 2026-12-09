@@ -68,6 +68,7 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-08", record: quant/submissions/20261208_data_analysis_r2.md, result: mixed, note: "数据分析第二轮5道QC全对（4、7、8、10有推导；5、6本人称凭感觉，无反例）。3题已写5/3≤(4+x₂)/3≤7/3仍漏中间值2；1题把中位数为整数读成等于x。全轮10/12。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2110_data_analysis_round6.md, result: failure, note: "第六轮2题只算x在中间一种情形得15，漏x≥17得27；4题默认平方变大选B，未试0<a,b,c<1；7题已算出Tmin=44、Tmax=74却判不合，答成另一情形的极差35；10题推出boys均值=74.4−1.2x/y但未判D。下次分情形题先列全情形表再逐一代回。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2110_data_analysis_round6.md, result: success, note: "第六轮5题由median=Q3推出50至75百分位相等选C；6题设中位数x、列(3600+x)/25为整数且100<x<200，选BF；8题A项两端代回得19。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2102_full_score_guide_4_2_batch1.md, result: failure, note: "宝典4.2第8题区间数据求最老20人极差，只算最大64−45=19选A，未检验最小55−54=1，应选D。第4题最小极差选C?，应取160−144=16。下次区间数据极差写出最大与最小两式。"}
@@ -78,6 +79,9 @@ items:
     area: quantitative
     status: learned
     evidence:
+      - {date: "2026-12-08", record: quant/submissions/20261208_data_analysis_r3.md, result: mixed, note: "数据分析第三轮计数7/12：C(11,3)、C(4,2)C(6,1)、分三类相加206、捆绑72均对。错在：4题漏每类可不投的+1；5、10题相同元素（两张$10卡、相同衬衫）当作不同；8题容斥按周期计数混乱。本人自报排列/组合概念遗忘。"}
+      - {date: "2026-12-09", record: quant/submissions/20261209_data_analysis_r4.md, result: mixed, note: "数据分析第四轮第1–9题：1子集选或不选、3逐次相乘1/35、5、6补集5/6、7补集0.3^n<0.01得4 均对。2位数上限读成22位（与整数五#5同类）；4算出4/165却圈C；8、9缺“恰好k次=C(n,k)p^k(1−p)^(n−k)”。10–12未做。"}
+      - {date: "2026-12-10", record: quant/submissions/20261209_data_analysis_r4.md, result: mixed, note: "第四轮补交10–12：10 计数求概率对，12 并集范围[1/2,5/6]对；11把“but not both”恰好一个读成至少一个。全轮7/12。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2102_full_score_guide_4_2_batch1.md, result: mixed, note: "宝典4.2第5题由两条z分数式相减求σ=1.2、μ=13.9，正确；第6题未答，草稿写z公式，未用SD(ax+b)=|a|SD(x)。待线性变换统计量复测。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: failure, note: "第五轮2题代入n=5、30得35、60即停，漏n=55（余10）；8题找到33即停，漏20+12+7=39。下次反解同余写通式并列全一个周期；极值从最大和向下逐个排除。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: success, note: "第五轮1题用7的倍数取余得r=3，3题看出5!起为20的倍数得13，9题数3的因子得6。mod 几已写清。"}

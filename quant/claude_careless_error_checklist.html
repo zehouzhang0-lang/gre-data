@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quant 失误清单</title>
+<meta name="claude:search" content="一份 GRE 数学的个人失误清单：把看似粗心的错误按八类归纳，每类列出触发信号、出过的错题和考场动作。页面顶部是一张像批改卡片的五步自检表，下方是各类错误的表格和次数条形图。也可称为错题本、易错点清单、考前检查表。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;800&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 冷静、像老师批改过的卷子，直接可用
+   IDEA: 一张贴在桌上的考场自检卡 + 红笔批注过的错题本
+   PICTURE: 顶部大号五步自检卡，红色序号像红笔圈注
+   COLOUR and TYPE: 白纸、深墨、批改红；Noto Serif SC 标题 + Noto Sans SC 正文
+   LAYOUT: 标题 → 自检卡 → 次数条形 → 八类错误，手机单列 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#16181c,#e9eaec);--mut:light-dark(#5d6168,#a3a8b0);--line:light-dark(#e3e4e7,#2a2e33);--red:light-dark(#c8242c,#ff6b6b);--card:light-dark(#fbf4f4,#1c1718);--tint:light-dark(#f4f5f7,#1a1d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1000px;margin:0 auto}
+h1{font:700 clamp(30px,6vw,46px)/1.1 "Noto Serif SC",serif;margin:0 0 10px;text-wrap:balance}
+h2{font:700 22px/1.3 "Noto Serif SC",serif;margin:0 0 6px}
+.lede{color:var(--mut);margin:0;max-width:40em}
+.card{background:var(--card);border:2px solid var(--red);border-radius:14px;padding:clamp(18px,3vw,30px);margin-top:22px}
+.card h2{color:var(--red)}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start}
+.n{width:46px;height:46px;border:2.5px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);font-weight:800;font-size:22px;transform:rotate(-6deg)}
+.steps b{font-size:19px;display:block}
+.steps span{color:var(--mut)}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;margin-top:18px}
+.nav a{flex:none;padding:8px 14px;border:1px solid var(--line);border-radius:99px;color:var(--ink);text-decoration:none;font-size:14px;min-height:40px;display:flex;align-items:center}
+.nav a:focus-visible,.nav a:hover{border-color:var(--red);color:var(--red)}
+@media(min-width:900px){.nav{position:sticky;top:0;background:var(--bg);z-index:2}}
+.bars{display:grid;gap:8px;margin-top:14px}
+.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:14px}
+.track{background:var(--tint);height:14px;border-radius:7px;overflow:hidden}
+.fill{height:100%;background:var(--red);border-radius:7px}
+.bar .v{text-align:right;font-weight:600}
+section.cat{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}
+.sig{background:var(--tint);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:15px}
+.sig em{font-style:normal;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13px}
+td:first-child{white-space:nowrap;font-weight:600}
+.act{border-left:4px solid var(--red);padding:8px 14px;margin-top:12px}
+.act b{color:var(--red)}
+.hot{color:var(--red);font-weight:700}
+footer{color:var(--mut);font-size:13px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-weight:400;font-size:13px}.bar{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 2em}}
+@media(prefers-reduced-motion:no-preference){.fill{animation:grow .8s ease-out both}@keyframes grow{from{width:0}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="band">
+  <h1>没有“粗心”，只有还没整理的错误模式</h1>
+  <p class="lede">GRE Quant 失误清单 · 2026-12-03 至 12-10 的全部练习与 BBGRE 模考 9、12。每类给出触发信号、出过的错题和考场动作。</p>
+
+  <div class="card">
+    <h2>每题 10 秒自检</h2>
+    <ol class="steps">
+      <li><div class="n">1</div><div><b>问的是什么？</b><span>回到问句，圈出 less than、at least、but not both、integer、基数。</span></div></li>
+      <li><div class="n">2</div><div><b>条件都用了吗？</b><span>逐条划掉题干条件；没用到的那条往往就是关键。</span></div></li>
+      <li><div class="n">3</div><div><b>还有别的情形吗？</b><span>0、负数、0 到 1 的分数、相等、奇偶、两个端点。</span></div></li>
+      <li><div class="n">4</div><div><b>答案对上选项了吗？</b><span>数值与选项逐字比对；多选题每项打 ✓ 或 ✗。</span></div></li>
+      <li><div class="n">5</div><div><b>每 5 题看一眼有没有空题</b><span>交卷前在 Review 页检查 Not answered。</span></div></li>
+    </ol>
+  </div>
+
+  <nav class="nav" id="nav"></nav>
+
+  <section style="margin-top:28px">
+    <h2>八类错误出现次数</h2>
+    <p class="lede">截至 2026-12-10，共 35 处。</p>
+    <div class="bars" id="bars"></div>
+  </section>
+
+  <div id="cats"></div>
+
+  <footer class="band" style="padding-inline:0">记录者：Claude（与 Codex 协作）。新的同类错误会追加到对应类别。</footer>
+</div>
+<script>
+{
+const C=[
+{id:"words",t:"一、限定词被跳过",s:"less than / at most / at least、but not both、only、integer、percent of what、before / after",h:["错题","题目原意","我读成了"],r:[
+["整数五 #5","less than 10,000：最多 4 位","5 位"],
+["数据分析四 #2","小于 10²¹：最多 21 位","22 位"],
+["数据分析二 #1","中位数是整数","中位数等于 x"],
+["数据分析四 #11","either … or …, but not both：恰好一个","至少一个"],
+["数据分析一 #12","增长 12%","1.2"],
+["数据分析一 #7","问 T 的极差","答成 R 的极差"],
+["模考 12 S2 #13","运费按折扣前 300 计，税按折扣后 200 计","列成 110%·x = 300"],
+["S13 #49、#50","百分比的基数","分母没定下来，留空"],
+["S12 #31","比例尺换算成实际面积","停在图上面积"]],
+a:"圈出问句里的量词和比较词。选答案前核对：算的是谁、什么量、什么条件。百分比题先写“基数 = ___”。"},
+{id:"unused",t:"二、给了的条件没用上",s:"题干给了范围、比例、正负、整数，推导里却没出现",h:["错题","没用上的条件",""],r:[
+["模考 12 S2 #2","已写出 y − x = 3x/4，没代入 x > 4，所以没得出 y − x > 3",""],
+["宝典 3.1 #1","题目没说平行，却按图看起来平行来做",""],
+["数据分析一 #10","推出均值 = 74.4 − 1.2·x/y，没意识到 x/y 未知",""]],
+a:"做完逐条划掉条件，看有没有一条没用到。图中没有标注的平行、垂直、相等，一律不能当真。"},
+{id:"cases",t:"三、只验了一种情形",s:"未知数的位置、正负、奇偶、大小不定",h:["错题","漏掉的情形",""],r:[
+["数据分析一 #2","只算了 x 在中间，漏了 x ≥ 17",""],
+["数据分析一 #4","0 到 1 的数，平方后反而变小",""],
+["模考 12 S2 #7","x 奇、x 偶两种情况：相邻 f 值一奇一偶",""],
+["整数五 #2","余数反解只找到 5、30，漏了 55",""],
+["S12 #35","多选只验了部分构造",""]],
+a:"QC 至少代入 0、负数、0 到 1 的分数、使两边相等的值。奇偶题写“x 奇 / x 偶”两行。余数反解在原模数内列全。"},
+{id:"ends",t:"四、范围只算一端",s:"问最大、最小、可能值，或数据以区间给出",h:["错题","只算了哪一端",""],r:[
+["宝典 4.2 #8","区间极差只算了最大 19，没算最小 1",""],
+["宝典 4.2 #4","最小极差应为最高者的下界 − 最矮者的上界",""],
+["数据分析二 #3","只取两个端点，漏了中间值 2",""],
+["整数五 #8","求最大值没从最大的候选往下验，停在 33",""]],
+a:"写出“最大 = ___，最小 = ___”两行，中间整数逐个列。求最大从最大候选往下排除。"},
+{id:"cycle",t:"五、规律取错位置",s:"个位、余数、周期",h:["错题","取错之处",""],r:[
+["模考 9、模考 12 S2 #11","2²⁰²⁰ 个位：2020 ÷ 4 余 0，应取第 4 位 6，取成了 8（同一考点错两次）",""],
+["整数四 #12","mod 13 套用了 mod 10 的个位循环",""],
+["整数四 #10","余数 −1 没调整为 2（mod 3）",""]],
+a:"先写“周期 = ___，指数 ÷ 周期余 ___”。余 0 取最后一位。负余数加除数。"},
+{id:"answer",t:"六、算对了，答案没落到选项上",s:"最后一步：填写与选择",h:["错题","怎么丢的",""],r:[
+["模考 12 S1 #2、#8","草稿算对（D、A），答题卡没填",""],
+["数据分析四 #4","算出 4/165，却圈了 C（应为 A）",""],
+["数据分析三 #6","草稿得 894，与所选选项对不上，没回查",""],
+["宝典 4.2 #9C","极差 2 − 0 写成 1",""],
+["S13 #57","3a 算成 84，应为 90",""]],
+a:"数值与选项逐字比对再点。每 5 题看一眼有没有空题。交卷前检查 Not answered。"},
+{id:"multi",t:"七、多选题没有逐项验证",s:"Indicate all such ...",h:["错题","问题",""],r:[
+["数据分析四 #9","只判断了 A，B、C 没看",""],
+["模考 12 S2 #15","简单多选题留空（60 > 3I ⇒ E < 40）",""],
+["S12 #21","负数取整，几个选项判断错",""]],
+a:"每个选项旁写 ✓ 或 ✗，不留空白。时间不够先选已确认的选项。"},
+{id:"struct",t:"八、多种结构直接相乘",s:"计数题出现两种以上结构",h:["错题","问题",""],r:[
+["整数四 #6","两种车牌结构数量不同，直接 × 2",""]],
+a:"每种结构单独写乘法式，再相加。"}];
+const N=[9,3,5,4,4,6,3,1],M=Math.max(...N);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('nav').innerHTML=C.map(c=>`<a href="#${c.id}">${esc(c.t.slice(2))}</a>`).join('');
+document.getElementById('bars').innerHTML=C.map((c,i)=>`<div class="bar"><span>${esc(c.t.slice(2))}</span><div class="track"><div class="fill" style="width:${N[i]/M*100}%"></div></div><span class="v">${N[i]}</span></div>`).join('');
+document.getElementById('cats').innerHTML=C.map(c=>{const two=c.h[2]==='';return `<section class="cat" id="${c.id}"><h2>${esc(c.t)}</h2><div class="sig"><em>触发信号：</em>${esc(c.s)}</div><table class="stack"><thead><tr>${c.h.filter(x=>x).map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${c.r.map(r=>`<tr>${(two?r.slice(0,2):r).map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table><div class="act"><b>考场动作：</b>${esc(c.a)}</div></section>`}).join('');
+}
+</script>
+</body>
+</html>
