@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verbal 模考台</title>
+<meta name="claude:search" content="A computer-based test style practice screen for GRE Verbal: one question at a time with a toolbar for Mark, Review, Back and Next, a countdown clock, a split passage view for reading, and a review grid of answered and marked questions. Answers are saved so a tutor can grade them. Also called an exam simulator or test interface.">
+<style>
+/* VOICE: calm, clinical, the hush of a testing room
+   IDEA: the test-delivery screen itself — toolbar, question pane, review grid
+   PICTURE: the live question, full width, nothing decorative
+   COLOUR and TYPE: slate-indigo toolbar, white paper, Arial-like sans; one amber accent for "marked"
+   LAYOUT: fixed toolbar, centred question column; reading splits passage | question, stacks under 760px */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#16181d);--ink:light-dark(#1d1f24,#e7e8ec);--mute:light-dark(#5d6270,#9aa0ad);
+ --bar:light-dark(#3b3f6b,#23263f);--bar2:light-dark(#2c2f55,#1a1c30);--barink:#fff;
+ --line:light-dark(#c9ccd6,#3a3e4a);--pane:light-dark(#f4f5f8,#1e2128);--sel:light-dark(#dfe5ff,#2c3566);
+ --mark:#f2b134;--ok:light-dark(#1f7a4d,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Arial,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;background:var(--bar);color:var(--barink)}
+.row1{display:flex;align-items:center;gap:10px;padding:8px max(2vw,12px);flex-wrap:wrap}
+.ttl{font-weight:700;font-size:15px;margin-right:auto}
+.tb{background:var(--bar2);color:#fff;border:1px solid #ffffff40;border-radius:6px;min-height:40px;padding:0 14px;font-size:15px}
+.tb:hover{background:#ffffff22}.tb:focus-visible,.opt:focus-visible,.cell:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.tb.on{background:var(--mark);color:#1d1f24;border-color:var(--mark)}
+.tb[disabled]{opacity:.4;cursor:default}
+.row2{display:flex;gap:16px;align-items:center;padding:6px max(2vw,12px);background:var(--bar2);font-size:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;white-space:nowrap}
+.hidebtn{background:none;border:1px solid #ffffff60;color:#fff;border-radius:4px;padding:1px 8px;font-size:13px}
+main{padding:24px max(4vw,16px) 64px;max-width:1240px;margin:0 auto}
+.dir{border:1px solid var(--line);background:var(--pane);padding:10px 14px;font-size:15px;color:var(--mute);margin-bottom:22px;border-radius:4px}
+.q{max-width:760px;margin:0 auto}
+.stem{margin:0 0 22px}.blank{display:inline-block;min-width:7.5em;border-bottom:2px solid var(--ink);margin:0 4px;transform:translateY(-3px)}
+.opts{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 14px;min-height:46px}
+.opt:hover{background:var(--pane)}.opt.on{background:var(--sel);border-color:var(--bar)}
+.box{flex:none;width:20px;height:20px;border:2px solid var(--mute);margin-top:3px;display:grid;place-items:center;font-size:13px;font-weight:700}
+.one .box{border-radius:50%}.two .box{border-radius:3px}
+.opt.on .box{background:var(--bar);border-color:var(--bar);color:#fff}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:6px;min-height:60vh}
+.split>div{padding:20px 22px;overflow:auto;max-height:calc(100vh - 170px)}
+.split>div:first-child{border-right:1px solid var(--line);background:var(--pane)}
+.hint{font-size:14px;color:var(--mute);margin-top:14px}
+.grid{width:100%;border-collapse:collapse;font-size:15px;margin-top:10px}
+.grid th,.grid td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left}
+.grid tr.cur{background:var(--sel)}
+.cell{background:none;border:0;color:inherit;text-decoration:underline;padding:6px 0;min-height:36px}
+.tag{font-size:13px;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.t-no{background:var(--pane);color:var(--mute)}.t-yes{color:var(--ok)}.t-mk{background:var(--mark);color:#1d1f24}
+.card{max-width:640px;margin:8vh auto;border:1px solid var(--line);border-radius:8px;padding:28px}
+.card h1{font-size:32px;line-height:1.1;margin:0 0 8px}
+.sets{display:grid;gap:10px;margin:18px 0}
+.setbtn{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:12px 16px;min-height:52px}
+.setbtn:hover{background:var(--pane)}
+.big{background:var(--bar);color:#fff;border:0;border-radius:6px;padding:12px 22px;font-size:16px;min-height:46px}
+.ghost{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:10px 18px;min-height:44px}
+.muted{color:var(--mute);font-size:14px}
+.modal{position:fixed;inset:0;background:#0007;display:grid;place-items:center;z-index:9;padding:16px}
+.modal>div{background:var(--bg);color:var(--ink);border-radius:8px;padding:24px;max-width:440px;width:100%}
+.save{font-size:13px;opacity:.85;white-space:nowrap}
+.w.mk{background:light-dark(#fbe3ad,#5a4614);border-radius:3px;box-shadow:0 2px 0 var(--mark)}
+body.wm .w{cursor:pointer;border-radius:3px}body.wm .w:hover{background:light-dark(#fff1cf,#4a3c18);outline:1px dashed var(--mark)}
+.wmtip{background:var(--mark);color:#1d1f24;font-size:14px;padding:6px max(2vw,12px)}
+.wl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.wl li{border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.wl .hd{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.wl b{font-size:18px}
+.wl .zh{color:var(--ink)}.wl .cx{font-size:14px;color:var(--mute);margin-top:4px}
+.del{margin-left:auto;background:none;border:1px solid var(--line);color:var(--mute);border-radius:4px;padding:2px 10px;font-size:13px;min-height:30px}
+.row-btns{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.split>div{max-height:none}.split>div:first-child{border-right:0;border-bottom:1px solid var(--line)}.ttl{width:100%}.row1{gap:6px}.tb{padding:0 10px;font-size:14px}}
+@media(prefers-reduced-motion:no-preference){.opt{transition:background .12s}}
+</style>
+</head>
+<body>
+<div id="app"><div class="card"><h1>Verbal 模考台</h1><p class="muted" id="boot">正在连接题库……</p></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L='ABCDEFGHI';
+let db=null,sets=[],set=null,S=null,idx=0,view='q',hideClock=false,tick=null,enter=Date.now(),saving=false,pend=false,saveMsg='';
+const DIR={tc1:'For each blank select one entry from the corresponding column of choices. Fill all blanks in the way that best completes the text.',
+ se:'Select the two answer choices that, when used to complete the sentence, fit the meaning of the sentence as a whole and produce completed sentences that are alike in meaning.',
+ rc:'Questions are based on the passage. Select the best answer.'};
+let wordMode=false,W={};
+const WRE=/([A-Za-z](?:[A-Za-z'’-]*[A-Za-z])?)/;
+const wid=w=>String(w||'').toLowerCase().replace(/[’']s$/,'').replace(/[^a-z-]/g,'');
+const wt=t=>String(t??'').split(WRE).map((p,i)=>i%2?`<span class="w${W[wid(p)]?' mk':''}" data-w="${esc(p)}">${esc(p)}</span>`:esc(p)).join('');
+const stem=t=>String(t??'').split(/_{3,}/).map(wt).join('<span class="blank"></span>');
+function refreshMarks(){document.querySelectorAll('.w').forEach(s=>s.classList.toggle('mk',!!W[wid(s.dataset.w)]))}
+function ctxOf(it,raw){
+ const re=new RegExp('\\b'+raw.replace(/[^A-Za-z'’-]/g,'')+'\\b','i');
+ const parts=[...(it.passage?it.passage.split(/(?<=[.!?】])\s+/):[]),it.prompt,...it.options];
+ const hit=parts.find(p=>re.test(p))||it.prompt;
+ const s=String(hit).replace(/【|】/g,'');if(s.length<=320)return s;
+ const m=s.search(re),a=Math.max(0,m-150),b=Math.min(s.length,Math.max(m,0)+170);
+ return (a>0?'…':'')+s.slice(a,b)+(b<s.length?'…':'');
+}
+async function toggleWord(raw,it){
+ const id=wid(raw);if(!id||!db)return;
+ if(W[id]){const old=W[id];delete W[id];refreshMarks();try{await db.doc('words/'+id).delete()}catch(e){W[id]=old;refreshMarks();saveMsg='生词删除失败';const e2=$('#sv');if(e2)e2.textContent=saveMsg}}
+ else{const d={id,word:raw.toLowerCase(),addedAt:new Date().toISOString(),setId:set?set.id:'',label:it?String(it.label||''):'',ctx:it?ctxOf(it,raw):''};
+  W[id]=d;refreshMarks();try{await db.doc('words/'+id).set(d)}catch(e){delete W[id];refreshMarks();saveMsg='生词保存失败';const e2=$('#sv');if(e2)e2.textContent=saveMsg}}
+}
+const fmt=s=>{s=Math.max(0,s|0);return String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+function lsGet(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+
+function home(msg){
+ clearInterval(tick);view='home';
+ const list=sets.map((s,i)=>`<button class="setbtn" data-i="${i}"><span><b>${esc(s.title)}</b><br><span class="muted">${esc(s.items.length)} 题 · ${esc(s.minutes)} 分钟</span></span><span>开始 →</span></button>`).join('');
+ document.body.classList.remove('wm');wordMode=false;
+ const nW=Object.keys(W).length;
+ $('#app').innerHTML=`<div class="card"><h1>Verbal 模考台</h1>
+ <p class="muted">一次一题，可标记、可回看。每选一个答案都会自动保存；做到一半可以点「保存退出」，下次接着做。做题时点「标生词」再点单词，就能把不认识的词收进生词本。</p>
+ ${msg?`<p>${esc(msg)}</p>`:''}
+ <div id="paused" class="sets"></div>
+ <div class="row-btns"><button class="ghost" id="bWords">生词本（${nW} 个）</button></div>
+ <div class="sets">${list||'<p class="muted">还没有题组。请让 Claude 写入今天的题。</p>'}</div></div>`;
+ document.querySelectorAll('.setbtn[data-i]').forEach(b=>b.onclick=()=>start(sets[+b.dataset.i]));
+ $('#bWords').onclick=wordsView;
+ loadPaused();
+}
+async function loadPaused(){
+ const m=new Map(),cur=lsGet('cur');
+ if(db){try{const snap=await db.collection('sessions').where('paused','==',true).get();
+  snap.docs.forEach(d=>{const x=d.data();if(x&&!x.done&&x.sid)m.set(x.sid,{...x})})}catch(e){}}
+ if(cur&&!cur.done&&cur.sid){const o=m.get(cur.sid);if(!o||(cur.left??1e9)<=(o.left??1e9))m.set(cur.sid,cur)}
+ if(view!=='home')return;const box=$('#paused');if(!box)return;
+ const rows=[...m.values()].filter(c=>sets.some(s=>s.id===c.setId));
+ box.innerHTML=rows.map((c,i)=>{const s=sets.find(x=>x.id===c.setId);const n=Object.values(c.answers||{}).filter(a=>a&&a.length).length;
+  return `<button class="setbtn" data-r="${i}" style="border-color:var(--mark)"><span><b>继续：${esc(s.title)}</b><br><span class="muted">已答 ${n} / ${s.items.length} 题 · 停在第 ${(c.idx||0)+1} 题 · 剩 ${fmt(c.left)}</span></span><span>继续 →</span></button>`}).join('');
+ box.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>resume(rows[+b.dataset.r]));
+}
+function resume(c){
+ set=sets.find(s=>s.id===c.setId);if(!set)return;
+ S={setId:c.setId,sid:c.sid,answers:c.answers||{},marked:c.marked||[],spent:c.spent||{},left:c.left,startedAt:c.startedAt,done:false,idx:c.idx||0,paused:false};
+ idx=Math.min(S.idx,set.items.length-1);lsSet('cur',S);save();run();
+}
+async function quit(){
+ account();clearInterval(tick);S.paused=true;S.idx=idx;lsSet('cur',S);
+ await save();
+ home(saveMsg==='已保存'?'进度已保存。下次在上面点「继续」接着做，计时从剩余时间接着走。':'云端没存上，进度只存在这台设备的浏览器里；用这台设备回来可以继续。');
+}
+function wordsView(){
+ view='words';
+ const ws=Object.values(W).sort((a,b)=>String(b.addedAt).localeCompare(String(a.addedAt)));
+ $('#app').innerHTML=`<div class="card" style="max-width:820px"><h1>生词本</h1>
+ <p class="muted">共 ${ws.length} 个。中文释义由 Claude 补上；还没补的显示「待补」。</p>
+ <div class="row-btns"><button class="ghost" id="bHome">回到题组</button></div>
+ <ul class="wl">${ws.map(x=>`<li><div class="hd"><b>${esc(x.word)}</b><span class="zh">${x.zh?esc(x.zh):'<span class="muted">待补</span>'}</span><button class="del" data-id="${esc(x.id)}">移除</button></div>${x.ctx?`<div class="cx">${esc(x.label?x.label+'　':'')}${esc(x.ctx)}</div>`:''}</li>`).join('')||'<li class="muted">还没有生词。</li>'}</ul></div>`;
+ $('#bHome').onclick=()=>home();
+ document.querySelectorAll('.del').forEach(b=>b.onclick=async()=>{const id=b.dataset.id;const old=W[id];delete W[id];wordsView();try{await db.doc('words/'+id).delete()}catch(e){W[id]=old;wordsView()}});
+}
+function start(s){
+ set=s;idx=0;
+ S={setId:s.id,sid:s.id+'_'+Date.now(),answers:{},marked:[],spent:{},left:s.minutes*60,startedAt:new Date().toString(),done:false,idx:0};
+ lsSet('cur',S);save();run();
+}
+function run(){view='q';enter=Date.now();clearInterval(tick);tick=setInterval(()=>{S.left--;const c=$('#clk');if(c&&!hideClock)c.textContent=fmt(S.left);if(S.left<=0){clearInterval(tick);submit(true)}else if(S.left%15===0){lsSet('cur',S)}},1000);render()}
+function account(){const it=set.items[idx];if(!it)return;S.spent[it.id]=(S.spent[it.id]||0)+Math.round((Date.now()-enter)/1000);enter=Date.now()}
+function go(i){account();idx=Math.max(0,Math.min(set.items.length-1,i));S.idx=idx;view='q';lsSet('cur',S);render();window.scrollTo(0,0)}
+function bar(){
+ const it=set.items[idx],mk=S.marked.includes(it.id);
+ return `<div class="bar"><div class="row1"><span class="ttl">${esc(set.title)}</span>
+ <button class="tb" id="bQuit">保存退出</button>
+ <button class="tb ${wordMode?'on':''}" id="bWord" ${view!=='q'?'disabled':''}>${wordMode?'标生词：开':'标生词'}</button>
+ <button class="tb ${mk?'on':''}" id="bMark" ${view!=='q'?'disabled':''}>${mk?'已标记':'Mark'}</button>
+ <button class="tb" id="bRev">${view==='rev'?'Return':'Review'}</button>
+ <button class="tb" id="bBack" ${view!=='q'||idx===0?'disabled':''}>Back</button>
+ <button class="tb" id="bNext" ${view!=='q'?'disabled':''}>${idx===set.items.length-1?'交卷':'Next'}</button></div>
+ <div class="row2"><span>Question ${idx+1} of ${set.items.length}</span>
+ <span class="clock">${hideClock?'':'<span id="clk">'+fmt(S.left)+'</span>'} <button class="hidebtn" id="bHide">${hideClock?'Show Time':'Hide Time'}</button></span>
+ <span class="save" id="sv">${esc(saveMsg)}</span></div>
+ ${wordMode&&view==='q'?'<div class="wmtip">标生词模式：点单词加入生词本，再点一次取消。这时点选项不会作答；做完再点「标生词：开」关掉。</div>':''}</div>`;
+}
+function qhtml(it){
+ const a=S.answers[it.id]||[],two=it.kind==='se'||it.select==='two';
+ const opts=`<ul class="opts ${two?'two':'one'}">${it.options.map((o,i)=>`<li><button class="opt ${a.includes(L[i])?'on':''}" data-l="${L[i]}"><span class="box">${a.includes(L[i])?'✓':''}</span><span>${wt(o)}</span></button></li>`).join('')}</ul>`;
+ const dir=`<div class="dir">${esc(it.kind==='rc'?(two?'Consider each of the choices separately and select all that apply.':DIR.rc):DIR[it.kind]||DIR.tc1)}</div>`;
+ const body=`<p class="stem">${stem(it.prompt)}</p>${opts}${two&&it.kind==='se'?'<p class="hint">选两项。已选两项时，再点第三项会替换最早选的那一项。</p>':''}`;
+ if(it.passage)return `${dir}<div class="split"><div>${it.passage.split(/\n+/).map(p=>`<p>${wt(p)}</p>`).join('')}</div><div>${body}</div></div>`;
+ return `<div class="q">${dir}${body}</div>`;
+}
+function status(it){const a=S.answers[it.id]||[],need=(it.kind==='se')?2:1;return a.length>=need?'yes':(a.length?'part':'no')}
+function revhtml(){
+ return `<div class="q"><h2 style="font-size:24px;margin:0 0 4px">Review</h2><p class="muted">点题号跳回那道题。黄色为已标记。</p>
+ <table class="grid"><thead><tr><th>题</th><th>类型</th><th>状态</th><th>标记</th></tr></thead><tbody>
+ ${set.items.map((it,i)=>{const st=status(it);return `<tr class="${i===idx?'cur':''}"><td><button class="cell" data-i="${i}">${esc(it.label||i+1)}</button></td><td>${esc({tc1:'单空',se:'六选二',rc:'阅读'}[it.kind]||it.kind)}</td><td><span class="tag ${st==='yes'?'t-yes':'t-no'}">${st==='yes'?'Answered':st==='part'?'未选满':'Not Answered'}</span></td><td>${S.marked.includes(it.id)?'<span class="tag t-mk">Marked</span>':''}</td></tr>`}).join('')}
+ </tbody></table><p style="margin-top:22px"><button class="big" id="bSub">交卷</button></p></div>`;
+}
+function render(){
+ if(view==='done')return;
+ const it=set.items[idx];
+ $('#app').innerHTML=bar()+`<main>${view==='rev'?revhtml():qhtml(it)}</main><div id="dlg"></div>`;
+ $('#bMark').onclick=()=>{const k=S.marked.indexOf(it.id);k<0?S.marked.push(it.id):S.marked.splice(k,1);save();render()};
+ $('#bRev').onclick=()=>{if(view==='rev'){view='q';enter=Date.now()}else{account();view='rev'}render()};
+ $('#bBack').onclick=()=>go(idx-1);
+ $('#bNext').onclick=()=>idx===set.items.length-1?confirmSub():go(idx+1);
+ $('#bHide').onclick=()=>{hideClock=!hideClock;render()};
+ $('#bQuit').onclick=quit;
+ $('#bWord').onclick=()=>{wordMode=!wordMode;document.body.classList.toggle('wm',wordMode);render()};
+ document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(!wordMode)pick(it,b.dataset.l)});
+ document.querySelectorAll('main .w').forEach(s=>s.onclick=e=>{if(!wordMode)return;e.stopPropagation();e.preventDefault();toggleWord(s.dataset.w,it)});
+ document.querySelectorAll('.cell').forEach(b=>b.onclick=()=>{idx=+b.dataset.i;S.idx=idx;view='q';enter=Date.now();render()});
+ const sb=$('#bSub');if(sb)sb.onclick=confirmSub;
+}
+function pick(it,l){
+ let a=(S.answers[it.id]||[]).slice();const two=it.kind==='se'||it.select==='two',all=it.select==='all';
+ if(a.includes(l))a=a.filter(x=>x!==l);
+ else if(all)a.push(l);
+ else if(two){a.push(l);if(a.length>2)a.shift()}
+ else a=[l];
+ S.answers[it.id]=a.sort();lsSet('cur',S);save();render();
+}
+function confirmSub(){
+ const un=set.items.filter(it=>status(it)!=='yes').length;
+ $('#dlg').innerHTML=`<div class="modal"><div><h3 style="margin-top:0">确定交卷？</h3><p>${un?`还有 ${un} 题没答完。`:'全部已作答。'}交卷后不能再改。</p><p style="display:flex;gap:10px;flex-wrap:wrap"><button class="big" id="yes">交卷</button><button class="ghost" id="no">返回</button></p></div></div>`;
+ $('#no').onclick=()=>$('#dlg').innerHTML='';$('#yes').onclick=()=>submit(false);
+}
+function submit(timeout){
+ account();clearInterval(tick);S.done=true;S.submittedAt=new Date().toString();S.timeout=!!timeout;lsSet('cur',S);save();view='done';
+ const n=set.items.length,ans=set.items.filter(it=>status(it)==='yes').length,used=set.minutes*60-Math.max(0,S.left);
+ $('#app').innerHTML=`<div class="card"><h1>${timeout?'时间到，已自动交卷':'已交卷'}</h1>
+ <p>${esc(set.title)}：作答 ${ans} / ${n} 题，用时 ${fmt(used)}。</p>
+ <p class="muted" id="fin">${db?'正在保存……':'没有连上云端，答案只存在这台设备的浏览器里。请把下面的答案复制给 Claude。'}</p>
+ <p style="font-family:monospace;font-size:14px;background:var(--pane);padding:12px;border-radius:6px;word-break:break-word" id="cp">${esc(set.items.map((it,i)=>(it.label||i+1)+' '+((S.answers[it.id]||[]).join('')||'-')).join('  '))}</p>
+ <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="ghost" id="copy">复制答案</button><button class="ghost" id="back">回到题组</button></p></div>`;
+ $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#cp').textContent);$('#copy').textContent='已复制'}catch(e){$('#copy').textContent='请手动选中复制'}};
+ $('#back').onclick=()=>home();
+}
+async function save(){
+ if(!db||!S)return;if(saving){pend=true;return}
+ saving=true;const sv=()=>{const e=$('#sv');if(e)e.textContent=saveMsg};
+ try{await db.doc('sessions/'+S.sid).set({setId:S.setId,sid:S.sid,idx:S.idx||0,paused:!!S.paused,setTitle:set?set.title:'',answers:S.answers,marked:S.marked,spent:S.spent,left:S.left,startedAt:S.startedAt,submittedAt:S.submittedAt||null,done:S.done,timeout:!!S.timeout,savedAt:new Date().toString()});saveMsg='已保存';
+  const f=$('#fin');if(f)f.textContent='答案已保存。回到对话告诉 Claude「交卷了」即可批改。'}
+ catch(e){saveMsg='保存失败，已存本机';const f=$('#fin');if(f)f.textContent='云端保存失败，请复制下面的答案发给 Claude。'}
+ saving=false;sv();if(pend){pend=false;save()}
+}
+async function boot(){
+ try{db=await claude.use('db')}catch(e){db=null}
+ if(!db){$('#boot').textContent='没有连上题库（可能未登录）。请在 claude.ai 打开这个页面。';return}
+ let done=false;const t=setTimeout(()=>{if(!done)$('#boot').textContent='题库加载超时，请刷新重试。'},10000);
+ try{db.collection('words').onSnapshot(snap=>{const n={};snap.docs.forEach(d=>{const x=d.data();if(x)n[x.id||d.id]={...x,id:x.id||d.id}});W=n;refreshMarks();if(view==='words')wordsView();else if(view==='home'){const b=$('#bWords');if(b)b.textContent='生词本（'+Object.keys(W).length+' 个）'}},()=>{})}catch(e){}
+ try{db.collection('sets').onSnapshot(snap=>{done=true;clearTimeout(t);
+  sets=snap.docs.map(d=>d.data()).filter(s=>s&&Array.isArray(s.items)).sort((a,b)=>String(b.id).slice(0,10).localeCompare(String(a.id).slice(0,10))||String(a.id).localeCompare(String(b.id)));if(view==='home'||view==='q'&&!set)home()},e=>{done=true;clearTimeout(t);if(!sets.length)$('#boot').textContent='读取题库失败，请刷新重试。'})}
+ catch(e){done=true;clearTimeout(t);$('#boot').textContent='读取题库失败，请刷新重试。'}
+}
+document.addEventListener('keydown',e=>{if(view!=='q'||e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')$('#bNext')?.click();if(e.key==='ArrowLeft'&&idx>0)go(idx-1)});
+if(window.claude&&typeof claude.use==='function')boot();else $('#boot').textContent='请在 claude.ai 打开这个页面以连接题库。';
+}
+</script>
+</body>
+</html>
