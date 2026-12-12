@@ -82,6 +82,13 @@ items:
       - {date: "2026-12-08", record: quant/submissions/20261208_data_analysis_r3.md, result: mixed, note: "数据分析第三轮计数7/12：C(11,3)、C(4,2)C(6,1)、分三类相加206、捆绑72均对。错在：4题漏每类可不投的+1；5、10题相同元素（两张$10卡、相同衬衫）当作不同；8题容斥按周期计数混乱。本人自报排列/组合概念遗忘。"}
       - {date: "2026-12-09", record: quant/submissions/20261209_data_analysis_r4.md, result: mixed, note: "数据分析第四轮第1–9题：1子集选或不选、3逐次相乘1/35、5、6补集5/6、7补集0.3^n<0.01得4 均对。2位数上限读成22位（与整数五#5同类）；4算出4/165却圈C；8、9缺“恰好k次=C(n,k)p^k(1−p)^(n−k)”。10–12未做。"}
       - {date: "2026-12-10", record: quant/submissions/20261209_data_analysis_r4.md, result: mixed, note: "第四轮补交10–12：10 计数求概率对，12 并集范围[1/2,5/6]对；11把“but not both”恰好一个读成至少一个。全轮7/12。"}
+      - {date: "2026-12-10", record: quant/submissions/20261210_data_analysis_r5.md, result: mixed, note: "第五轮8–12（讲完正态分布后作答）：9、10、11百分位/均值未知选D均对；8没用上正态分布越往外越稀，选A；12平方后SD默认变大（0到1陷阱第二次），选B。"}
+      - {date: "2026-12-10", record: quant/submissions/20261210_data_analysis_r5.md, result: mixed, note: "第五轮1–7：独立相乘、都不、不放回、条件概率反推、z分数均对。3、4题由P(A)P(B)推P(A)时没用上概率≤1，4题另漏端点1。全轮8/12，约20分钟。"}
+      - {date: "2026-12-10", record: quant/submissions/20261210_mix_set01.md, result: mixed, note: "混合套题第一组（900新S22 Hard，35分钟）7/20：只做到第12题，平均每题175秒。错在：1题“之后多少天”差一；4题路径多数一条；6题三集合可行值没思路；9题把“至少有3套可租”读成要求。"}
+      - {date: "2026-12-10", record: quant/submissions/20261210_1608_bbgre_mock13.md, result: mixed, note: "BBGRE模考13（全真）Q165，23/27，历次最高。S4 #6 概率多选漏B；S4 #14 求平均数答成和；S2 两题未答。"}
+      - {date: "2026-12-10", record: quant/submissions/20261210_data_analysis_r6.md, result: mixed, note: "第六轮（模考台计时21分钟）11/12：饼图、表格增长量、正态分布估SD与均值、百分位QC均对。6题把2000年人口当作1990年人口（增长率基数没倒推）；12题时间将尽猜对。图表6题共822秒。"}
+      - {date: "2026-12-11", record: quant/submissions/20261211_1733_bbgre_mock14.md, result: mixed, note: "BBGRE模考14（全真）Q168，25/27，历次最高；无空题、无蒙题，两Section均提前交卷。错S2 #10（每2小时汽油费3美元的净收入方程，答12）与S4 #8（茶与咖啡磅数比1/63，12倍应作用于杯数），均为中等文字题的列式。原答待补报。"}
+      - {date: "2026-12-11", record: quant/claude_memory.md, result: success, note: "错题回顾第一轮1–8题全对：170 Q121组合对称CE；S12 Q12相同元素除以2!得15120；170 Q123选3人拿绿衣C(6,3)=20；S18 Q6每类可不选+1得90；S4 Q14容斥301+201−100=402；S10 Q18二项至少2次81/125；170 Q38恰好一个r+s−2rs选B；170 Q112由P(B)≤1得P(A)≥0.6选A。其中3、4、5题本人称第一反应没有入口，判为待巩固。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2102_full_score_guide_4_2_batch1.md, result: mixed, note: "宝典4.2第5题由两条z分数式相减求σ=1.2、μ=13.9，正确；第6题未答，草稿写z公式，未用SD(ax+b)=|a|SD(x)。待线性变换统计量复测。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: failure, note: "第五轮2题代入n=5、30得35、60即停，漏n=55（余10）；8题找到33即停，漏20+12+7=39。下次反解同余写通式并列全一个周期；极值从最大和向下逐个排除。"}
       - {date: "2026-12-07", record: quant/submissions/20261207_2022_integer_set_round5.md, result: success, note: "第五轮1题用7的倍数取余得r=3，3题看出5!起为20的倍数得13，9题数3的因子得6。mod 几已写清。"}

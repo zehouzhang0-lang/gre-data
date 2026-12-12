@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quant 模考台</title>
+<meta name="claude:search" content="A computer-based test style practice screen for GRE Quantitative Reasoning: one question at a time with Mark, Review, Back, Next and an on-screen calculator, a countdown clock, quantitative comparison columns, numeric entry boxes, and a split view that keeps a data chart beside its questions. Answers are saved so a tutor can grade them. Also called an exam simulator or math test interface.">
+<style>
+/* VOICE: calm, clinical, the hush of a testing room
+   IDEA: the test-delivery screen itself — toolbar, question pane, calculator, review grid
+   PICTURE: the live question, full width; charts sit in a left pane like a reading passage
+   COLOUR and TYPE: slate-indigo toolbar, white paper, Arial-like sans; amber for "marked"
+   LAYOUT: sticky toolbar, centred question column; data questions split chart | question, stack under 760px */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#16181d);--ink:light-dark(#1d1f24,#e7e8ec);--mute:light-dark(#5d6270,#9aa0ad);
+ --bar:light-dark(#3b3f6b,#23263f);--bar2:light-dark(#2c2f55,#1a1c30);
+ --line:light-dark(#c9ccd6,#3a3e4a);--pane:light-dark(#f4f5f8,#1e2128);--sel:light-dark(#dfe5ff,#2c3566);
+ --mark:#f2b134;--ok:light-dark(#1f7a4d,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Arial,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;background:var(--bar);color:#fff}
+.row1{display:flex;align-items:center;gap:8px;padding:8px max(2vw,12px);flex-wrap:wrap}
+.ttl{font-weight:700;font-size:15px;margin-right:auto}
+.tb{background:var(--bar2);color:#fff;border:1px solid #ffffff40;border-radius:6px;min-height:40px;padding:0 13px;font-size:15px}
+.tb:hover{background:#ffffff22}.tb.on{background:var(--mark);color:#1d1f24;border-color:var(--mark)}
+.tb[disabled]{opacity:.4;cursor:default}
+.tb:focus-visible,.opt:focus-visible,.cell:focus-visible,.k:focus-visible,input:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.row2{display:flex;gap:16px;align-items:center;padding:6px max(2vw,12px);background:var(--bar2);font-size:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;white-space:nowrap}
+.hidebtn{background:none;border:1px solid #ffffff60;color:#fff;border-radius:4px;padding:1px 8px;font-size:13px}
+main{padding:22px max(4vw,16px) 80px;max-width:1240px;margin:0 auto}
+.dir{border:1px solid var(--line);background:var(--pane);padding:10px 14px;font-size:15px;color:var(--mute);margin-bottom:20px;border-radius:4px}
+.q{max-width:760px;margin:0 auto}
+.stem{margin:0 0 20px}
+.given{text-align:center;margin:0 0 18px;font-size:18px}
+.qc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:6px;margin:0 0 22px;text-align:center}
+.qc>div{padding:12px 14px}.qc>div:first-child{border-right:1px solid var(--line)}
+.qc b{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
+.opts{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 14px;min-height:46px}
+.opt:hover{background:var(--pane)}.opt.on{background:var(--sel);border-color:var(--bar)}
+.box{flex:none;width:20px;height:20px;border:2px solid var(--mute);margin-top:3px;display:grid;place-items:center;font-size:13px;font-weight:700}
+.one .box{border-radius:50%}.many .box{border-radius:3px}
+.opt.on .box{background:var(--bar);border-color:var(--bar);color:#fff}
+.ne{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ne input{font:inherit;font-size:20px;width:11em;max-width:100%;min-height:48px;padding:6px 10px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);text-align:center}
+.frac{display:inline-grid;gap:6px;justify-items:center}.frac hr{width:100%;border:0;border-top:2px solid var(--ink);margin:0}
+.fig{margin:0 0 18px;text-align:center}.fig img{max-width:100%;height:auto;background:#fff;border-radius:4px}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:6px;min-height:60vh}
+.split>div{padding:18px 20px;overflow:auto;max-height:calc(100vh - 150px)}
+.split>div:first-child{border-right:1px solid var(--line);background:var(--pane)}
+.ch h3{font-size:16px;margin:0 0 10px;text-align:center}
+.ch img{display:block;max-width:100%;height:auto;margin:0 auto 12px;background:#fff;border-radius:4px}
+table.dt{border-collapse:collapse;font-size:15px;width:100%;background:var(--bg)}
+.dt th,.dt td{border:1px solid var(--line);padding:5px 8px}.dt td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.hint{font-size:14px;color:var(--mute);margin-top:14px}
+.grid{width:100%;border-collapse:collapse;font-size:15px;margin-top:10px}
+.grid th,.grid td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left}
+.grid tr.cur{background:var(--sel)}
+.cell{background:none;border:0;color:inherit;text-decoration:underline;padding:6px 0;min-height:36px}
+.tag{font-size:13px;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.t-no{background:var(--pane);color:var(--mute)}.t-yes{color:var(--ok)}.t-mk{background:var(--mark);color:#1d1f24}
+.card{max-width:640px;margin:8vh auto;border:1px solid var(--line);border-radius:8px;padding:28px}
+.card h1{font-size:32px;line-height:1.1;margin:0 0 8px}
+.sets{display:grid;gap:10px;margin:18px 0}
+.setbtn{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:12px 16px;min-height:52px}
+.setbtn:hover{background:var(--pane)}
+.big{background:var(--bar);color:#fff;border:0;border-radius:6px;padding:12px 22px;font-size:16px;min-height:46px}
+.ghost{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:10px 18px;min-height:44px}
+.muted{color:var(--mute);font-size:14px}
+.modal{position:fixed;inset:0;background:#0007;display:grid;place-items:center;z-index:9;padding:16px}
+.modal>div{background:var(--bg);color:var(--ink);border-radius:8px;padding:24px;max-width:440px;width:100%}
+.save{font-size:13px;opacity:.85;white-space:nowrap}
+.calc{position:fixed;right:16px;bottom:16px;z-index:8;width:290px;background:var(--pane);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 28px #0004;padding:10px}
+.calc .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:6px}
+.calc .x{background:none;border:0;color:var(--ink);font-size:20px;min-width:36px;min-height:36px}
+.disp{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;text-align:right;font-variant-numeric:tabular-nums;margin-bottom:8px}
+.disp small{display:block;color:var(--mute);font-size:12px;min-height:1.2em;overflow-wrap:anywhere}
+.disp div{font-size:24px;overflow-wrap:anywhere}
+.keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.k{min-height:42px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:16px;padding:0}
+.k.op{background:var(--sel)}.k.w2{grid-column:span 2}.k.tr{grid-column:span 5;font-size:14px}
+sup,sub{font-size:.72em}
+.ov{text-decoration:overline}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.split>div{max-height:none}.split>div:first-child{border-right:0;border-bottom:1px solid var(--line)}.ttl{width:100%}.row1{gap:6px}.tb{padding:0 9px;font-size:14px}.calc{left:8px;right:8px;width:auto;bottom:8px}}
+@media(prefers-reduced-motion:no-preference){.opt{transition:background .12s}}
+</style>
+</head>
+<body>
+<div id="app"><div class="card"><h1>Quant 模考台</h1><p class="muted" id="boot">正在连接题库……</p></div></div>
+<div id="dlg"></div><div id="calcbox"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fm=t=>esc(t).replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^}]*)\}/g,'<sub>$1</sub>').replace(/sqrt\{([^}]*)\}/g,'√<span class="ov">$1</span>').replace(/\n/g,'<br>');
+const safeSrc=s=>/^(img\/[\w.-]+|https:\/\/[^"'<>\s]+)$/.test(String(s||''))?String(s):'';
+const L='ABCDEFGHI';
+const QCOPT=['Quantity A is greater.','Quantity B is greater.','The two quantities are equal.','The relationship cannot be determined from the information given.'];
+const DIR={qc:'Compare Quantity A and Quantity B, using additional information centered above the two quantities if such information is given. Select one of the four answer choices.',
+ mc:'Select one answer choice.',ma:'Select all the answer choices that apply.',
+ ne:'Enter your answer as an integer or a decimal if there is a single answer box, or as a fraction if there are two separate boxes—one for the numerator and one for the denominator.'};
+const fmt=s=>{s=Math.max(0,s|0);return String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+function lsGet(k){try{return JSON.parse(localStorage.getItem('q_'+k)||'null')}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem('q_'+k,JSON.stringify(v))}catch(e){}}
+let db=null,sets=[],set=null,S=null,idx=0,view='home',tick=null,enter=0,hideClock=false,saving=false,pend=false,saveMsg='',calcOn=false;
+
+function home(msg){
+ clearInterval(tick);view='home';$('#calcbox').innerHTML='';calcOn=false;
+ const list=sets.map((s,i)=>`<button class="setbtn" data-i="${i}"><span><b>${esc(s.title)}</b><br><span class="muted">${esc((s.items||[]).length)} 题 · ${esc(s.minutes)} 分钟</span></span><span>开始 →</span></button>`).join('');
+ const cont=lsGet('cur');
+ $('#app').innerHTML=`<div class="card"><h1>Quant 模考台</h1>
+ <p class="muted">一次一题，可标记、可回看，带机考计算器。每次作答都会自动保存，交卷后回到对话告诉 Claude 批改。</p>
+ ${msg?`<p>${esc(msg)}</p>`:''}
+ ${cont&&sets.some(s=>s.id===cont.setId)&&!cont.done?`<button class="big" id="resume">继续上次作答</button>`:''}
+ <div class="sets">${list||'<p class="muted">还没有题组。请让 Claude 写入今天的题。</p>'}</div></div>`;
+ document.querySelectorAll('.setbtn').forEach(b=>b.onclick=()=>start(sets[+b.dataset.i]));
+ const r=$('#resume');if(r)r.onclick=()=>{const c=lsGet('cur');set=sets.find(s=>s.id===c.setId);S=c;idx=c.idx||0;run()};
+}
+function start(s){
+ set=s;idx=0;
+ S={setId:s.id,sid:s.id+'_'+Date.now(),answers:{},marked:[],spent:{},left:s.minutes*60,startedAt:new Date().toString(),done:false,idx:0};
+ lsSet('cur',S);save();run();
+}
+function run(){view='q';enter=Date.now();clearInterval(tick);tick=setInterval(()=>{S.left--;const c=$('#clk');if(c&&!hideClock)c.textContent=fmt(S.left);if(S.left<=0){clearInterval(tick);submit(true)}else if(S.left%15===0){lsSet('cur',S)}},1000);render()}
+function account(){const it=set.items[idx];if(!it)return;S.spent[it.id]=(S.spent[it.id]||0)+Math.round((Date.now()-enter)/1000);enter=Date.now()}
+function go(i){account();idx=Math.max(0,Math.min(set.items.length-1,i));S.idx=idx;view='q';lsSet('cur',S);render();window.scrollTo(0,0)}
+function bar(){
+ const it=set.items[idx],mk=S.marked.includes(it.id),last=idx===set.items.length-1;
+ return `<div class="bar"><div class="row1"><span class="ttl">${esc(set.title)}</span>
+ <button class="tb ${mk?'on':''}" id="bMark">${mk?'Marked':'Mark'}</button>
+ <button class="tb" id="bRev">${view==='rev'?'Return':'Review'}</button>
+ <button class="tb ${calcOn?'on':''}" id="bCalc">Calculator</button>
+ <button class="tb" id="bBack" ${idx===0||view==='rev'?'disabled':''}>Back</button>
+ ${last&&view!=='rev'?'<button class="tb" id="bSub">交卷</button>':`<button class="tb" id="bNext" ${view==='rev'?'disabled':''}>Next</button>`}</div>
+ <div class="row2"><span>Question ${idx+1} of ${set.items.length}</span><span class="clock">${hideClock?'':`<span id="clk">${fmt(S.left)}</span>`} <button class="hidebtn" id="bHide">${hideClock?'Show Time':'Hide Time'}</button></span><span class="save" id="sv">${esc(saveMsg)}</span></div></div>`;
+}
+function chartHtml(c){
+ if(!c)return '';
+ const img=safeSrc(c.img);
+ const tb=c.table?`<div class="scroll"><table class="dt"><thead><tr>${c.table.head.map(h=>`<th>${fm(h)}</th>`).join('')}</tr></thead><tbody>${c.table.rows.map(r=>`<tr>${r.map(v=>`<td class="${/^[\d.,%$ –-]+$/.test(String(v))?'n':''}">${fm(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'';
+ return `<div class="ch">${c.title?`<h3>${fm(c.title)}</h3>`:''}${img?`<img src="${esc(img)}" alt="${esc(c.title||'chart')}">`:''}${c.note?`<p class="muted">${fm(c.note)}</p>`:''}${tb}</div>`;
+}
+function qhtml(it){
+ const a=S.answers[it.id];
+ let ans='';
+ if(it.kind==='ne'){
+  const v=a||{};
+  ans=it.fraction?`<div class="ne"><div class="frac"><input id="nN" inputmode="decimal" aria-label="numerator" value="${esc(v.n||'')}"><hr><input id="nD" inputmode="decimal" aria-label="denominator" value="${esc(v.d||'')}"></div>${it.unit?`<span>${fm(it.unit)}</span>`:''}</div>`
+   :`<div class="ne">${it.prefix?`<span>${fm(it.prefix)}</span>`:''}<input id="nV" inputmode="decimal" aria-label="answer" value="${esc(v.v||'')}">${it.unit?`<span>${fm(it.unit)}</span>`:''}</div>`;
+ }else{
+  const opts=it.kind==='qc'?QCOPT:(it.options||[]),many=it.kind==='ma',arr=Array.isArray(a)?a:[];
+  ans=`<ul class="opts ${many?'many':'one'}">${opts.map((o,i)=>`<li><button class="opt ${arr.includes(L[i])?'on':''}" data-l="${L[i]}"><span class="box">${arr.includes(L[i])?'✓':''}</span><span>${fm(o)}</span></button></li>`).join('')}</ul>`;
+ }
+ const fig=safeSrc(it.fig);
+ const body=`${it.kind==='qc'?'':`<p class="stem">${fm(it.prompt)}</p>`}
+ ${fig?`<div class="fig"><img src="${esc(fig)}" alt="figure"></div>`:''}
+ ${it.kind==='qc'?`${it.prompt?`<p class="stem">${fm(it.prompt)}</p>`:''}${it.given?`<p class="given">${fm(it.given)}</p>`:''}<div class="qc"><div><b>Quantity A</b>${fm(it.qa)}</div><div><b>Quantity B</b>${fm(it.qb)}</div></div>`:''}
+ ${ans}${it.kind==='ma'?'<p class="hint">可多选，选中的都会保存。</p>':''}`;
+ const dir=`<div class="dir">${esc(DIR[it.kind]||DIR.mc)}</div>`;
+ const ch=it.chart&&set.charts?set.charts[it.chart]:null;
+ return ch?`${dir}<div class="split"><div>${chartHtml(ch)}</div><div>${body}</div></div>`:`${dir}<div class="q">${body}</div>`;
+}
+function status(it){const a=S.answers[it.id];if(it.kind==='ne'){if(!a)return 'no';return (it.fraction?(a.n&&a.d):a.v)?'yes':'part'}return Array.isArray(a)&&a.length?'yes':'no'}
+const KIND={qc:'比较',mc:'单选',ma:'多选',ne:'填空'};
+function revhtml(){
+ return `<div class="q"><h2 style="margin-top:0">Review</h2><p class="muted">点题号跳到该题。</p><div class="scroll"><table class="grid"><thead><tr><th>题</th><th>题型</th><th>状态</th><th>标记</th></tr></thead><tbody>
+ ${set.items.map((it,i)=>{const st=status(it);return `<tr class="${i===idx?'cur':''}"><td><button class="cell" data-i="${i}">${esc(it.label||i+1)}</button></td><td>${esc(KIND[it.kind]||it.kind)}</td><td><span class="tag ${st==='yes'?'t-yes':'t-no'}">${st==='yes'?'Answered':st==='part'?'未填完':'Not Answered'}</span></td><td>${S.marked.includes(it.id)?'<span class="tag t-mk">Marked</span>':''}</td></tr>`}).join('')}
+ </tbody></table></div></div>`;
+}
+function render(){
+ if(!set||!S)return home();
+ const it=set.items[idx];
+ $('#app').innerHTML=bar()+`<main>${view==='rev'?revhtml():qhtml(it)}</main>`;
+ $('#bMark').onclick=()=>{const k=S.marked.indexOf(it.id);k<0?S.marked.push(it.id):S.marked.splice(k,1);lsSet('cur',S);save();render()};
+ $('#bRev').onclick=()=>{account();view=view==='rev'?'q':'rev';render()};
+ $('#bCalc').onclick=()=>{calcOn=!calcOn;calc();render()};
+ $('#bHide').onclick=()=>{hideClock=!hideClock;render()};
+ const bb=$('#bBack');if(bb)bb.onclick=()=>go(idx-1);
+ const bn=$('#bNext');if(bn)bn.onclick=()=>go(idx+1);
+ const sb=$('#bSub');if(sb)sb.onclick=confirmSub;
+ document.querySelectorAll('.cell').forEach(b=>b.onclick=()=>{view='q';go(+b.dataset.i)});
+ document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pick(it,b.dataset.l));
+ ['nV','nN','nD'].forEach(k=>{const e=$('#'+k);if(e)e.oninput=()=>{const o=Object.assign({},S.answers[it.id]||{});o[{nV:'v',nN:'n',nD:'d'}[k]]=e.value.trim();S.answers[it.id]=o;lsSet('cur',S);clearTimeout(e._t);e._t=setTimeout(save,800)}});
+}
+function pick(it,l){
+ let a=(Array.isArray(S.answers[it.id])?S.answers[it.id]:[]).slice();
+ if(a.includes(l))a=a.filter(x=>x!==l);else if(it.kind==='ma')a.push(l);else a=[l];
+ S.answers[it.id]=a.sort();lsSet('cur',S);save();render();
+}
+function ansText(it){const a=S.answers[it.id];if(it.kind==='ne'){if(!a)return '-';return it.fraction?`${a.n||'?'}/${a.d||'?'}`:(a.v||'-')}return (a||[]).join('')||'-'}
+function confirmSub(){
+ const un=set.items.filter(it=>status(it)!=='yes').length;
+ $('#dlg').innerHTML=`<div class="modal"><div><h3 style="margin-top:0">确定交卷？</h3><p>${un?`还有 ${un} 题没答完。`:'全部已作答。'}交卷后不能再改。</p><p style="display:flex;gap:10px;flex-wrap:wrap"><button class="big" id="yes">交卷</button><button class="ghost" id="no">返回</button></p></div></div>`;
+ $('#no').onclick=()=>$('#dlg').innerHTML='';$('#yes').onclick=()=>{$('#dlg').innerHTML='';submit(false)};
+}
+function submit(timeout){
+ account();clearInterval(tick);S.done=true;S.submittedAt=new Date().toString();S.timeout=!!timeout;lsSet('cur',S);save();view='done';calcOn=false;$('#calcbox').innerHTML='';
+ const n=set.items.length,ans=set.items.filter(it=>status(it)==='yes').length,used=set.minutes*60-Math.max(0,S.left);
+ $('#app').innerHTML=`<div class="card"><h1>${timeout?'时间到，已自动交卷':'已交卷'}</h1>
+ <p>${esc(set.title)}：作答 ${ans} / ${n} 题，用时 ${fmt(used)}。</p>
+ <p class="muted" id="fin">${db?'正在保存……':'没有连上云端，答案只存在这台设备的浏览器里。请把下面的答案复制给 Claude。'}</p>
+ <p style="font-family:monospace;font-size:14px;background:var(--pane);padding:12px;border-radius:6px;word-break:break-word" id="cp">${esc(set.items.map((it,i)=>(it.label||i+1)+' '+ansText(it)).join('  ')+'  用时 '+fmt(used))}</p>
+ <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="ghost" id="copy">复制答案</button><button class="ghost" id="back">回到题组</button></p></div>`;
+ $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#cp').textContent);$('#copy').textContent='已复制'}catch(e){$('#copy').textContent='请手动选中复制'}};
+ $('#back').onclick=()=>home();
+}
+async function save(){
+ if(!db||!S)return;if(saving){pend=true;return}
+ saving=true;const sv=()=>{const e=$('#sv');if(e)e.textContent=saveMsg};
+ try{await db.doc('sessions/'+S.sid).set({setId:S.setId,setTitle:set?set.title:'',answers:S.answers,marked:S.marked,spent:S.spent,left:S.left,startedAt:S.startedAt,submittedAt:S.submittedAt||null,done:S.done,timeout:!!S.timeout,savedAt:new Date().toString()});saveMsg='已保存';
+  const f=$('#fin');if(f)f.textContent='答案已保存。回到对话告诉 Claude「交卷了」即可批改。'}
+ catch(e){saveMsg='保存失败，已存本机';const f=$('#fin');if(f)f.textContent='云端保存失败，请复制下面的答案发给 Claude。'}
+ saving=false;sv();if(pend){pend=false;save()}
+}
+/* ---- on-screen calculator: order of operations, memory, transfer display ---- */
+let cx='',cr='0',mem=0;
+function evalExpr(s){
+ const t=s.match(/\d*\.?\d+(?:e[+-]?\d+)?|[()+\-*/]/g)||[];let i=0;
+ const peek=()=>t[i],next=()=>t[i++];
+ function prim(){const x=next();if(x==='(' ){const v=sum();if(next()!==')')throw 0;return v}if(x==='-')return -prim();if(x===undefined)throw 0;const v=parseFloat(x);if(isNaN(v))throw 0;return v}
+ function prod(){let v=prim();while(peek()==='*'||peek()==='/'){const o=next(),w=prim();v=o==='*'?v*w:v/w}return v}
+ function sum(){let v=prod();while(peek()==='+'||peek()==='-'){const o=next(),w=prod();v=o==='+'?v+w:v-w}return v}
+ const v=sum();if(i!==t.length||!isFinite(v))throw 0;return v;
+}
+const show=v=>{const r=Math.round(v*1e8)/1e8;return String(r).length>14?r.toPrecision(10):String(r)};
+const KEYS=['7','8','9','/','C','4','5','6','*','CE','1','2','3','-','√','0','.','=','+','±','(',')','MR','MC','M+'];
+const LBL={'/':'÷','*':'×','-':'−'};
+function calc(){
+ if(!calcOn){$('#calcbox').innerHTML='';return}
+ $('#calcbox').innerHTML=`<div class="calc" role="dialog" aria-label="Calculator"><div class="top"><b>Calculator</b><span>${mem?'M':''}</span><button class="x" id="cX" aria-label="close">×</button></div>
+ <div class="disp"><small>${esc(cx.replace(/\*/g,'×').replace(/\//g,'÷'))}</small><div>${esc(cr)}</div></div>
+ <div class="keys">${KEYS.map(k=>`<button class="k ${'/*-+='.includes(k)?'op':''}" data-k="${esc(k)}">${esc(LBL[k]||k)}</button>`).join('')}${S&&set&&set.items[idx]&&set.items[idx].kind==='ne'?'<button class="k tr" data-k="TR">Transfer Display</button>':''}</div></div>`;
+ $('#cX').onclick=()=>{calcOn=false;calc();render()};
+ document.querySelectorAll('.k').forEach(b=>b.onclick=()=>key(b.dataset.k));
+}
+function key(k){
+ const last=cx.slice(-1);
+ try{
+  if(/[0-9.]/.test(k)){cx+=k;const m=cx.match(/[\d.]+$/);cr=m?m[0]:cr}
+  else if('+-*/'.includes(k)){if(cx===''&&cr!=='0')cx=cr;if('+-*/'.includes(last))cx=cx.slice(0,-1);cx+=k}
+  else if(k==='('||k===')'){cx+=k}
+  else if(k==='='){if(cx){cr=show(evalExpr(cx));cx=''}}
+  else if(k==='C'){cx='';cr='0'}
+  else if(k==='CE'){cx=cx.replace(/[\d.]+$/,'');cr='0'}
+  else if(k==='√'){const v=cx?evalExpr(cx):parseFloat(cr);if(v<0)throw 0;cr=show(Math.sqrt(v));cx=''}
+  else if(k==='±'){const m=cx.match(/[\d.]+$/);if(m){cx=cx.slice(0,-m[0].length)+'(-'+m[0]+')'}else{cr=show(-parseFloat(cr));}}
+  else if(k==='M+'){mem+=parseFloat(cx?evalExpr(cx):cr)}
+  else if(k==='MR'){cx+=show(mem);cr=show(mem)}
+  else if(k==='MC'){mem=0}
+  else if(k==='TR'){const it=set.items[idx];if(it&&it.kind==='ne'&&!it.fraction){S.answers[it.id]=Object.assign({},S.answers[it.id]||{},{v:cr});lsSet('cur',S);save();render()}}
+ }catch(e){cr='Error';cx=''}
+ calc();
+}
+async function boot(){
+ try{db=await claude.use('db')}catch(e){db=null}
+ if(!db){$('#boot').textContent='没有连上题库（可能未登录）。请在 claude.ai 打开这个页面。';return}
+ let done=false;const t=setTimeout(()=>{if(!done)$('#boot').textContent='题库加载超时，请刷新重试。'},10000);
+ try{db.collection('sets').onSnapshot(snap=>{done=true;clearTimeout(t);
+  sets=snap.docs.map(d=>d.data()).filter(s=>s&&Array.isArray(s.items)).sort((a,b)=>String(b.id).localeCompare(String(a.id)));if(view==='home'||(view==='q'&&!set))home()},e=>{done=true;clearTimeout(t);if(!sets.length)$('#boot').textContent='读取题库失败，请刷新重试。'})}
+ catch(e){done=true;clearTimeout(t);$('#boot').textContent='读取题库失败，请刷新重试。'}
+}
+document.addEventListener('keydown',e=>{if(view!=='q'||e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')$('#bNext')?.click();if(e.key==='ArrowLeft'&&idx>0)go(idx-1)});
+if(window.claude&&typeof claude.use==='function')boot();else $('#boot').textContent='请在 claude.ai 打开这个页面以连接题库。';
+}
+</script>
+</body>
+</html>
