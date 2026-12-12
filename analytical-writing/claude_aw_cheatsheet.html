@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AW 考场速查</title>
+<meta name="claude:search" content="A one-page cheat sheet for the GRE Analyze an Issue essay. It shows the 30-minute time split, a five-paragraph map with word budgets, fill-in sentence frames for each paragraph, banned phrases struck through in red pen, a three-pass proofreading checklist and a model essay with the frames highlighted. Also called an essay template, writing crib sheet or exam reference card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1224);--ink:light-dark(#121620,#e9edf7);--soft:light-dark(#4b5263,#a9b1c6);
+--blue:light-dark(#1f3fd1,#8fa6ff);--field:light-dark(#1f3fd1,#16215a);--onfield:#ffffff;
+--paper:light-dark(#eef2ff,#151d3d);--line:light-dark(#d6ddf2,#27315a);--red:light-dark(#d4232a,#ff7272);--redbg:light-dark(#fff0f0,#3a1620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3vw,30px);font-weight:800;margin-bottom:14px}
+h3{font-size:18px;font-weight:700;margin:18px 0 8px}
+p{margin:6px 0}
+.band{padding-block:clamp(26px,4vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--field);color:var(--onfield)}
+.hero p.sub{font-size:17px;opacity:.9;margin-top:10px}
+.rules{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.rules span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-weight:600}
+.lab{font-size:14px;opacity:.85;margin:24px 0 6px}
+.bar{display:flex;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,.6)}
+.bar div{padding:12px 10px;font-weight:600;font-size:15px;line-height:1.25}
+.bar b{display:block;font-family:Archivo,sans-serif;font-size:24px}
+.t1{background:rgba(255,255,255,.12)}.t2{background:rgba(255,255,255,.26)}.t3{background:#ffffff;color:#1f3fd1}
+.map{display:flex;gap:6px;align-items:stretch}
+.map div{background:#ffffff;color:#14204f;border-radius:8px;padding:10px;font-size:14px;line-height:1.3}
+.map b{display:block;font-family:Archivo,sans-serif;font-size:17px}
+.map i{font-style:normal;color:#d4232a;font-weight:600}
+nav.scroll{display:flex;gap:6px;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);white-space:nowrap}
+nav a{color:var(--blue);text-decoration:none;font-weight:600;padding:8px 10px;border-radius:6px}
+nav a:hover,nav a:focus-visible{background:var(--paper)}
+.scroll{overflow-x:auto}
+section.band:nth-of-type(even){background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px 28px}
+.f{border-left:3px solid var(--blue);padding:6px 0 6px 14px;margin:10px 0}
+.f em{font-style:normal;color:var(--blue);font-weight:600}
+.f .k{display:block;font-size:13px;color:var(--soft);font-weight:600}
+.slot{color:var(--soft)}
+.warn{background:var(--redbg);color:var(--ink);border-radius:6px;padding:8px 12px;margin:10px 0;font-size:15px}
+.warn::before{content:"红笔　";color:var(--red);font-weight:700}
+s{color:var(--red);text-decoration-thickness:2px}
+.ok{color:var(--blue);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--soft);font-size:14px}
+pre.outline{background:var(--bg);border:1px dashed var(--blue);border-radius:8px;padding:14px;font:15px/1.8 "Microsoft YaHei","PingFang SC",monospace;white-space:pre-wrap;margin:8px 0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.steps li span{font-weight:700;color:var(--soft);font-size:14px;padding-top:2px}
+.steps em{font-style:normal;color:var(--blue);font-weight:600}
+.pass{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.pass div{background:var(--bg);border:2px solid var(--blue);border-radius:10px;padding:14px}
+.pass b{font-family:Archivo,sans-serif;font-size:20px;color:var(--blue);display:block;margin-bottom:4px}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.words span{border:1px solid var(--line);border-radius:6px;padding:3px 9px;background:var(--bg)}
+.essay p{margin:0 0 14px;font-size:16px;max-width:75ch}
+.essay mark{background:none;color:var(--blue);font-weight:600}
+.essay .tag{display:inline-block;font-size:13px;color:var(--soft);font-weight:600;margin-right:6px}
+.note{font-size:14px;color:var(--soft)}
+@media(max-width:600px){
+.map{flex-wrap:wrap}.map div{flex:1 1 30%!important}
+.bar div{font-size:13px}.bar b{font-size:19px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--soft);font-weight:600;font-size:13px}
+.steps li{grid-template-columns:1fr}}
+@media print{nav{display:none}.band{padding-block:14px}section.band:nth-of-type(even){background:none}.hero{background:#1f3fd1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+<div class="wrap">
+<h1>AW 考场速查</h1>
+<p class="sub">Analyze an Issue · 30 分钟 · 目标 3.0–3.5。用我们自己的句式，先写对，再写多。</p>
+<div class="rules"><span>一句只写一个主干</span><span>不找高级词</span><span>280–320 词就够</span><span>最后 4 分钟只校对</span></div>
+
+<p class="lab">时间分配</p>
+<div class="bar">
+<div class="t1" style="flex:4"><b>4′</b>中文提纲</div>
+<div class="t2" style="flex:22"><b>22′</b>写正文：引言 → 主体 ×2 → 让步 → 结尾</div>
+<div class="t3" style="flex:4"><b>4′</b>校对三遍</div>
+</div>
+
+<p class="lab">全文地图（宽度 = 字数）</p>
+<div class="map">
+<div style="flex:65"><b>引言</b>3 句 · 约 65 词<br>复述 / 表态 / 预告</div>
+<div style="flex:80"><b>主体 1</b>6 句 · 约 80 词<br>理由 A + 假设例子</div>
+<div style="flex:80"><b>主体 2</b>6 句 · 约 80 词<br>理由 B + 假设例子</div>
+<div style="flex:55"><b>让步</b>4 句 · 约 55 词<br><i>必须写回应机制</i></div>
+<div style="flex:35"><b>结尾</b>2 句 · 约 35 词</div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="章节">
+<a href="#plan">提纲</a><a href="#intro">引言</a><a href="#body">主体段</a><a href="#concede">让步</a><a href="#end">结尾</a><a href="#banned">禁用写法</a><a href="#check">校对</a><a href="#model">示范</a>
+</nav>
+
+<section class="band" id="plan"><div class="wrap">
+<h2>前 4 分钟：拆题，填提纲</h2>
+<div class="grid">
+<div>
+<pre class="outline">关系：① 比较  ② 影响  ③ N 应对 M 做 V  ④ N 应该做 V  ⑤ N 是 M
+N = ________     M = ________
+限定词（all / any / only if / always / serious）= ________
+立场：完全同意 / 部分同意 / 不同意
+理由 A：________，因为________
+  例子：谁______ 做了什么______ 结果______
+理由 B：________，因为________
+  例子：谁______ 做了什么______ 结果______
+最强反方：________
+我的回应机制（谁 + 做什么）：________</pre>
+<p class="note">两个"因为"不能是同一个原因。一样的话只是换了例子，要重拆。</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>关系</th><th>主体 1 写</th><th>主体 2 写</th></tr></thead>
+<tbody>
+<tr><td>① 比较</td><td>场景一里谁占优，优势从哪来</td><td>场景二里同样比较</td></tr>
+<tr><td>② 影响</td><td>对 M 某一方面的影响</td><td>对 M 另一方面或另一条件下的影响</td></tr>
+<tr><td>③ 应对 M 做 V</td><td>对 M 的直接效果</td><td>N 能否做到（执行、资源、激励）</td></tr>
+<tr><td>④ 应该做 V</td><td>对直接相关者的后果</td><td>更广泛或长期的后果</td></tr>
+<tr><td>⑤ N 是 M</td><td>某一类情形成立吗</td><td>另一类情形成立吗</td></tr>
+</tbody></table>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="intro"><div class="wrap">
+<h2>引言：3 句</h2>
+<div class="grid">
+<div>
+<h3>第 1 句：复述（按 N/M 关系选）</h3>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>关系</th><th>句式</th></tr></thead>
+<tbody>
+<tr><td>① 比较</td><td><span class="ok">The argument is that</span> N <span class="slot">[比较谓语]</span> than M <span class="slot">[原题范围]</span>.</td></tr>
+<tr><td>② 影响</td><td><span class="ok">According to this view,</span> N <span class="ok">has a</span> <span class="slot">[方向和程度]</span> <span class="ok">effect on</span> M.</td></tr>
+<tr><td>③ 应对 M 做 V</td><td><span class="ok">Advocates of this approach argue that</span> N should <span class="slot">[对 M 的动作]</span>.</td></tr>
+<tr><td>④ 应该做 V</td><td><span class="ok">It has been suggested that</span> N should <span class="slot">[动作]</span>.</td></tr>
+<tr><td>⑤ N 是 M</td><td><span class="ok">This view characterizes</span> N <span class="ok">as</span> M.</td></tr>
+<tr><td>政策题</td><td><span class="ok">Under the proposed policy,</span> <span class="slot">[谁]</span> <span class="ok">would</span> <span class="slot">[做什么]</span>.</td></tr>
+<tr><td>拿不准</td><td><span class="ok">Some argue that</span> <span class="slot">[直接抄题目原句]</span>.</td></tr>
+</tbody></table>
+</div>
+<p class="warn"><s>There is an opinion that …</s> <s>There is an argument has been suggested that …</s> 后面一接从句就多出一个主干。题目里的 only if / all / any / always 一个都不能丢。</p>
+</div>
+<div>
+<h3>第 2 句：表态（三档）</h3>
+<div class="f"><span class="k">完全同意</span><em>Even taking</em> <span class="slot">[一个顾虑]</span> <em>into account, I fully agree with this view.</em></div>
+<div class="f"><span class="k">部分同意</span><em>I agree with this view when</em> <span class="slot">[成立条件]</span><em>, but I would hesitate to extend it to</em> <span class="slot">[其他情形]</span>.</div>
+<div class="f"><span class="k">不同意</span><em>While I recognize</em> <span class="slot">[对方的目标]</span><em>, I disagree with this proposal.</em>（非政策题用 view）</div>
+<p class="warn"><s>I'm agree</s> <s>I am not agree</s> <s>I'm fully agree</s> → <span class="ok">I agree / I disagree / I fully agree</span>。agree 是动词，前面不加 be。</p>
+<h3>第 3 句：预告两条理由</h3>
+<div class="f"><span class="k">反对时</span><em>My reservations stem partly from</em> <span class="slot">[名词短语 A]</span> <em>and partly from</em> <span class="slot">[名词短语 B]</span>.</div>
+<div class="f"><span class="k">两条都是后果</span><em>In my view,</em> N <em>could</em> <span class="slot">[原形 A]</span> <em>and</em> <span class="slot">[原形 B]</span>.</div>
+<div class="f"><span class="k">同意时</span><em>This is because</em> <span class="slot">[完整句 A]</span><em>, and</em> <span class="slot">[完整句 B]</span>.</div>
+<p class="warn"><s>Since …</s> 不能单独成句；<s>Reasons are as followed.</s> 这类句子不推进论证，删掉。</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="body"><div class="wrap">
+<h2>主体段：每段 6 步，一句一步</h2>
+<div class="grid">
+<div>
+<ol class="steps">
+<li><span>主题句</span><div><em>First,</em> N <em>could</em> <span class="slot">[原形 + 结果]</span>.<br>第二段换成 <em>Moreover, in the long term,</em> <span class="slot">[理由 B]</span>.</div></li>
+<li><span>解释原因</span><div><em>This is because</em> <span class="slot">[原因，完整句]</span>.</div></li>
+<li><span>推出结果</span><div><em>As a result,</em> <span class="slot">[直接结果，完整句]</span>.</div></li>
+<li><span>假设例子</span><div><em>For example, suppose that</em> <span class="slot">[某人或某机构 + 处境]</span>.<br>或 <em>Once</em> <span class="slot">[条件]</span>, <span class="slot">[结果]</span>.</div></li>
+<li><span>例子结果</span><div><em>In that case,</em> <span class="slot">[这个人或机构具体会怎样]</span>.</div></li>
+<li><span>回扣</span><div><em>This example shows that</em> <span class="slot">[回到主题句]</span>.</div></li>
+</ol>
+</div>
+<div>
+<p class="warn"><s>For an example</s> → <span class="ok">For example</span>；<s>may happens</s> <s>can hurts</s> → could / may 后用原形。</p>
+<p class="warn">每句只写一步。模考 13 把"外表好 → 能力差 → 决策错 → 公司倒闭 → 泄密"塞进一句，一步都没写清。</p>
+<p class="warn">不编统计和历史（如"2010–2020 年大多数学生选计算机"）。假设例子更安全，评分标准允许。</p>
+<p class="warn"><s>in a long term perspective</s> → <span class="ok">in the long term</span>；<s>Compare to</s> → <span class="ok">Compared with</span>。</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="concede"><div class="wrap">
+<h2>让步段：4 句，第 3 句必须写出具体做法</h2>
+<div class="grid">
+<ol class="steps">
+<li><span>承认反方</span><div><em>Admittedly, some argue that</em> <span class="slot">[最强反方]</span>.</div></li>
+<li><span>何时成立</span><div><em>This concern is reasonable when</em> <span class="slot">[成立条件]</span>.</div></li>
+<li><span>回应机制</span><div><em>However,</em> <span class="slot">[谁或什么措施]</span> <em>can</em> <span class="slot">[原形 + 解决方式]</span>.</div></li>
+<li><span>对立场影响</span><div><em>Therefore,</em> <span class="slot">[反方]</span> <em>does not outweigh</em> <span class="slot">[我的理由]</span><em>, although it does mean that</em> <span class="slot">[限定]</span>.</div></li>
+</ol>
+<div>
+<p class="warn">"仍然有人会学""投入的还远远不够"只是断言，这是你最常被评语扣分的地方。必须写出谁、做什么。</p>
+<p class="warn"><s>some people agrues</s> → <span class="ok">some people argue</span>；<s>Nonetheless, I'd like to claim that …</s> → 改用 <span class="ok">However, … can …</span></p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="end"><div class="wrap">
+<h2>结尾：2 句，不加新论点</h2>
+<div class="grid">
+<div>
+<div class="f"><em>To conclude, I</em> <span class="slot">[fully agree / partly agree / disagree]</span> <em>that</em> <span class="slot">[题目主张]</span>.</div>
+<div class="f">N <em>could</em> <span class="slot">[理由 A]</span><em>, and it could also</em> <span class="slot">[理由 B]</span>.</div>
+<div class="f"><span class="k">可选升华</span><em>In the long term, this would benefit not only</em> <span class="slot">[X]</span> <em>but also</em> <span class="slot">[Y]</span>.</div>
+</div>
+<div>
+<p class="warn"><s>To make a conclusion,</s> → <span class="ok">To conclude,</span></p>
+<p class="warn">最后不要补一句没有谓语的话：<s>In consideration of our future.</s> <s>Not only for the wild life, but also for our human world.</s></p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="banned"><div class="wrap">
+<h2>禁用写法：每篇都出现过</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>你常写</th><th>考场写</th><th>原因</th></tr></thead>
+<tbody>
+<tr><td><s>There is an opinion that …</s></td><td class="ok">Some argue that …</td><td>接从句后多一个主干</td></tr>
+<tr><td><s>I'm agree / I am not agree</s></td><td class="ok">I agree / I disagree</td><td>agree 是动词</td></tr>
+<tr><td><s>Since …</s>（单独成句）</td><td class="ok">This is because …</td><td>没有主句</td></tr>
+<tr><td><s>For an example</s></td><td class="ok">For example</td><td>多了 an</td></tr>
+<tr><td><s>Compare to …</s></td><td class="ok">Compared with …</td><td>要过去分词</td></tr>
+<tr><td><s>in a long term perspective</s></td><td class="ok">in the long term</td><td>搭配错</td></tr>
+<tr><td><s>a rudimentary part</s></td><td class="ok">an essential part</td><td>rudimentary 是"初级的"</td></tr>
+<tr><td><s>make effort to</s></td><td class="ok">make an effort to / try to</td><td>缺冠词</td></tr>
+<tr><td><s>as followed</s></td><td class="ok">as follows</td><td>固定说法</td></tr>
+<tr><td><s>face with / rely others</s></td><td class="ok">face / rely on</td><td>介词</td></tr>
+<tr><td><s>To make a conclusion,</s></td><td class="ok">To conclude,</td><td>不地道</td></tr>
+<tr><td><s>In consideration of …</s>（结尾单独一句）</td><td class="ok">删掉，或并进上一句</td><td>残句</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<section class="band" id="check"><div class="wrap">
+<h2>最后 4 分钟：扫三遍，每遍只找一类</h2>
+<div class="pass">
+<div><b>第 1 遍 · 主干</b>每个句号前都有"谁 + 做什么"吗？Since / Although / Once / Whether 开头的句子，逗号后有主句吗？that / which / who 后面有谓语吗？</div>
+<div><b>第 2 遍 · 逗号</b>两个完整句之间是句号或 and / but / so，而不是逗号吗？however / therefore 前面是句号吗？</div>
+<div><b>第 3 遍 · 动词</b>could / may / should / will 后是原形吗？单数主语的动词加 s 了吗？有没有 I'm agree？</div>
+</div>
+<h3>有时间再扫拼写</h3>
+<div class="words"><span>environment</span><span>whether</span><span>argue</span><span>knowledge</span><span>endangered</span><span>species</span><span>humans</span><span>college</span><span>students</span><span>suggestion</span><span>availability</span><span>salary</span><span>modern</span><span>importance</span></div>
+</div></section>
+
+<section class="band" id="model"><div class="wrap">
+<h2>示范：教师工资题，约 300 词</h2>
+<p class="note">教练示范，用你 12-01 稿的两条理由。蓝色是模板句框，其余是填进去的内容。</p>
+<p class="note" style="margin-bottom:16px">题目：Teachers' salaries should be based on their students' academic performance.（关系 ④；不同意）</p>
+<div class="essay">
+<p><span class="tag">引言</span><mark>It has been suggested that</mark> teachers' salaries should be based on their students' academic performance. <mark>While I recognize</mark> the need to reward effective teaching, <mark>I disagree with this proposal.</mark> <mark>My reservations stem partly from</mark> the pressure it would place on teachers <mark>and partly from</mark> its harm to educational fairness.</p>
+<p><span class="tag">主体 1</span><mark>First,</mark> this policy <mark>could</mark> push teachers to focus only on test scores. <mark>This is because</mark> a teacher's income would depend on results that the teacher cannot fully control. <mark>As a result,</mark> some teachers may give students too much homework to raise grades quickly. <mark>For example, suppose that</mark> a math teacher has a class with many weak students. <mark>In that case,</mark> the teacher may drill exam questions every day instead of explaining basic concepts. <mark>This example shows that</mark> the policy could reward pressure rather than good teaching.</p>
+<p><span class="tag">主体 2</span><mark>Moreover, in the long term,</mark> this policy <mark>could</mark> make education less fair. Students in poor rural areas often start with lower scores. Under this policy, teachers in these schools would earn less than teachers in wealthy cities. <mark>As a result,</mark> many skilled teachers may move to developed areas. Rural students would then lose the teachers they need most.</p>
+<p><span class="tag">让步</span><mark>Admittedly, some argue that</mark> linking pay to results can stop teachers from doing too little work. <mark>This concern is reasonable when</mark> a school has no other way to evaluate teaching. <mark>However,</mark> schools <mark>can</mark> use classroom observation and each student's progress over a year to judge teachers. <mark>Therefore,</mark> the risk of lazy teaching <mark>does not outweigh</mark> the harm of this policy, <mark>although it does mean that</mark> schools need fair evaluation systems.</p>
+<p><span class="tag">结尾</span><mark>To conclude, I disagree that</mark> teachers' salaries should be based on their students' academic performance. This policy <mark>could</mark> put harmful pressure on teachers, <mark>and it could also</mark> widen the gap between rich and poor schools.</p>
+</div>
+<p class="note">没有一个难词，每句一个主干。目标就是这个水平：意思清楚、例子展开、反方有回应。平台分是 AI 估分，这份速查也不保证分数。</p>
+</div></section>
+
+<script>{for(const t of document.querySelectorAll('table.stack')){const h=[...t.rows[0].cells].map(c=>c.textContent);for(const r of [...t.rows].slice(1))[...r.cells].forEach((c,i)=>c.dataset.l=h[i]||'')}}</script>
+</body>
+</html>

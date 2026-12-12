@@ -78,3 +78,7 @@
 - 先以200–250词尝试无查词完整表达，随后视表现逐步尝试约300词；字数仅用于规划，不作为最低合格线或3.5保证。避免用模板句凑数。
 - 实际输入速度未知；含查词、构思的作文用时不能直接换算键盘速度。
 - 本次讲解不增加掌握证据。先检验4分钟中文提纲的段落功能与支持关系，再逐句带写；详见 planning/20261124_2344_aw_requirements_and_framework.md。
+
+## 考场模板与 Claude 写作记忆（2026-12-07）
+
+记录者：Claude（与 Codex 协作）。考前一页句框见 [claude_exam_template.md](../analytical-writing/claude_exam_template.md)，历次估分、反复错误和断点见 [claude_memory.md](../analytical-writing/claude_memory.md)。模板只用于节省构思时间，不计掌握证据。
