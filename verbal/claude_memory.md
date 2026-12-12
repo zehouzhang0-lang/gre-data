@@ -227,3 +227,12 @@ timezone: Asia/Kuala_Lumpur
 - 12-11 模考台新功能（记录者：Claude）：「保存退出」（首页出现「继续」卡片，计时从剩余时间接着走）；「标生词」开关（开启时点单词存进 DB `words/<id>`，点选项不会作答），首页「生词本」可查看/移除。用户标的词由 Claude 用 db_write merge 补 `zh` 字段。已在浏览器实测通过，测试记录已删。
 - 12-11 冲刺计划（记录者：Claude）：预测题库剩余 277 道单空 + 六选二按优先度分成 19 组（每组约 3 单空 + 12 六选二，16 分钟），以前在 bibiji 错过的 75 道、含转折/让步/冒号的排在前面。12-12 s01–04、12-13 s05–08、12-14 s09–12、12-15 s13–16、12-16 s17–19。答案在 `verbal/practice/20261211_claude_sprint_key.md`；组数据在 `private/claude_sprint/`（不入库）。DB 目前只写了 s01–s04，其余每天写入当天的。
 - 12-11 错题选项词表（记录者：Claude）：`vocab/20261211_claude_wrong_option_words.md`，2296 词，分三部分：漏掉的正确答案 818、误选 540、其余干扰 938。
+
+## 模考 15 · 第三次整体模考（2026-12-12，记录者：Claude，数据读自 bibiji 练习记录和错题本）
+
+- 14:48–16:54，全真模考，**V153 / Q165**，54 题对 39 题。错题本里本场 V 错 11 道、Q 错 4 道，所以 V 是 27 题对 16 题，比模考 14 多对 3 题、+4 分，是目前最高。
+- Verbal 11 道错题：填空 6 道（单空 3：171 baseless、4173 sangfroid、4263 natter；六选二 2：1110 Picasso、11509 contemplative/ruminative；三空 1：3255 biographies）；阅读 5 道（1725 非洲民族文学句子作用、1732/1733 爵士乐与古典、3334 Fiera 宵禁削弱、11425 蚜虫与蚂蚁推断）。
+- 1110 和 4173 都是第 2 次错。阅读错题从 10 降到 5，是涨分主因；填空错 6 道，其中 4 道线索词就在空格旁边。
+- 讲解：`verbal/reviews/claude-daily/20261212_claude_mock15_review.md`。站点答案经 Claude 核验，无异议。
+- 抓取方法更新：练习记录页是 `/nav/personal/record`（不是 records）。错题本的 `/api/question/search` 不能自己用 fetch 重发（返回空，需页面自带鉴权）；做法是装 fetch/XHR 钩子，然后点「填空」「阅读」「数学」筛选，从页面自己发的响应里按 `craft.wrong.source.name==='模考 15'` 过滤。每页 10 题，本场错题都在第一页。点卡片触发 `get_detail`，详情页点「返回」回列表。
+- 12-12 冲刺 s05–s19 已全部写进模考台 DB（记录者：Claude），换设备也能直接做；修正了 3 处乱码（clichés、études、Jiménez）和两处破折号。换设备开场 prompt 在 `handoffs/20261212_claude_resume_prompt.md`。
