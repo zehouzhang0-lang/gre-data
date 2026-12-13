@@ -36,6 +36,7 @@ main{padding:24px max(4vw,16px) 64px;max-width:1240px;margin:0 auto}
 .stem{margin:0 0 22px}.blank{display:inline-block;min-width:7.5em;border-bottom:2px solid var(--ink);margin:0 4px;transform:translateY(-3px)}
 .opts{display:grid;gap:10px;list-style:none;margin:0;padding:0}
 .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 14px;min-height:46px}
+.cols{display:flex;flex-wrap:wrap;gap:18px}.col{display:grid;gap:8px;min-width:190px;flex:1 1 190px;max-width:260px}.colh{font-size:14px;color:var(--mute);text-align:center}.blank b{font-size:13px;color:var(--mute);font-weight:400}
 .opt:hover{background:var(--pane)}.opt.on{background:var(--sel);border-color:var(--bar)}
 .box{flex:none;width:20px;height:20px;border:2px solid var(--mute);margin-top:3px;display:grid;place-items:center;font-size:13px;font-weight:700}
 .one .box{border-radius:50%}.two .box{border-radius:3px}
@@ -89,11 +90,15 @@ let wordMode=false,W={};
 const WRE=/([A-Za-z](?:[A-Za-z'’-]*[A-Za-z])?)/;
 const wid=w=>String(w||'').toLowerCase().replace(/[’']s$/,'').replace(/[^a-z-]/g,'');
 const wt=t=>String(t??'').split(WRE).map((p,i)=>i%2?`<span class="w${W[wid(p)]?' mk':''}" data-w="${esc(p)}">${esc(p)}</span>`:esc(p)).join('');
-const stem=t=>String(t??'').split(/_{3,}/).map(wt).join('<span class="blank"></span>');
+const RN=['i','ii','iii'];
+const stem=(t,num)=>{const p=String(t??'').split(/_{3,}/);return p.map((x,i)=>wt(x)+(i<p.length-1?'<span class="blank">'+(num?'<b>('+RN[i]+')</b>':'')+'</span>':'')).join('')};
+const colOf=(it,l)=>{let k=L.indexOf(l);for(let c=0;c<it.cols.length;c++){if(k<it.cols[c].length)return c;k-=it.cols[c].length}return -1};
+const optsOf=it=>it.kind==='tcm'?it.cols.flat():it.options;
+const kindZh=it=>it.kind==='tcm'?(it.cols.length===2?'双空':'三空'):({tc1:'单空',se:'六选二',rc:'阅读'}[it.kind]||it.kind);
 function refreshMarks(){document.querySelectorAll('.w').forEach(s=>s.classList.toggle('mk',!!W[wid(s.dataset.w)]))}
 function ctxOf(it,raw){
  const re=new RegExp('\\b'+raw.replace(/[^A-Za-z'’-]/g,'')+'\\b','i');
- const parts=[...(it.passage?it.passage.split(/(?<=[.!?】])\s+/):[]),it.prompt,...it.options];
+ const parts=[...(it.passage?it.passage.split(/(?<=[.!?】])\s+/):[]),it.prompt,...optsOf(it)];
  const hit=parts.find(p=>re.test(p))||it.prompt;
  const s=String(hit).replace(/【|】/g,'');if(s.length<=320)return s;
  const m=s.search(re),a=Math.max(0,m-150),b=Math.min(s.length,Math.max(m,0)+170);
@@ -179,17 +184,19 @@ function bar(){
 }
 function qhtml(it){
  const a=S.answers[it.id]||[],two=it.kind==='se'||it.select==='two';
+ if(it.kind==='tcm'){let k=0;const cols=`<div class="cols">${it.cols.map((c,ci)=>`<div class="col"><div class="colh">Blank (${RN[ci]})</div>${c.map(o=>{const l=L[k++];return `<button class="opt ${a.includes(l)?'on':''}" data-l="${l}"><span>${wt(o)}</span></button>`}).join('')}</div>`).join('')}</div>`;
+  return `<div class="q"><div class="dir">${esc(DIR.tc1)}</div><p class="stem">${stem(it.prompt,true)}</p>${cols}</div>`}
  const opts=`<ul class="opts ${two?'two':'one'}">${it.options.map((o,i)=>`<li><button class="opt ${a.includes(L[i])?'on':''}" data-l="${L[i]}"><span class="box">${a.includes(L[i])?'✓':''}</span><span>${wt(o)}</span></button></li>`).join('')}</ul>`;
  const dir=`<div class="dir">${esc(it.kind==='rc'?(two?'Consider each of the choices separately and select all that apply.':DIR.rc):DIR[it.kind]||DIR.tc1)}</div>`;
  const body=`<p class="stem">${stem(it.prompt)}</p>${opts}${two&&it.kind==='se'?'<p class="hint">选两项。已选两项时，再点第三项会替换最早选的那一项。</p>':''}`;
  if(it.passage)return `${dir}<div class="split"><div>${it.passage.split(/\n+/).map(p=>`<p>${wt(p)}</p>`).join('')}</div><div>${body}</div></div>`;
  return `<div class="q">${dir}${body}</div>`;
 }
-function status(it){const a=S.answers[it.id]||[],need=(it.kind==='se')?2:1;return a.length>=need?'yes':(a.length?'part':'no')}
+function status(it){const a=S.answers[it.id]||[],need=it.kind==='se'?2:it.kind==='tcm'?it.cols.length:1;return a.length>=need?'yes':(a.length?'part':'no')}
 function revhtml(){
  return `<div class="q"><h2 style="font-size:24px;margin:0 0 4px">Review</h2><p class="muted">点题号跳回那道题。黄色为已标记。</p>
  <table class="grid"><thead><tr><th>题</th><th>类型</th><th>状态</th><th>标记</th></tr></thead><tbody>
- ${set.items.map((it,i)=>{const st=status(it);return `<tr class="${i===idx?'cur':''}"><td><button class="cell" data-i="${i}">${esc(it.label||i+1)}</button></td><td>${esc({tc1:'单空',se:'六选二',rc:'阅读'}[it.kind]||it.kind)}</td><td><span class="tag ${st==='yes'?'t-yes':'t-no'}">${st==='yes'?'Answered':st==='part'?'未选满':'Not Answered'}</span></td><td>${S.marked.includes(it.id)?'<span class="tag t-mk">Marked</span>':''}</td></tr>`}).join('')}
+ ${set.items.map((it,i)=>{const st=status(it);return `<tr class="${i===idx?'cur':''}"><td><button class="cell" data-i="${i}">${esc(it.label||i+1)}</button></td><td>${esc(kindZh(it))}</td><td><span class="tag ${st==='yes'?'t-yes':'t-no'}">${st==='yes'?'Answered':st==='part'?'未选满':'Not Answered'}</span></td><td>${S.marked.includes(it.id)?'<span class="tag t-mk">Marked</span>':''}</td></tr>`}).join('')}
  </tbody></table><p style="margin-top:22px"><button class="big" id="bSub">交卷</button></p></div>`;
 }
 function render(){
@@ -210,7 +217,8 @@ function render(){
 }
 function pick(it,l){
  let a=(S.answers[it.id]||[]).slice();const two=it.kind==='se'||it.select==='two',all=it.select==='all';
- if(a.includes(l))a=a.filter(x=>x!==l);
+ if(it.kind==='tcm'){const c=colOf(it,l),had=a.includes(l);a=a.filter(x=>colOf(it,x)!==c);if(!had)a.push(l)}
+ else if(a.includes(l))a=a.filter(x=>x!==l);
  else if(all)a.push(l);
  else if(two){a.push(l);if(a.length>2)a.shift()}
  else a=[l];

@@ -236,3 +236,57 @@ timezone: Asia/Kuala_Lumpur
 - 讲解：`verbal/reviews/claude-daily/20261212_claude_mock15_review.md`。站点答案经 Claude 核验，无异议。
 - 抓取方法更新：练习记录页是 `/nav/personal/record`（不是 records）。错题本的 `/api/question/search` 不能自己用 fetch 重发（返回空，需页面自带鉴权）；做法是装 fetch/XHR 钩子，然后点「填空」「阅读」「数学」筛选，从页面自己发的响应里按 `craft.wrong.source.name==='模考 15'` 过滤。每页 10 题，本场错题都在第一页。点卡片触发 `get_detail`，详情页点「返回」回列表。
 - 12-12 冲刺 s05–s19 已全部写进模考台 DB（记录者：Claude），换设备也能直接做；修正了 3 处乱码（clichés、études、Jiménez）和两处破折号。换设备开场 prompt 在 `handoffs/20261212_claude_resume_prompt.md`。
+
+## 模考 16 · 第四次整体模考（2026-12-13，第三方模考，记录者：Claude，数据读自 bibiji 练习报告）
+
+- 14:44–16:49，全真模考，站点换算 **V147 / Q157 / AW2.5**（`score_kind: estimated`）。Verbal 27 题对 10 题：V1 6/12，V2 4/15。V2 落在「中等」难度。比模考 15 低 6 分、少对 6 题。
+- **用时：没有超时。** V1 用 720/1080 秒，剩 6 分钟；V2 用 1075/1380 秒，剩 5 分钟。两节一共剩 11 分钟没用。
+- 17 道错题按题型：
+  - 双空 2 道：
+    - 499 Galapagos：because 联动，选 separateness / diminished，你选了 A B。
+    - 398 academic criticism：选 elitist / undesirable，你选了 rigorous。
+  - 三空 2 道：
+    - 6402 nonfiction vs fiction：while 取反，答案 realize / unfinished / clarity，难度 2，35 秒，你选 A C A。
+    - 4312 composer pianist：答案 correlation / However / challenges，你选 C A A。
+  - 单空 1 道：6679，答案 diminution，你选 sophistication。
+  - 六选二 2 道：
+    - 6730 Pamela：冒号解释，答案 flouts / disowns，你只用 7 秒选了 mimics / simulates。
+    - 10181 food flavorings：冒号取同 contrivance，答案 artifice / illusion，你选了 convenience / expedience。
+  - 短篇 4 道：
+    - 3518 Mesoamerican codex（事实题，答案 B，192 秒）
+    - 10147 Eliot rejoinder（答案 E）
+    - 1527 wolf spider 结构题（答案 C）
+    - 1526 wolf spider 能回答的问题（答案 D）
+  - 中篇 5 道：
+    - gull bill 2 道：6731 visual field 作用，答案 C；4391 regurgitation 推断，答案 B，用时 0 秒。
+    - uranium-thorium / amino acid 3 道：3487、3488、3486，三题**一共只用了 13 秒**。
+  - 逻辑 1 道：3823 Omega sleeping pills，答案 A，「另有他因」，你选了 D。
+- 和模考 3、4、8、11 对比（每格是对题数，用时是两节 Verbal 合计）：
+
+  | 模考 | V | 对题 | 单空 | 双空 | 三空 | 六选二 | 短篇 | 中篇 | 逻辑 | 用时/2460 秒 |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | 3 | 136 | 6 | 1/3 | 1/2 | 0/2 | 2/7 | 1/6 | 0/6 | 1/1 | 2125 |
+  | 4 | 145 | 10 | 1/2 | 0/2 | 1/3 | 4/7 | 1/6 | 3/6 | 0/1 | 2131 |
+  | 8 | 147 | 12 | 1/2 | 2/3 | 1/2 | 4/7 | 2/6 | 2/6 | 0/1 | 1974 |
+  | 11 | 150 | 13 | 0/2 | 2/2 | 0/3 | 5/7 | 4/6 | 2/6 | 0/1 | 1793 |
+  | **16** | **147** | **10** | 2/3 | **0/2** | **0/2** | 5/7 | **2/6** | **1/6** | 0/1 | 1795 |
+
+- 结论：
+  1. **主要不是时间问题。** 用时和模考 11 几乎一样，还剩 11 分钟没用。
+  2. **主要也不是词汇问题。** 填空错题里多数词不难（separateness、realize、unfinished、clarity、correlation、However）。真正生词只有 flouts、artifice、diminution、elitist 几个。
+  3. **失分集中在三处：**
+     - (a) V2 的中篇 uranium 3 题等于没读就猜。当时还剩 5 分钟，读这篇足够。
+     - (b) 双空、三空 0/4，都是没有用空格之间的逻辑联动。because 同向，while 取反，this correlation 指代前句，空格要与 that hypothesis 呼应。难度 2 的三空只用了 35 秒。
+     - (c) 短篇只对 2/6（模考 11 是 4/6）。
+  4. 六选二稳在 5/7，但 6730 只用 7 秒就选了，是冲太快。
+  5. 和模考 11 比，主要差在双空 −2、短篇 −2、中篇 −1。
+- bibiji 的单题用时会把读文章的时间都记到这篇文章的第一题上，所以同一篇的后几题显示 0–6 秒是正常的。但 uranium 篇三题加起来只有 13 秒，确实没读。
+- 抓取方法：练习记录页每行有 `button[aria-label="浏览试卷"]`，点开后页面发 `/api/exam/open`。响应约 1 MB，含各节 `time_limit_seconds`，每题的 `action.answer` / `used_time_seconds` / `result.correct`，以及完整题目数据（`data.passage` / `input_method` / `standard_answer` / `analysis`）。不用去错题本也能拿到全部题目，含做对的题。返回列表用 `history.back()`，不会丢页面里装的钩子。
+- 12-13 模考 16 双空/三空 4 道、短篇错 4 道的逐题讲解（记录者：Claude）：`verbal/reviews/claude-daily/20261213_claude_mock16_review.md`。用户说「想考到 150 以上，短阅读和双空要尽量拿住」。建议考前每天：双空/三空 8 题（三步法）+ 短阅读 2 篇 + 冲刺单空/六选二 2 组。双空/三空题源用预测题 03 库（还没用过）。
+- 12-13 双空、三空专项（记录者：Claude）：
+  - 模考台新增题型 `kind: 'tcm'`，题目数据用 `cols: [[…],[…]]`。按列选项，每列只能选一个。字母编号为第一空 A–C、第二空 D–F、第三空 G–I。
+  - 从 03 库挑了 24 道，排进三组 `sets/2026-12-14_tcA`、`2026-12-15_tcB`、`2026-12-16_tcC`，每组 5 双空 + 3 三空，限时 12 分钟。
+  - 答案在 `verbal/practice/20261213_claude_tcm_key.md`。
+  - 03 库题目用 `pdftotext -raw` 提取（-layout 会重影）。解析脚本在 scratchpad 081959150304/tcm。
+  - 用户的生词本已有 37 个词，中文释义还没补。
+- 12-13 冲刺 s05 成绩 11/15（记录者：Claude），超时交卷。错 5、7、10、11，四道都是选对一个词、另一个选了没有同义词配对的孤立选项。第 10 题还漏看了 anything but 的否定。批改见 `verbal/reviews/claude-daily/20261213_claude_s05_graded.md`。01 库 #281 的原答案 AB 有误，已改为 AD。生词本新增 11 个词，中文释义已补。
